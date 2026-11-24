@@ -42,7 +42,7 @@ CATEGORY_SYNONYMS = [
     (r"health|medical|medicines?|pharmacy|doctor|clinic", "Health"),
     (r"entertainment|movies?|cinema|games?|gaming|concerts?", "Entertainment"),
     (r"insurance|premium", "Insurance"),
-    (r"cash|atm", "Cash Withdrawal"),
+    (r"atm|cash(?! ?flow)", "Cash Withdrawal"),
     (r"fees|charges|bank charges", "Fees & Charges"),
 ]
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
@@ -70,6 +70,16 @@ Rules:
 4. If the facts do not answer the question, say that plainly.
 5. This is an educational budgeting tool. Do not give investment, tax, legal or credit advice and do not recommend financial products.
 6. Answer in 2-5 short sentences of plain English. Amounts are Indian rupees (₹)."""
+
+
+# Questions asking for projections, hypotheticals or re-scaled figures. The figures for these do not exist in the
+# computed facts, and an LLM tends to compute or misattribute them (see evaluation/results/grounding_results*.md),
+# so they are answered deterministically with an explicit scope note and never sent to the LLM.
+OUT_OF_SCOPE = re.compile(
+    r"\b(will i|will my|next (year|month|quarter)|if (i|we) |would i|would my|forecast|predict|projection|project(ed)? |"
+    r"per day|daily|per week|weekly average|per year|a year|annual(ly|ised|ized)?|yearly|in lakhs?|how many lakhs?)", re.I)
+SCOPE_NOTE = ("Note: this tool reports verified historical figures only. It does not forecast, annualise, convert units "
+              "or simulate hypothetical changes, so here is the closest computed result instead.")
 
 
 # ---------------------------------------------------------------- data classes
@@ -141,7 +151,7 @@ def resolve_period(q: str, months: list[str]) -> tuple[str | None, str | None, s
     if m:
         mm = f"{m.group(1)}-{m.group(2)}"
         return mm, mm, A.month_label(mm), True
-    names = "|".join(list(MONTHS) + [a for a in MONTH_ABBR if a != "may"])
+    names = "|".join([m for m in MONTHS if m != "may"] + [a for a in MONTH_ABBR if a != "may"])  # "may" handled below
     m = re.search(r"\b(" + names + r")\b\.?,?\s*(20\d{2})?", ql) or \
         re.search(r"\b(?:in|for|during|of)\s+(may)\b\s*(20\d{2})?", ql) or re.search(r"\b(may)\s+(20\d{2})\b", ql)
     if m:
@@ -639,6 +649,10 @@ def explain_with_llm(question: str, facts: dict, deterministic: str, client) -> 
 def ask(df: pd.DataFrame, question: str, budgets: dict | None = None, client=None, use_llm: bool = True) -> Answer:
     question = str(question or "").strip()[:500]
     p, facts, text = compute(df, question, budgets, client if use_llm else None)
+    if facts and OUT_OF_SCOPE.search(question):
+        text = f"{SCOPE_NOTE} {text}"
+        return Answer(question=question, intent=p.intent, facts=facts, deterministic_text=text, text=text,
+                      source="deterministic (out of scope for LLM)", router=p.router)
     ans = Answer(question=question, intent=p.intent, facts=facts, deterministic_text=text, text=text,
                  source="deterministic", router=p.router)
     if not use_llm or client is None or not facts:

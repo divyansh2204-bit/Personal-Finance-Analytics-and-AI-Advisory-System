@@ -383,7 +383,9 @@ def page_ai():
             badge = {"llm": "🟢 LLM explanation — all numbers verified against computed facts",
                      "deterministic": "⚙️ Deterministic summary (computed directly)",
                      "deterministic (LLM answer failed grounding)":
-                         "🟠 LLM draft rejected (unsupported numbers) — deterministic summary shown"}[ans.source]
+                         "🟠 LLM draft rejected (unsupported numbers) — deterministic summary shown",
+                     "deterministic (out of scope for LLM)":
+                         "⚪ Projection / hypothetical request — not sent to the LLM; closest verified figure shown"}[ans.source]
             st.caption(f"{badge} · intent: `{ans.intent}` (router: {ans.router})")
             with st.expander("Verified facts and audit trail"):
                 st.write("**Deterministic summary**")

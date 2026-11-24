@@ -1,0 +1,199 @@
+[
+  {
+    "id": "Q01",
+    "question": "How much did I spend on food last month?",
+    "known_answer": 3810.96,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q02",
+    "question": "How much did I spend on groceries in March 2026?",
+    "known_answer": 9636.94,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q03",
+    "question": "How much did I spend on transportation in January 2026?",
+    "known_answer": 4562.66,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q04",
+    "question": "How much did I spend on shopping in November 2025?",
+    "known_answer": 74190.68,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q05",
+    "question": "How much did I spend on health in the last 6 months?",
+    "known_answer": 7584.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q06",
+    "question": "How much did I spend in total in 2025?",
+    "known_answer": 887142.81,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q07",
+    "question": "What was my total spending last month?",
+    "known_answer": 59800.09,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q08",
+    "question": "What was my income in July 2025?",
+    "known_answer": 0.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q09",
+    "question": "What was my income in August 2025?",
+    "known_answer": 184800.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q10",
+    "question": "What was my income in 2025?",
+    "known_answer": 1212057.13,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q11",
+    "question": "What was my savings rate in March 2026?",
+    "known_answer": 18.75,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q12",
+    "question": "What was my savings rate in July 2025?",
+    "known_answer": null,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q13",
+    "question": "What is my overall savings rate?",
+    "known_answer": 27.22,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q14",
+    "question": "Summarise my cash flow for November 2025.",
+    "known_answer": -40595.96,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q15",
+    "question": "Summarise my monthly cash flow.",
+    "known_answer": 44070.66,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q16",
+    "question": "What was my largest expense?",
+    "known_answer": 68499.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q17",
+    "question": "Which merchant was my largest expense at?",
+    "known_answer": "ElectroHub",
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q18",
+    "question": "Did I exceed my transportation budget?",
+    "known_answer": true,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q19",
+    "question": "Did I exceed my groceries budget in March 2026?",
+    "known_answer": false,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q20",
+    "question": "Which category increased the most?",
+    "known_answer": "Education",
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q21",
+    "question": "Which category decreased the most?",
+    "known_answer": "Cash Withdrawal",
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q22",
+    "question": "What are my recurring expenses?",
+    "known_answer": [
+      "Fibernet Speedlink",
+      "Gokul Dairy",
+      "Greenwood Residency Owners Assn",
+      "Jalnidhi Water Services",
+      "Kavach Life Assurance",
+      "Namma Power Distribution",
+      "PaperLeaf News",
+      "R Venkatesh (Landlord)",
+      "SMS Alert Charges",
+      "SkyVault Cloud",
+      "StreamNest",
+      "TeleWave Mobile",
+      "TuneLoop Music"
+    ],
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q23",
+    "question": "What is my average monthly spending?",
+    "known_answer": 73740.18,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q24",
+    "question": "Where does my money go?",
+    "known_answer": "Rent & Housing",
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q25",
+    "question": "Which spending categories changed significantly?",
+    "known_answer": [
+      "Cash Withdrawal",
+      "Education",
+      "Food & Dining",
+      "Groceries",
+      "Transportation"
+    ],
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q26",
+    "question": "In which months was my net cash flow negative?",
+    "known_answer": [
+      "July 2025",
+      "November 2025"
+    ],
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q27",
+    "question": "How much did I spend on rent in December 2025?",
+    "known_answer": 23500.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q28",
+    "question": "How much did I spend on subscriptions in May 2026?",
+    "known_answer": 897.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  },
+  {
+    "id": "Q29",
+    "question": "How much did I spend on education in February 2026?",
+    "known_answer": 14999.0,
+    "status": "NEEDS HUMAN VERIFICATION"
+  }
+]

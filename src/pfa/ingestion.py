@@ -229,7 +229,7 @@ def identify_types(df: pd.DataFrame, report: IngestionReport) -> pd.DataFrame:
 
     # 2) matched pairs across own accounts: equal and opposite amounts within N days,
     #    at least one leg with a transfer hint. Also links legs already labelled as transfers.
-    window = pd.Timedelta(days=cfg["transfer_match_window_days"])
+    window = pd.to_timedelta(int(cfg["transfer_match_window_days"]), unit="D")
     cand = df[(df["transaction_type"].isin(["", "transfer"]))].copy()
     cand["abs_amt"] = cand["amount"].abs().round(2)
     cand["hint"] = cand["description"].str.contains(TRANSFER_WEAK) | cand["description"].str.contains(TRANSFER_STRONG) \
@@ -272,7 +272,7 @@ def identify_types(df: pd.DataFrame, report: IngestionReport) -> pd.DataFrame:
     df.loc[unknown & (df["amount"] < 0), ["transaction_type", "type_source"]] = ["expense", "sign"]
 
     # 5) income on a card/wallet account that matches an earlier purchase at same merchant -> refund
-    rwin = pd.Timedelta(days=cfg["refund_match_window_days"])
+    rwin = pd.to_timedelta(int(cfg["refund_match_window_days"]), unit="D")
     exp = df[df["transaction_type"] == "expense"]
     for idx, r in df[(df["transaction_type"] == "income") & (df["type_source"] == "sign")].iterrows():
         if not CARD_OR_WALLET.search(str(r["account_id"])):

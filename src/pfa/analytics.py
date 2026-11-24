@@ -232,7 +232,7 @@ def detect_recurring(df: pd.DataFrame, include_transfers: bool = False) -> pd.Da
             "typical_amount": round(float(np.median(amt)), 2), "last_amount": round(float(amt[-1]), 2),
             "amount_cv": round(cv, 3), "amount_pattern": "fixed" if cv <= cfg["max_amount_cv"] else "variable",
             "median_gap_days": round(med, 1), "first_date": g["date"].min().date(), "last_date": last.date(),
-            "next_expected": (last + pd.Timedelta(days=round(period))).date(),
+            "next_expected": (last + pd.to_timedelta(int(round(period)), unit="D")).date(),
             "active": bool((data_end - last).days <= 1.5 * period),
             "monthly_equivalent": round(float(np.median(amt)) * 30.44 / period, 2),
             "transaction_type": g["transaction_type"].iloc[-1],
