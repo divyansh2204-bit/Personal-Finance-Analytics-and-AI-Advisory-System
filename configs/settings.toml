@@ -1,0 +1,30 @@
+# Analytical heuristics. These are configurable modelling choices, NOT financial facts.
+
+[ingestion]
+max_upload_mb = 10
+max_rows = 200000
+# Two legs of a transfer between own accounts must match amount exactly and fall within this window
+transfer_match_window_days = 3
+# Refund matched to an earlier purchase at the same merchant within this window
+refund_match_window_days = 90
+max_text_length = 300
+
+[recurring]
+min_occurrences = 3
+# Coefficient of variation of amounts below which a series is considered "stable"
+max_amount_cv = 0.20
+# Allowed relative deviation of the median interval from the nominal period
+interval_tolerance = 0.25
+
+[changes]
+# A month-over-month category change is flagged as "notable" only if BOTH hold
+min_abs_change_inr = 1000
+min_pct_change = 25.0
+
+[budget]
+# Visual indicator bands as share of budget used (display only)
+warn_ratio = 0.90
+
+[classifier]
+# ML prediction used only when rules return Uncategorised and probability >= this
+min_confidence = 0.40

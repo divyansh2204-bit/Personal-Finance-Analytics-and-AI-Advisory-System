@@ -1,0 +1,15 @@
+{
+  "_comment": "Example monthly category budgets in INR for the SYNTHETIC demo user. Editable in the app; stored locally in SQLite. These are illustrative numbers, not recommendations.",
+  "budgets": {
+    "Rent & Housing": 24000,
+    "Groceries": 9000,
+    "Food & Dining": 6000,
+    "Transportation": 4000,
+    "Utilities": 4500,
+    "Subscriptions": 2500,
+    "Shopping": 7000,
+    "Education": 3000,
+    "Health": 2000,
+    "Entertainment": 1500
+  }
+}

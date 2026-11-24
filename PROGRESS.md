@@ -6,8 +6,8 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 
 | # | Phase | Status |
 |---|-------|--------|
-| 0 | Setup: git, PROGRESS.md, .gitignore, requirements, `.venv` (Python 3.12) | in progress |
-| 1 | Seeded synthetic INR data generator (18 months, 3+ accounts, noisy descriptions) + CSV template | pending |
+| 0 | Setup: git, PROGRESS.md, .gitignore, requirements, `.venv` (Python 3.12) | done |
+| 1 | Seeded synthetic INR data generator (18 months, 3+ accounts, noisy descriptions) + CSV template | done |
 | 2 | Ingestion: validation, parsing, normalisation, duplicates, transfers/refunds/CC bill payments, SQLite store | pending |
 | 3 | Categorisation: rule baseline + TF-IDF/LogReg, held-out evaluation (unseen merchants) | pending |
 | 4 | Analytics + budgets (formulas, zero-income handling, recurring detection) | pending |
@@ -18,3 +18,5 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 | 9 | Safety check on tracked files, create NEW private GitHub repo, push | pending |
 
 ## Log
+- Phase 0: venv on Python 3.12.16; deps pinned by range in requirements.txt.
+- Phase 1: `scripts/generate_data.py` (seed 20250101) -> `data/sample/synthetic_transactions.csv` (1,266 rows, Jan 2025–Jun 2026, 4 accounts), `messy_upload_example.csv`, `transactions_template.csv`, `generation_metadata.json`. Verified identical MD5 across two runs. July 2025 is a deliberate zero-income month (salary credited 1 Aug).

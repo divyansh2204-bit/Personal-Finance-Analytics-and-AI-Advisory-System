@@ -1,0 +1,1267 @@
+transaction_id,date,description,merchant,amount,transaction_type,account_id,category,payment_method,data_source
+TXN-000001,2025-01-01,NEFT DR-FBNK0967647-RVENKAT-NA,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000002,2025-01-01,UPI/102318268000/Paid to Gokuldairy,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000003,2025-01-01,ZAPPEAT*741262,Zappeat,-224.88,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000004,2025-01-01,Payment to Mtrlink Card via wallet,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000005,2025-01-01,PCD/0066/HWY FUELS/BLR,Highway Fuels,-1245.88,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000006,2025-01-02,ACH D- IRONCORE FI-819179446,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000007,2025-01-02,DAILYNEEDS SUPERMART BENGALURU KA,DailyNeeds Supermart,-1198.19,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000008,2025-01-03,TRF TO OWN A/C XXXX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000009,2025-01-03,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000010,2025-01-04,SI FIBERNET SPEEDLINK 204929,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000011,2025-01-05,SI KAVAHC LI 689104,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000012,2025-01-05,DAILYNEEDS SUPERMART*781564,DailyNeeds Supermart,-2085.5,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000013,2025-01-05,PCD/7725/DLYNEEDS/BLR,DailyNeeds Supermart,-1035.23,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000014,2025-01-05,UPI-CANTEEN COOP-canteencoo@okfin-024011772639-UPI,Office Canteen Coop,-158.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000015,2025-01-06,UPI-UDUPISAGAR-udupisagar@paynest-287147408106-sent,Udupi Sagar Tiffins,-152.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000016,2025-01-06,CC BILL PAY XX4321 NETBANKING,Own account transfer,-21437.5,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000017,2025-01-06,PAYMENT RECEIVED - THANK YOU,Own account transfer,21437.5,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000018,2025-01-07,STREAMNEST.TV BENGALURU KA IN,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000019,2025-01-07,UPI/DR/251292459755/UDUPI SAGAR/quickpay/NA,Udupi Sagar Tiffins,-55.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000020,2025-01-07,STYLEBAZAAR BLR IN,StyleBazaar,-2803.29,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000021,2025-01-08,UPI/DR/507942563651/RAMESH K/paynest/veg,Sabzi Wala Ramesh,-377.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000022,2025-01-08,UPI/DR/417971865908/RAMESH SBZ/okfin/veg,Sabzi Wala Ramesh,-216.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000023,2025-01-08,UPI/012502366824/Paid to Udupisagar,Udupi Sagar Tiffins,-107.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000024,2025-01-10,UPI/472950772631/Paid to Kartify Online,Kartify,-1945.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000025,2025-01-10,NACH DR VRIKSHA MF SIP 08387077,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000026,2025-01-11,UPI/846457082386/Paid to Office Canteen,Office Canteen Coop,-89.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000027,2025-01-12,UPI-GREENWOOD ROA-greenwoodr@quickpay-065065062896-NA,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-000028,2025-01-12,UPI-RYDO CABS-rydocabs@quickpay-979044021658,Rydo Cabs,-388.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000029,2025-01-14,UPI/DR/810954626617/NAMMA POWER DISTRIBUTION/okfin/NA,Namma Power Distribution,-911.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000030,2025-01-14,ECOM PUR TUNELOOP MUSIC 84463988,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000031,2025-01-15,FRESHBASKET BANGALORE,FreshBasket Mart,-1192.05,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000032,2025-01-15,REELHSE CINE*255139,Reelhouse Cinemas,-518.01,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000033,2025-01-16,UPI/DR/716372435974/WALLETPAY TOPUP/self,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000034,2025-01-16,Money added - bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000035,2025-01-16,Zappeat Foods order #4631826,Zappeat,-159.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000036,2025-01-16,UPI/DR/856486174532/WALLETPAY TOPUP/self,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000037,2025-01-16,Money added - bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000038,2025-01-16,Payment to Biryani J via wallet,Biryani Junction,-1044.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000039,2025-01-16,Reelhouse order #3745694,Reelhouse Cinemas,-520.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000040,2025-01-18,SI TELEAWVE 712987,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000041,2025-01-18,UPI/DR/761157149128/RYDO*TRIP/okfin/cab,Rydo Cabs,-181.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000042,2025-01-19,UPI/DR/519521358166/AGNILPG/finpay/cylinder,Agni LPG Distributors,-930.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000043,2025-01-19,Paid to Tfnrush,TiffinRush,-306.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000044,2025-01-19,HWY FUELS BENGALURU KA,Highway Fuels,-1172.29,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000045,2025-01-20,ECOM PUR ZAPPEAT FOODS 62040595,Zappeat,-294.37,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000046,2025-01-20,ECOM PUR CAFE MOCHA BEAN 49807335,Cafe Mocha Bean,-371.04,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000047,2025-01-21,Zappeaat Foods order #0792499,Zappeat,-347.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000048,2025-01-21,UPI/DR/359326655898/HOMENEST DECOR/paynest/pay,HomeNest Decor,-1702.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000049,2025-01-22,UPI/DR/022248932005/ANNAPURNA KIRANA/finpay/monthly ration,Annapurna Kirana Store,-337.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000050,2025-01-23,UPI-ZIIPAUTO-ziipauto@quickpay-822330988580,ZipAuto,-147.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000051,2025-01-23,Rydo order #5460720,Rydo Cabs,-480.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000052,2025-01-25,UPI/493133656684/Paid to Udupi Sgr,Udupi Sagar Tiffins,-52.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000053,2025-01-25,ECOM PUR KARTIFY ONLINE 84279253,Kartify,-1339.6,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000054,2025-01-27,Paid to Tfnrush,TiffinRush,-241.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000055,2025-01-27,Rydo order #8717085,Rydo Cabs,-282.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000056,2025-01-27,UPI/DR/503767666858/METROLINK/quickpay/metro card,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000057,2025-01-29,UPI/DR/442422719933/UDUPI SAGAR TIFFINS/paynest,Udupi Sagar Tiffins,-147.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000058,2025-01-30,ZPT*ORDER BANGALORE IN,Zappeat,-298.57,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000059,2025-01-30,UPI/DR/848576914834/SPICE ROUTE KITCHEN/paynest/dinner,Spice Route Kitchen,-898.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000060,2025-01-30,UPI/816448539670/Paid to Carewell,CareWell Chemist,-677.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000061,2025-01-31,SAL CR NIMBUS TECHNOLOGIES JAN 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000062,2025-01-31,UPI/DR/724645310982/SAANJEEVANI CLINIC/paynest/UPI,Sanjeevani Clinic,-800.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000063,2025-01-31,ATM CASH MGROAD 215747,ATM MG Road,-2000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000064,2025-02-01,UPI/334393331826/Paid to Nimbbus Canteen,Office Canteen Coop,-76.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000065,2025-02-02,IMPS/P2A/852881868373/RVENKATESH/rent,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000066,2025-02-02,NACH DR IRONCORE FITNESS,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000067,2025-02-02,UPI-RAMESH K-rameshk@finpay-829588474081-veg,Sabzi Wala Ramesh,-338.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000068,2025-02-02,REELHSE CINE BENGALURU KA,Reelhouse Cinemas,-438.11,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000069,2025-02-03,UPI/DR/523787893644/GOUKLDAIRY/quickpay,Gokul Dairy,-1800.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000070,2025-02-03,UPI/532973862401/Paid to Office Canteen,Office Canteen Coop,-238.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000071,2025-02-04,SI FIBERNET 937982,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000072,2025-02-04,ZPT*ORDER BENGALURU IN,Zappeat,-657.66,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000073,2025-02-04,IMPS/P2A/023375115256/SELF/OWN AC XX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000074,2025-02-04,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000075,2025-02-05,ACH D- KAAVCH LIFE-186437471,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000076,2025-02-05,PCD/1137/FRESHBASKET/BANGALORE,FreshBasket Mart,-1435.41,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000077,2025-02-06,UPI/946907242248/Paid to Rydo,Rydo Cabs,-476.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000078,2025-02-06,ECOM PUR SKLSPRING 59460139,SkillSpring Online,-3499.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-000079,2025-02-06,UPI/731287293405/Paid to Carewell Chemist,CareWell Chemist,-657.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000080,2025-02-07,STRMNEST BENGALURU KA,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000081,2025-02-08,CC BILL PAY XX4321 NETBANKING,Own account transfer,-13363.79,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000082,2025-02-08,PAYMENT RECEIVED - THANK YOU,Own account transfer,13363.79,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000083,2025-02-09,UPI-OFFICE CANTEEN-officecant@finpay-752074258720-canteen,Office Canteen Coop,-112.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000084,2025-02-09,UPI/924931403654/Paid to Homenest,HomeNest Decor,-2471.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000085,2025-02-10,UPI/DR/463245183068/NAMMA POWER/finpay/NA,Namma Power Distribution,-1023.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000086,2025-02-10,GREENLEAF BANGALORE,GreenLeaf Organics,-1328.44,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000087,2025-02-10,GRENLEAF BANGALORE IN,GreenLeaf Organics,-1485.28,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000088,2025-02-10,UPI-RAMESH K-rameshk@quickpay-217919621505-Payment,Sabzi Wala Ramesh,-190.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000089,2025-02-10,UPI-OFFICE CANTEEN-officecant@quickpay-771300141309-canteen,Office Canteen Coop,-153.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000090,2025-02-10,UPI/143095182896/Paid to Nimbus Canteen,Office Canteen Coop,-141.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000091,2025-02-10,ACH D- VRIKSHA MUTUAL FUND SIP,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000092,2025-02-11,ZAPPEAT FOODS BANGALORE,Zappeat,-312.59,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000093,2025-02-11,Bryni Junctn order #7129887,Biryani Junction,-552.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000094,2025-02-11,UPI/DR/297853677627/WALLETPAY TOPUP/self,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000095,2025-02-11,Wallet top-up from linked bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000096,2025-02-11,Rydo order #3011711,Rydo Cabs,-242.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000097,2025-02-11,UPI-HOME NEST-homenest@paynest-066225960611-pay,HomeNest Decor,-3168.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000098,2025-02-12,Tiffinrush order #3104951,TiffinRush,-340.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000099,2025-02-12,ECOM PUR MOCHA BEAN 63370051,Cafe Mocha Bean,-1973.87,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000100,2025-02-12,Paid to Zipt,ZipAuto,-134.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000101,2025-02-13,ZAPPEAT FOODS*262731,Zappeat,-336.5,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000102,2025-02-13,UPI/DR/453631389236/ZIPPAUTO/okfin/Payment,ZipAuto,-172.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000103,2025-02-13,UPI-CAREWELL-carewell@quickpay-394003783179-medicines,CareWell Chemist,-544.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000104,2025-02-14,ECOM PUR TUNELOOP 86603632,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000105,2025-02-16,UPI/682231930804/Paid to Sanjeevan Clinic,Sanjeevani Clinic,-500.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000106,2025-02-18,Payment to Zipauto Rrides via wallet,ZipAuto,-140.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000107,2025-02-19,SI TELEWAVE POSTPAID 613878,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000108,2025-02-20,UPI/806301535365/Paid to Jalnidhi,Jalnidhi Water Services,-338.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000109,2025-02-20,POS 4920XXXX3634 FRESHBAS BLR,FreshBasket Mart,-1423.26,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000110,2025-02-22,UPI/DR/323069512602/ZIP AUTO/paynest/Paid via app,ZipAuto,-207.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000111,2025-02-23,HIGHWAY FUELS BLR IN,Highway Fuels,-1461.34,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000112,2025-02-24,POS 4232XXXX5893 DAILY NEEDS SMART BANGALORE,DailyNeeds Supermart,-987.34,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000113,2025-02-24,UPI/DR/455084864257/METRLOINK RECHARGE/paynest/metro card,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000114,2025-02-25,UPI/772070806957/Paid to Udupi S,Udupi Sagar Tiffins,-143.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000115,2025-02-25,NWD KRMNG 170256,ATM Koramangala,-2000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000116,2025-02-26,UPI-ANNAPURNA KIRANA-annapurnak@finpay-780500040092-Paid via app,Annapurna Kirana Store,-299.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000117,2025-02-26,UPI-UDUPI SAGAR-udupisagar@finpay-669308571161-breakfast,Udupi Sagar Tiffins,-48.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000118,2025-02-27,ZPT*ORDER BANGALORE,Zappeat,-428.83,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000119,2025-02-27,UPI/DR/445036052185/WALLETPAY TOPUP/self,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000120,2025-02-27,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000121,2025-02-27,Payment to Zpt*Order via wallet,Zappeat,-688.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000122,2025-02-27,UPI/712199775894/Paid to Metrolinnk Recharge,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000123,2025-02-27,ECOM PUR STYLEBAZAAR 59589890,StyleBazaar,-4310.75,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000124,2025-02-28,SAL CR NIMBUS TECHNOLOGIES FEB 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000125,2025-03-01,Paid to Tiffinrush,TiffinRush,-340.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000126,2025-03-02,SI IRONCORE GYM 361904,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000127,2025-03-02,ZPT*ORDER BENGALURU IN,Zappeat,-365.83,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000128,2025-03-02,Payment to Tiffin Rush via wallet,TiffinRush,-553.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000129,2025-03-02,Zip Auto order #7874377,ZipAuto,-264.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000130,2025-03-02,STYLE BAZAAR BANGALORE IN,StyleBazaar,-1063.16,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000131,2025-03-02,TRF TO OWN A/C XXXX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000132,2025-03-02,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000133,2025-03-03,NEFT DR-FBNK0785317-RVENKATESH-house rent,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000134,2025-03-03,ACH D- FIBEERNET-435900745,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000135,2025-03-03,PCD/5084/DAILYNEEDS SUPERMART/BLR,DailyNeeds Supermart,-2139.11,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000136,2025-03-03,ADD MONEY TO WALLET,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000137,2025-03-03,Money added - bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000138,2025-03-03,Payment to Bryni Jun via wallet,Biryani Junction,-1986.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000139,2025-03-04,UPI-GOKULDAIRY-gokuldairy@finpay-936776445924-sent,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000140,2025-03-05,SI KAVAC LA 951067,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000141,2025-03-05,UPI-CANTEEN COOP-canteencoo@paynest-191897752255-Paid via app,Office Canteen Coop,-110.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000142,2025-03-05,UPI-RYDO-rydo@quickpay-899821407408-pay,Rydo Cabs,-194.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000143,2025-03-05,ATM CASH KORAMANGALA 723276,ATM Koramangala,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000144,2025-03-06,CC BILL PAY XX4321 NETBANKING,Own account transfer,-18098.37,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000145,2025-03-06,CC PAYMENT CREDIT,Own account transfer,18098.37,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000146,2025-03-07,ECOM PUR STRMNEST 34319358,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000147,2025-03-07,Paid to Zappeat Foods,Zappeat,-648.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000148,2025-03-08,ZAPPEAT*737956,Zappeat,-432.81,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000149,2025-03-08,Payment to Mtrlink Card via wallet,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000150,2025-03-09,Payment to Zpt*Order via wallet,Zappeat,-274.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000151,2025-03-09,Payment to Metrolink via wallet,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000152,2025-03-10,UPI/524798095404/Paid to Rydo Cabs,Rydo Cabs,-98.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000153,2025-03-10,ELECTROH BANGALORE IN,ElectroHub,-3678.83,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000154,2025-03-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000155,2025-03-11,UPI/DR/023600950034/AGNI LPG/finpay/cylinder,Agni LPG Distributors,-945.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000156,2025-03-11,ADD MONEY TO WALLET,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000157,2025-03-11,Money added - bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000158,2025-03-11,Paid to Zptt*Order,Zappeat,-314.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000159,2025-03-12,CODEFORGE*133240,CodeForge Pro,-4999.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000160,2025-03-12,Paid to Reelhouse Cinemas,Reelhouse Cinemas,-741.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000161,2025-03-13,UPI-RAMESH SABZI-rameshsabz@paynest-855601306173-veg,Sabzi Wala Ramesh,-474.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000162,2025-03-13,UPI-ANNAPURNA STORES-annapurnas@finpay-668435788057-pay,Annapurna Kirana Store,-466.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000163,2025-03-14,UPI/CR/456708974178/ORBIT DESIGN STUDIO/freelance invoice,Orbit Design Studio (Client),17400.0,income,SAV-001,Other Income,UPI,SYNTHETIC
+TXN-000164,2025-03-14,ECOM PUR TUNELOOP MUSIC 89942071,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000165,2025-03-14,UPI/344629241874/Paid to City Park Parking,CityPark Parking,-100.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000166,2025-03-15,UPI-NAMMA POWER DISTRIBUTION-nammapower@finpay-448326180580,Namma Power Distribution,-1549.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000167,2025-03-15,ZAPPEAT BANGALORE,Zappeat,-459.81,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000168,2025-03-15,PCD/0251/HIGHWAY /,Highway Fuels,-1285.31,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000169,2025-03-15,REELHSE CINE*233966,Reelhouse Cinemas,-436.05,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000170,2025-03-18,SI TELEWAVE 573255,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000171,2025-03-18,UPI-RAMMESH K-rammeshk@quickpay-584113416222-sent,Sabzi Wala Ramesh,-575.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000172,2025-03-21,UPI/037241892996/Paid to Ramesh Sabzi,Sabzi Wala Ramesh,-170.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000173,2025-03-21,UPI/678992059461/Paid to Udupi Sagar,Udupi Sagar Tiffins,-129.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000174,2025-03-21,UPI/DR/312830246763/9648194029@quickpay/sent,Kartify,-1925.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000175,2025-03-21,UPI/636186569459/Paid to Chappalcorner,Chappal Corner,-1162.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000176,2025-03-22,UPI/DR/512873107859/ZIP AUTO/finpay/pay,ZipAuto,-245.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000177,2025-03-23,DAILY NEEDS SMART BANGALORE,DailyNeeds Supermart,-961.58,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000178,2025-03-23,UPI/611115129047/Paid to Greenleaf,GreenLeaf Organics,-1327.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000179,2025-03-23,UPI/556236402767/Paid to Office Cante,Office Canteen Coop,-94.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000180,2025-03-24,UPI-NIMBUS CANTEEN-nimbuscant@quickpay-392142581822-Paid via app,Office Canteen Coop,-142.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000181,2025-03-25,GRREENLEAF ORGANICS BENGALURU,GreenLeaf Organics,-1864.87,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000182,2025-03-27,UPI-ANNAPURNA-annapurna@okfin-587106690647-sent,Annapurna Kirana Store,-245.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000183,2025-03-27,UPI/DR/373851118310/RYDO*TRIP/paynest/cab,Rydo Cabs,-96.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000184,2025-03-28,Paid to Zappeat Foo,Zappeat,-701.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000185,2025-03-28,SMS ALERT CHG,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-000186,2025-03-29,Payment to Tfnrush via wallet,TiffinRush,-551.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000187,2025-03-30,UPI/DR/876724692561/FRESHBASKET/finpay/Paid via app,FreshBasket Mart,-1900.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000188,2025-03-30,UPI/947630261266/Paid to Cafe Mocha Bean,Cafe Mocha Bean,-665.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000189,2025-03-31,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES PVT LTD-SALARY MAR25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000190,2025-03-31,INTEREST CREDIT SB A/C,Bank Interest,1445.83,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-000191,2025-03-31,INT.PD SB A/C XX2002,Bank Interest,917.83,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-000192,2025-04-01,NEFT DR-FBNK0282079-RVENKATESH-pay,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000193,2025-04-01,UPI/DR/489041590546/RAMESH SBZ/paynest,Sabzi Wala Ramesh,-183.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000194,2025-04-01,UPI-TFNRSUH-tfnrsuh@okfin-369390066696-UPI,TiffinRush,-139.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000195,2025-04-02,ACH D- IRONCORE FITNESS-547772203,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000196,2025-04-03,ACH D- FIBERNET SEPEDLINK-924821950,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000197,2025-04-03,UPI-OFFICE CANTEEN-officecant@finpay-666232685528,Office Canteen Coop,-120.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000198,2025-04-03,ECOM PUR STYL BZR 34180666,StyleBazaar,-1163.36,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000199,2025-04-03,IMPS/P2A/103934670549/SELF/OWN AC XX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000200,2025-04-03,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000201,2025-04-04,UPI-GOKULDAIRY-gokuldairy@okfin-069593605257-Payment,Gokul Dairy,-1860.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000202,2025-04-04,UPI/DR/942451059647/ANNAPURNA KIRANA/quickpay/NA,Annapurna Kirana Store,-385.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000203,2025-04-04,UPI/443073540067/Paid to Tiffinrush,TiffinRush,-384.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000204,2025-04-05,NACH DR KAVACH LIFE ASSURANCE,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000205,2025-04-05,Zipauto order #1952261,ZipAuto,-368.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000206,2025-04-05,CREDIT CARD PAYMENT XXXX4321 628638,Own account transfer,-16127.94,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000207,2025-04-05,PAYMENT RECEIVED - THANK YOU,Own account transfer,16127.94,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000208,2025-04-06,Paid to Zappeat,Zappeat,-376.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000209,2025-04-06,UPI/DR/420604536065/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000210,2025-04-06,Added money from bank a/c XX1001,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000211,2025-04-06,Zipauto Rides order #2258064,ZipAuto,-242.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000212,2025-04-07,STRMNEST BENGALURU,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000213,2025-04-08,POS 4657XXXX8062 DAILYNEEDS SUPERMART BENGALURU KA,DailyNeeds Supermart,-1219.17,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000214,2025-04-08,Paid to Metrolink Recharge,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000215,2025-04-08,Reelhosue order #9689451,Reelhouse Cinemas,-692.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000216,2025-04-10,UPI-RAMESH SABZI-rameshsabz@quickpay-729867524176-Payment,Sabzi Wala Ramesh,-711.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000217,2025-04-10,NACH DR VRIKSHA MF SIP 52829706,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000218,2025-04-11,UPI-NIMBUS CANTEEN-nimbuscant@quickpay-320450539509-pay,Office Canteen Coop,-121.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000219,2025-04-11,PCD/4383/HWY FUELS/BLR,Highway Fuels,-741.53,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000220,2025-04-12,UPI/DR/727699797090/GREENWOOD ROA/quickpay/maintenance,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-000221,2025-04-12,ECOM PUR FRESH BASKET 66509171,FreshBasket Mart,-1866.38,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000222,2025-04-12,BRYNI JUNCTN*061592,Biryani Junction,-922.96,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000223,2025-04-12,UPI/DR/259957605596/WALLETPAY TOPUP/self,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000224,2025-04-12,Wallet top-up from linked bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000225,2025-04-12,Metrolnik order #7055822,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000226,2025-04-13,UPI/DR/791965307433/GREENLEAF/paynest/organic veg,GreenLeaf Organics,-2207.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000227,2025-04-13,Paid to Zappeat,Zappeat,-517.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000228,2025-04-13,UPI/647662385351/Paid to Office Ac,Office Canteen Coop,-165.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000229,2025-04-13,UPI/DR/688199372878/ZIP AUTO/quickpay,ZipAuto,-128.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000230,2025-04-14,UPI/430805625527/Paid to Npdcl Billpay,Namma Power Distribution,-1718.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000231,2025-04-14,TUNELOO,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000232,2025-04-16,UPI-JALNIDHI-jalnidhi@paynest-663386256288-water bill,Jalnidhi Water Services,-357.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000233,2025-04-17,UPI/DR/556873241173/UDUPISAGAR/quickpay,Udupi Sagar Tiffins,-156.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000234,2025-04-18,SI TELEWAVE PO 716319,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000235,2025-04-18,UPI/DR/144866464434/UDUPI SAGAR TIFFINS/quickpay/sent,Udupi Sagar Tiffins,-77.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000236,2025-04-20,ECOM PUR SURAKSHASHIELD HEALTH 28866277,SurakshaShield Health Insurance,-18500.0,expense,CC-001,Insurance,Credit Card,SYNTHETIC
+TXN-000237,2025-04-21,UPI/DR/358214863425/ZIP AUTO/finpay/UPI,ZipAuto,-121.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000238,2025-04-21,HOMENEST*076592,HomeNest Decor,-1960.96,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000239,2025-04-22,ZAPPEAT FOODS*655523,Zappeat,-386.22,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000240,2025-04-23,UPI/836314092947/Paid to Agni Distribbutors,Agni LPG Distributors,-930.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000241,2025-04-23,ZAPPEAT*877318,Zappeat,-479.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000242,2025-04-23,CAFEMOCHABN  IN,Cafe Mocha Bean,-393.46,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000243,2025-04-23,SPICERTE KTCHN*819326,Spice Route Kitchen,-670.8,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000244,2025-04-25,UPI-CITYPARK-citypark@okfin-282699021655,CityPark Parking,-40.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000245,2025-04-25,ELECTRO HUB BENGALURU IN,ElectroHub,-2637.06,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000246,2025-04-25,NWD INDRNGR BLR 257830,ATM Indiranagar,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000247,2025-04-28,UPI/092103945339/Paid to Zipauto R,ZipAuto,-395.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000248,2025-04-28,UPI/DR/902306754752/ZIPT/paynest/Payment,ZipAuto,-247.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000249,2025-04-28,UPI/DR/340336554390/PUSTAK BOOK DEPOT/quickpay,Pustak Book Depot,-1364.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000250,2025-04-29,DAILYNEEDS SUPERMART BANGALORE IN,DailyNeeds Supermart,-921.28,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000251,2025-04-30,SAL CR NIMBUS TECHNOLOGIES APR 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000252,2025-04-30,ADD MONEY TO WALLET,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000253,2025-04-30,Added money from bank a/c XX1001,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000254,2025-04-30,Payment to Tiffinrush via wallet,TiffinRush,-225.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000255,2025-04-30,UPI/358579871207/Paid to Rydo Cabs,Rydo Cabs,-363.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000256,2025-04-30,UPI/DR/346576466545/CAREWEL CHMST/finpay/Paid via app,CareWell Chemist,-197.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000257,2025-05-01,IMPS/P2A/991773449420/R VENKAATESH/Paid via app,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000258,2025-05-01,TRAINTIX *981916,TrainTix Booking,-2693.94,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000259,2025-05-01,UPI/DR/992059494726/CAREWELL/paynest/sent,CareWell Chemist,-732.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000260,2025-05-01,ECOM PUR PLAY ARENA 06009196,PlayArena Gaming,-497.34,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000261,2025-05-02,NACH DR IRONCORE,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000262,2025-05-02,UPI/DR/493608179828/GOKUL MILK/okfin/milk,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000263,2025-05-02,UPI-CITY PAR KPARKING-cityparkpa@paynest-003940834327-Payment,CityPark Parking,-40.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000264,2025-05-02,ATM CASH MGROAD 640353,ATM MG Road,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000265,2025-05-03,NACH DR SPEEDLINK BB,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000266,2025-05-03,UPI/529695610399/Paid to Udupi Sagar Tiffins,Udupi Sagar Tiffins,-202.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000267,2025-05-04,TRF TO OWN A/C XXXX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000268,2025-05-04,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000269,2025-05-05,SI KAVACH LIFE 690632,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000270,2025-05-05,CARD DUES PAID XX4321,Own account transfer,-31768.42,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000271,2025-05-05,PAYMENT RECEIVED BBPS,Own account transfer,31768.42,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000272,2025-05-06,Paid to Reelhse Cine,Reelhouse Cinemas,-1094.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000273,2025-05-07,STREAMNEST.TV  IN,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000274,2025-05-07,UPI/DR/505402220791/FREHSBASKET MART/finpay/pay,FreshBasket Mart,-1433.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000275,2025-05-07,UPI-OFFICE CANTEEN-officecant@quickpay-128983136488-UPI,Office Canteen Coop,-98.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000276,2025-05-07,UPI/653355684387/Paid to Office Canteen,Office Canteen Coop,-149.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000277,2025-05-09,UPI-UDUPI SAGAR TIFFINS-udupisagar@paynest-047596635294-breakfast,Udupi Sagar Tiffins,-86.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000278,2025-05-10,ZPPEAT BENGALURU KA,Zappeat,-421.65,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000279,2025-05-10,UPI/DR/276725257810/CANTEEN COOP/okfin/UPI,Office Canteen Coop,-55.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000280,2025-05-10,NACH DR VRIKSHA MF SIP 94893467,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000281,2025-05-11,UPI-NPDCL BILLPAY-npdclbillp@paynest-753609093458-electricity bill,Namma Power Distribution,-1956.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000282,2025-05-11,POS 4772XXXX9331 DAILY NEEDS SMART,DailyNeeds Supermart,-1292.59,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000283,2025-05-11,UPI/050661021387/Paid to Canteen Coop,Office Canteen Coop,-112.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000284,2025-05-11,UPI/DR/696042218470/RYDO*TRIP/paynest/pay,Rydo Cabs,-119.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000285,2025-05-11,ECOM PUR HWY FUELS 77498133,Highway Fuels,-1616.48,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000286,2025-05-12,UPI/DR/708474775284/METROLINK RECHARGE/paynest,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000287,2025-05-13,ECOM PUR BRYNI JUNCTN 11114449,Biryani Junction,-670.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000288,2025-05-14,TUNELOOP MUSIC*408894,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000289,2025-05-14,Zappeat order #6386917,Zappeat,-272.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000290,2025-05-14,Zipauto order #7091485,ZipAuto,-393.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000291,2025-05-14,REELHOUSE CINEMAS BLR IN,Reelhouse Cinemas,-845.96,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000292,2025-05-15,UPI/DR/968529359940/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000293,2025-05-15,Money added - bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000294,2025-05-15,Paid to Zpt*Order,Zappeat,-320.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000295,2025-05-15,Paid to Mtrlink Card,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000296,2025-05-16,Payment to Zpt**Order via wallet,Zappeat,-421.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000297,2025-05-17,UPI-WALLET LOAD-7917026648,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000298,2025-05-17,Money added - bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000299,2025-05-17,Payment to Zappeat via wallet,Zappeat,-508.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000300,2025-05-17,MOOCHA BEAN*207958,Cafe Mocha Bean,-447.44,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000301,2025-05-18,SI TELEWAVE POSTPAID 250433,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000302,2025-05-18,UPI/DR/358976358275/ANNAPURNA STRES/quickpay,Annapurna Kirana Store,-361.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000303,2025-05-18,UPI-MOCHA BEAN-mochabean@quickpay-034303799669-coffee,Cafe Mocha Bean,-1389.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000304,2025-05-18,ECOM PUR HIGHWAY FUELS 21182307,Highway Fuels,-1796.86,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000305,2025-05-18,ELCTROHUB DIGITAL*000546,ElectroHub,-1046.48,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000306,2025-05-18,ATM WDL MG ROAD 170295,ATM MG Road,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000307,2025-05-19,UPI-RYDO*TRIP-rydo*trip@finpay-063288532610,Rydo Cabs,-316.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000308,2025-05-19,STYLBZR*739916,StyleBazaar,-1881.05,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000309,2025-05-21,UPI/DR/611451792961/RAAMESH SABZI/quickpay/sent,Sabzi Wala Ramesh,-588.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000310,2025-05-22,ECOM PUR ZAPPEAT 59177318,Zappeat,-234.13,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000311,2025-05-23,UPI-ANNAPURNA-annapurna@quickpay-068638751757-monthly ration,Annapurna Kirana Store,-380.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000312,2025-05-24,UPI-ANNAPURNA KIRANA-annapurnak@quickpay-706634797458-kirana,Annapurna Kirana Store,-350.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000313,2025-05-24,Zipauto order #7979838,ZipAuto,-128.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000314,2025-05-25,Payment to Rydo Cabs via wallet,Rydo Cabs,-204.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000315,2025-05-25,POS 4107XXXX5293 CAREWLEL CHEMIST BENGALURU,CareWell Chemist,-847.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000316,2025-05-26,UPI-ANNPRN STRS-annprnstrs@finpay-620218657877-sent,Annapurna Kirana Store,-273.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000317,2025-05-26,UPI/DR/292054055427/UDUPI SAGAR/quickpay/Paid via app,Udupi Sagar Tiffins,-58.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000318,2025-05-26,UPI/DR/884660750198/KRTFY NLN/quickpay/NA,Kartify,-1413.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000319,2025-05-27,UPI/DR/124047677518/ZIP AUTO/quickpay/NA,ZipAuto,-220.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000320,2025-05-28,UPI/DR/557703282386/GREEN LEAF ORG/okfin/Payment,GreenLeaf Organics,-1956.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000321,2025-05-28,UPI/DR/984805197934/OFFICE  CANTE/paynest/Payment,Office Canteen Coop,-151.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000322,2025-05-28,UPI-HOMENEST-homenest@quickpay-522318796983,HomeNest Decor,-3066.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000323,2025-05-29,UPI/DR/926962566282/9327975605@paynest/sent,FreshBasket Mart,-1471.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000324,2025-05-29,UPI-ZIPAUTO RIDES-zipautorid@quickpay-130647530697-Payment,ZipAuto,-191.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000325,2025-05-29,STYLBZR BLR IN,StyleBazaar,-1682.06,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000326,2025-05-30,SAL CR NIMBUS TECHNOLOGIES MAY 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000327,2025-05-31,ZPT*ORDER BLR,Zappeat,-500.59,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000328,2025-06-01,Paid to Tiffin Rush,TiffinRush,-406.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000329,2025-06-02,IMPS/P2A/603217895972/RVENKTAESH/Payment,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000330,2025-06-02,SI IRONCORE 610728,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000331,2025-06-02,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000332,2025-06-02,IMPS CR FROM OWN A/C XXXX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000333,2025-06-03,ACH D- SPEEDLINK BB-080032706,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000334,2025-06-03,ZPT*ORER BLR IN,Zappeat,-444.53,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000335,2025-06-04,DAILY NEDS SMART  IN,DailyNeeds Supermart,-946.69,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000336,2025-06-04,UPI/521774470604/Paid to Rydo*Trip,Rydo Cabs,-109.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000337,2025-06-05,SI KAVACH LIFE ASSURANCE 830191,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000338,2025-06-05,UPI/DR/764288949052/GOKULDAIR/okfin/Paid via app,Gokul Dairy,-1860.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000339,2025-06-06,REFUND STYLEBAZAAR 44181905,StyleBazaar,1682.06,refund,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000340,2025-06-06,UPI-RAMESH SAZI-rameshsazi@paynest-833809642431-veg,Sabzi Wala Ramesh,-488.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000341,2025-06-06,UPI/DR/027404274000/UDUPI SAGAR/okfin/UPI,Udupi Sagar Tiffins,-119.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000342,2025-06-07,STREAMNEST*758186,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000343,2025-06-07,UPI/426728215980/Paid to Udupisagar,Udupi Sagar Tiffins,-75.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000344,2025-06-07,UPI/549627927903/Paid to Udupi Sgr,Udupi Sagar Tiffins,-200.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000345,2025-06-07,CREDIT CARD PAYMENT XXXX4321 880682,Own account transfer,-16200.92,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000346,2025-06-07,CC PAYMENT CREDIT,Own account transfer,16200.92,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000347,2025-06-08,UPI/DR/822073223747/AGNI DIST/okfin/NA,Agni LPG Distributors,-905.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000348,2025-06-09,UPI/CR/599212676008/ORBIT DESIGN STUDIO/freelance invoice,Orbit Design Studio (Client),19500.0,income,SAV-001,Other Income,UPI,SYNTHETIC
+TXN-000349,2025-06-09,UPI/DR/045723165170/ZIAUTO/quickpay/Payment,ZipAuto,-328.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000350,2025-06-09,POS 4427XXXX3249 CAREWELL BANGALORE,CareWell Chemist,-225.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000351,2025-06-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000352,2025-06-11,Payment to Zappeat via wallet,Zappeat,-347.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000353,2025-06-11,Paid to Rydo*Trip,Rydo Cabs,-590.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000354,2025-06-12,UPI/DR/985819060966/GREENLEAF ORGANICS/quickpay/sent,GreenLeaf Organics,-1270.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000355,2025-06-12,PCD/8127/FRESH BSKT/BENGALURU KA,FreshBasket Mart,-1463.51,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000356,2025-06-13,SI NPDCL BILLPAY 734670,Namma Power Distribution,-1306.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000357,2025-06-13,UPI/170540967968/Paid to Canteen,Office Canteen Coop,-150.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000358,2025-06-14,ECOM PUR TUNELOOP*PREMIUM 27501010,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000359,2025-06-14,Payment to Zipauto Rides via wallet,ZipAuto,-233.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000360,2025-06-14,UPI/DR/302348477366/METROLINK RECHARGE/finpay/metro card,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000361,2025-06-16,KARTIFY ONLI*195795,Kartify,-4816.74,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000362,2025-06-17,UPI/DR/437167869556/JALNIDHI/okfin/NA,Jalnidhi Water Services,-340.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000363,2025-06-17,UPI/DR/467322539535/ANNAPURNA KIRANA/finpay/monthly ration,Annapurna Kirana Store,-306.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000364,2025-06-17,Paid to Tiffin Rush,TiffinRush,-761.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000365,2025-06-18,NACH DR TELEWAVE POSTPAID,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000366,2025-06-18,UPI/DR/341675453353/ANNAPURNA/quickpay,Annapurna Kirana Store,-299.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000367,2025-06-20,UPI/DR/660367253391/RAMESH SABZI/paynest/pay,Sabzi Wala Ramesh,-240.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000368,2025-06-20,UPI/676127241115/Paid to Udupisagar,Udupi Sagar Tiffins,-87.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000369,2025-06-20,UPI/DR/900471585202/CAREWELL CHEMIST/finpay,CareWell Chemist,-258.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000370,2025-06-21,SKYVAULT BENGALURU KA IN,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000371,2025-06-21,UPI/DR/660921346843/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000372,2025-06-21,Wallet top-up from linked bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000373,2025-06-21,Tiffinrush order #1345016,TiffinRush,-565.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000374,2025-06-22,ECOM PUR ZAPPEAT 13358225,Zappeat,-321.04,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000375,2025-06-22,Bryni Junctn order #8635545,Biryani Junction,-1188.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000376,2025-06-22,UPI/476199726605/Paid to Metrolink Recharge,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000377,2025-06-22,UPI/DR/638352350201/CHAPPALCORNER/paynest,Chappal Corner,-1896.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000378,2025-06-24,UPI-WALLET LOAD-4105494854,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000379,2025-06-24,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000380,2025-06-24,Paid to Zpt*Order,Zappeat,-412.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000381,2025-06-24,UPI/523362514885/Paid to Rydo Cabs,Rydo Cabs,-318.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000382,2025-06-24,NWD MG ROAD BLR 281161,ATM MG Road,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000383,2025-06-25,UPI/DR/436204060375/ANNAPURNA KIRANA/finpay/pay,Annapurna Kirana Store,-233.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000384,2025-06-25,ECOM PUR ZAPPEAT 29011902,Zappeat,-424.18,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000385,2025-06-25,UPI/765143984992/Paid to Canteen Coop,Office Canteen Coop,-64.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000386,2025-06-25,ECOM PUR STYLEBAZAAR 37518749,StyleBazaar,-3971.86,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000387,2025-06-26,Tiffin Rush refund credited,TiffinRush,761.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000388,2025-06-26,SKILLSPRING BANGALORE IN,SkillSpring Online,-3499.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-000389,2025-06-27,UPI/DR/940338463964/9546510695@finpay/pay,Annapurna Kirana Store,-375.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000390,2025-06-27,UPI/DR/010049185979/UDUPI SAGAR/paynest/sent,Udupi Sagar Tiffins,-110.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000391,2025-06-28,GREENLEAF BANGALORE IN,GreenLeaf Organics,-1053.03,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000392,2025-06-28,UPI/154576666610/Paid to Nimbus Canteen,Office Canteen Coop,-70.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000393,2025-06-28,PCD/8838/HIGHWAY FUELS/BENGALURU,Highway Fuels,-2127.44,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000394,2025-06-28,SMS CHRGS,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-000395,2025-06-30,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES PVT LTD-SALARY JUN25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000396,2025-06-30,INT.PD:01-JUN-25,Bank Interest,1355.01,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-000397,2025-06-30,INT.PD SB A/C XX2002,Bank Interest,1026.49,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-000398,2025-06-30,UPI/DR/249766039587/SPICERTE KTCHN/quickpay/sent,Spice Route Kitchen,-1043.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000399,2025-07-02,IMPS/P2A/438172602825/VENKATESH R/sent,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000400,2025-07-02,NACH DR IRONCORRE GYM,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000401,2025-07-02,UPI-PAYMENT-204564932078,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000402,2025-07-02,UPI/DR/372017236223/RAMESH SABZI/quickpay/veg,Sabzi Wala Ramesh,-269.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000403,2025-07-03,ACH D- FIBERNET-534036629,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000404,2025-07-04,CR REVERSAL ZAPPEAT,Zappeat,412.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000405,2025-07-04,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000406,2025-07-04,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000407,2025-07-05,ACH D- KAVACH LIFE-109802458,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000408,2025-07-06,UPI/DR/854487685721/9693492542@quickpay/,TiffinRush,-392.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000409,2025-07-06,Zpt*Order order #7649829,Zappeat,-410.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000410,2025-07-06,CREDIT CARD PAYMENT XXXX4321 524569,Own account transfer,-15791.01,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000411,2025-07-06,CC PAYMENT CREDIT,Own account transfer,15791.01,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000412,2025-07-07,STREAMNST BENGALURU,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000413,2025-07-07,DAILYNEEDS SUPERMART BENGALURU IN,DailyNeeds Supermart,-1678.61,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000414,2025-07-07,UPI-CLRPATH-clrpath@finpay-707340801018,ClearPath Diagnostics,-1246.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000415,2025-07-08,ZAPPEAT FOODS*178696,Zappeat,-335.25,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000416,2025-07-08,UPI/DR/092056757412/OFFICE CANTEEN/paynest/Paid via app,Office Canteen Coop,-79.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000417,2025-07-08,UPI-CANTEEN -canteen@finpay-741176564276-Paid via app,Office Canteen Coop,-146.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000418,2025-07-09,ATM CASHH KORAMANGALA 659278,ATM Koramangala,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000419,2025-07-10,Payment to Biryani Junction via wallet,Biryani Junction,-889.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000420,2025-07-10,NACH DR VRIKSHA MF SIP 66501701,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000421,2025-07-11,UPI-AGNI GAS AGENCY-agnigasage@quickpay-257074857351-cylinder,Agni LPG Distributors,-945.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000422,2025-07-12,UPI-GRNWOOD RES ASSN-grnwoodres@paynest-878890647794-maintenance,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-000423,2025-07-12,UPI-PAYMENT-026030277810,Udupi Sagar Tiffins,-112.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000424,2025-07-12,UPI/085481262465/Paid to Rydo*Trip,Rydo Cabs,-250.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000425,2025-07-13,UPI-PAYMENT-489044670870,Namma Power Distribution,-981.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000426,2025-07-13,PLAYARENA GAMING*690013,PlayArena Gaming,-437.85,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000427,2025-07-14,TUNELOOP MUSIC BANGALORE,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000428,2025-07-14,UPI-RAMESH SABZI-rameshsabz@okfin-419809679056-Paid via app,Sabzi Wala Ramesh,-315.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000429,2025-07-14,Payment to Metrolink Recharge via wallet,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000430,2025-07-15,ZAPPEAT FOODS BLR,Zappeat,-275.1,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000431,2025-07-15,Payment to Tfnrush via wallet,TiffinRush,-485.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000432,2025-07-15,UPI/DR/001099590254/UDUPI SAGAR/finpay/breakfast,Udupi Sagar Tiffins,-55.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000433,2025-07-15,UPI-RYDO*TRIP-rydo*trip@finpay-912102636918-cab,Rydo Cabs,-647.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000434,2025-07-18,NACH DR TELEWAVE MOBILE,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000435,2025-07-18,UPI/542951685147/Paid to Zipauto Rides,ZipAuto,-258.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000436,2025-07-19,UPI/076509217182/Paid to Green Leaf Org,GreenLeaf Organics,-1021.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000437,2025-07-20,UPI/DR/205104343937/RAMESH SABZI/finpay/NA,Sabzi Wala Ramesh,-185.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000438,2025-07-21,ECOM PUR SKYVLT STORAGE 77952154,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000439,2025-07-22,Zpt*Order order #8365184,Zappeat,-193.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000440,2025-07-22,UPI/684333833868/Paid to Rydo,Rydo Cabs,-470.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000441,2025-07-22,STYLBZR*481323,StyleBazaar,-1619.3,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000442,2025-07-23,UPI/523202426174/Paid to Annapurna Stores,Annapurna Kirana Store,-232.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000443,2025-07-24,UPI/DR/131854563145/RAMESH SABZI/paynest/NA,Sabzi Wala Ramesh,-498.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000444,2025-07-24,ECOM PUR BRYNI JUNCTN 44764842,Biryani Junction,-683.29,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000445,2025-07-25,UPI/924017234065/Paid to Spice Route Kitchen,Spice Route Kitchen,-658.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000446,2025-07-25,UPI-OFFICE CANTEEN-officecant@okfin-833317007758-canteen,Office Canteen Coop,-62.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000447,2025-07-25,Payment to Zipauto via wallet,ZipAuto,-424.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000448,2025-07-25,Metrolink Recharge order #0616272,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000449,2025-07-25,POS 4331XXXX5263 HIGHWAY FUELS BLR,Highway Fuels,-1542.29,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000450,2025-07-26,UPI/DR/992651498969/ZIPAUTO RIDE/okfin/Payment,ZipAuto,-439.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000451,2025-07-26,UPI/426263375038/Paid to City Park Parking,CityPark Parking,-100.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000452,2025-07-26,UPI/DR/704575622853/9703337018@okfin/UPI,HomeNest Decor,-3295.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000453,2025-07-27,POS 4596XXXX4129 DAILYNEEDS SUPERMART BANGALORE,DailyNeeds Supermart,-1315.32,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000454,2025-07-27,POS 4898XXXX0306 FRESHBASKET MART BENGALURU,FreshBasket Mart,-1035.99,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000455,2025-07-29,UPI/DR/220627658164/NIMBUS CANTEEN/quickpay/canteen,Office Canteen Coop,-116.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000456,2025-07-30,BIRYANI JUNCTION BANGALORE,Biryani Junction,-748.09,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000457,2025-07-30,Paid to Rydo Cabs,Rydo Cabs,-201.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000458,2025-07-31,UPI/754767373315/Paid to Udupi Sagar,Udupi Sagar Tiffins,-247.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000459,2025-07-31,UPI/189247368108/Paid to Rydo,Rydo Cabs,-250.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000460,2025-08-01,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES PVT LTD-SALARY JUL25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000461,2025-08-01,UPI/913652898599/Paid to Zip T,ZipAuto,-141.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000462,2025-08-01,UPI-LINGUA ACAD-linguaacad@paynest-232972990126-NA,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000463,2025-08-02,NEFT DR-FBNK0466653-R VENKATESH-rent,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000464,2025-08-02,SI IRONCORE 455632,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000465,2025-08-03,CR REVERSAL STYYLE BAZAAR,StyleBazaar,1619.3,refund,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000466,2025-08-03,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000467,2025-08-03,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000468,2025-08-04,ACH D- FIBERNET-247078721,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000469,2025-08-04,UPI/DR/545732835633/GOKUL M/paynest/milk bill,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000470,2025-08-05,NACH DR KAVACHL A,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000471,2025-08-05,CC BILL PAY XX4321 NETBANKING,Own account transfer,-7773.49,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000472,2025-08-05,CC PAYMENT CREDIT,Own account transfer,7773.49,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000473,2025-08-07,STREAMNEST*872748,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000474,2025-08-07,ZAPPEAT BANGALORE IN,Zappeat,-293.05,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000475,2025-08-07,PCD/1983/HWY FUELS/BENGALURU KA,Highway Fuels,-1022.16,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000476,2025-08-07,UPI/403644684594/Paid to Carewelchmst,CareWell Chemist,-233.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000477,2025-08-07,UPI-WALLET LOAD-8859852756,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000478,2025-08-07,Wallet top-up from linked bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000479,2025-08-07,Reelhouse order #1117269,Reelhouse Cinemas,-595.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000480,2025-08-09,FRESHBASKET BENGALURU KA,FreshBasket Mart,-1993.66,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000481,2025-08-10,NACH DR NAMMA POWER DISTRIBUTION,Namma Power Distribution,-887.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000482,2025-08-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000483,2025-08-11,UPI/DR/833899656755/METROLINK RECHARGE/okfin/metro card,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000484,2025-08-12,UPI-RYDO-rydo@finpay-749181790051-cab,Rydo Cabs,-142.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000485,2025-08-14,TUNELOOP BANGALORE,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000486,2025-08-14,MOCHA BEAN BENGALURU IN,Cafe Mocha Bean,-731.15,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000487,2025-08-14,UPI/DR/548437861256/NIMBUS CANTEEN/paynest/UPI,Office Canteen Coop,-75.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000488,2025-08-14,REELHOUSE CINEMAS BENGALURU,Reelhouse Cinemas,-383.64,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000489,2025-08-15,PCD/8698/DAILYNEEDS SUPERMART/BENGALURU KA,DailyNeeds Supermart,-1519.76,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000490,2025-08-15,Payment to Zappeat via wallet,Zappeat,-309.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000491,2025-08-15,UPI/DR/121963738311/SPICERTE KTCHN/okfin/dinner,Spice Route Kitchen,-843.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000492,2025-08-15,UPI/DR/719260891317/ZIP UTO/finpay/UPI,ZipAuto,-404.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000493,2025-08-16,UPI-WALLET LOAD-8854261986,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000494,2025-08-16,Wallet top-up from linked bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000495,2025-08-16,Payment to Tiffinrush via wallet,TiffinRush,-626.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000496,2025-08-17,UPI-ANNAPURNNA STORES-annapurnna@quickpay-922268372608-kirana,Annapurna Kirana Store,-457.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000497,2025-08-17,ECOM PUR ZAPPEAT 45217394,Zappeat,-223.46,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000498,2025-08-17,SPICE R BLR,Spice Route Kitchen,-1242.74,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000499,2025-08-17,UPI/850171759010/Paid to Office Canteen,Office Canteen Coop,-102.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000500,2025-08-17,UPI-OFFICE CANTEEN-officecant@quickpay-755373383428-canteen,Office Canteen Coop,-130.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000501,2025-08-17,UPI-RYDO-rydo@finpay-030431503877-Paid via app,Rydo Cabs,-173.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000502,2025-08-18,Payment to Zpapeat via wallet,Zappeat,-741.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000503,2025-08-18,POS 4499XXXX6039 HIGHWAY FUELS BANGALORE,Highway Fuels,-1104.32,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000504,2025-08-19,ACH D- TELEWAVE POSTPAID-058528429,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000505,2025-08-19,UPI-RAMESH SABZI-rameshsabz@finpay-663840185526-Paid via app,Sabzi Wala Ramesh,-213.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000506,2025-08-19,UPI/310288401284/Paid to Tiffin Rush,TiffinRush,-550.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000507,2025-08-19,Paid to Tiffinrush,TiffinRush,-453.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000508,2025-08-20,UPI/193749757779/Paid to Jalnidhi,Jalnidhi Water Services,-322.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000509,2025-08-20,UPI/594914578640/Paid to Greenleaf,GreenLeaf Organics,-2526.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000510,2025-08-20,ECOM PUR FRESHBASK 35587014,FreshBasket Mart,-996.29,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000511,2025-08-20,UPI/DR/040764238722/NIMBUS CANTEEN/finpay/canteen,Office Canteen Coop,-122.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000512,2025-08-20,UPI/DR/913819493775/CHAPPALCORNER/quickpay/sent,Chappal Corner,-2379.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000513,2025-08-21,SKYVLT STORAGE*440765,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000514,2025-08-21,UPI/429885282016/Paid to Rydo*Trip,Rydo Cabs,-196.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000515,2025-08-21,UPI-CLRPATH-clrpath@okfin-789446189425-Payment,ClearPath Diagnostics,-1448.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000516,2025-08-22,UPI-PAYMENT-779132016045,GreenLeaf Organics,-787.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000517,2025-08-22,REV-TFNRUSH-640665,TiffinRush,453.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000518,2025-08-22,UPI/DR/551480539751/CANTEEN COOP/finpay/pay,Office Canteen Coop,-198.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000519,2025-08-23,UPI-RAMESH K-rameshk@finpay-787412777478-NA,Sabzi Wala Ramesh,-302.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000520,2025-08-23,UPI/199785525258/Paid to Annapurna Stoers,Annapurna Kirana Store,-219.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000521,2025-08-23,Paid to Zippauto,ZipAuto,-165.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000522,2025-08-23,UPI/887418697506/Paid to Carewell Chemist,CareWell Chemist,-785.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000523,2025-08-25,ECOM PUR CARD ANNUAL FEE 55224370,Card Annual Fee,-589.82,expense,CC-001,Fees & Charges,Credit Card,SYNTHETIC
+TXN-000524,2025-08-27,UPI/693947146805/Paid to Office Canteen,Office Canteen Coop,-106.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000525,2025-08-27,UPI-UDUPISAGAR-udupisagar@quickpay-295046217946-Payment,Udupi Sagar Tiffins,-121.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000526,2025-08-27,Paid to Zipauto Rides,ZipAuto,-273.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000527,2025-08-27,UPI-MTRLINK CARD-mtrlinkcar@quickpay-888349472529-metro card,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000528,2025-08-28,ADD MONEY TO WALLET,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000529,2025-08-28,Wallet top-up from linked bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000530,2025-08-28,Payment to Zappeat via wallet,Zappeat,-481.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000531,2025-08-28,SPICE ROOUT BENGALURU IN,Spice Route Kitchen,-951.55,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000532,2025-08-28,KARTIFY.IN,Kartify,-3713.43,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000533,2025-08-29,NIMBUS TECH PVT LTD SALARY FOR AUG25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000534,2025-08-29,UPI/318054474007/Paid to Ramesh Sabzi,Sabzi Wala Ramesh,-291.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000535,2025-08-30,UPI/DR/200857437592/ZIPAUTO/finpay/UPI,ZipAuto,-410.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000536,2025-08-31,UPI-OFFICE CANTEEN-officecant@quickpay-437806066415-UPI,Office Canteen Coop,-235.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000537,2025-08-31,ATM WDL INDIRANAGAR 855794,ATM Indiranagar,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000538,2025-09-01,IMPS/P2A/890533245906/R VENKATESH,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000539,2025-09-01,UPI/265923415957/Paid to Gokl Mlk,Gokul Dairy,-1800.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000540,2025-09-01,ZAPPEAT FOODS BANGALORE IN,Zappeat,-417.6,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000541,2025-09-01,UPI/031985426804/Paid to Zip Auto,ZipAuto,-418.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000542,2025-09-02,NACH DR IRONCORE GYM,IronCore Fitness,-1800.0,expense,SAV-001,Subscriptions,Auto-debit,SYNTHETIC
+TXN-000543,2025-09-02,UPI-TIFFIN RUSH-tiffinrush@finpay-185866833476-pay,TiffinRush,-307.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000544,2025-09-02,Paid to Zappeat,Zappeat,-291.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000545,2025-09-03,SI SPEEDLINK BB 508998,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000546,2025-09-03,UPI/DR/749876026734/ANNAPURNA STORES/finpay,Annapurna Kirana Store,-837.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000547,2025-09-03,Payment to Zappeat Foods via wallet,Zappeat,-156.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000548,2025-09-03,UPI-OFFICE CANTEEEN-officecant@okfin-564263666197-canteen,Office Canteen Coop,-92.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000549,2025-09-03,Paid to Rydoo Cabs,Rydo Cabs,-303.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000550,2025-09-03,UPI-DR SANJ-drsanj@quickpay-350873777566-consultation,Sanjeevani Clinic,-800.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000551,2025-09-03,IMPS/P2A/055417439286/SELF/OWN AC XX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000552,2025-09-03,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000553,2025-09-04,UPI-UDUPI SAGAR-udupisagar@okfin-749907994077,Udupi Sagar Tiffins,-89.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000554,2025-09-04,UPI-LING CD-lingcd@paynest-346056266309-Payment,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000555,2025-09-05,NACH DR KAVACH LIFE ASSURANCE,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000556,2025-09-05,UPI-ANNAPPU-annappu@paynest-231304404554,Annapurna Kirana Store,-495.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000557,2025-09-05,CC BILL PAY XX4321 NETBANKING,Own account transfer,-11495.49,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000558,2025-09-05,PAYMENT RECEIVED - THANK YOU,Own account transfer,11495.49,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000559,2025-09-06,Paid to Zappt,Zappeat,-234.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000560,2025-09-06,ECOM PUR HGHWY FL STN 01677740,Highway Fuels,-1988.94,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000561,2025-09-07,ECOM PUR STREAMNEST.TV 64019798,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000562,2025-09-07,ECOM PUR DAILY NEEDS SMART 49766673,DailyNeeds Supermart,-1181.55,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000563,2025-09-08,Payment to Zip Auto via wallet,ZipAuto,-155.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000564,2025-09-08,UPI-MTRLINK CARD-mtrlinkcar@paynest-973746854115,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000565,2025-09-08,SKILLSPRNG BENGALURU KA IN,SkillSpring Online,-3499.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-000566,2025-09-10,UPI-CATNEEN COOP-catneencoo@okfin-802077725251-Paid via app,Office Canteen Coop,-125.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000567,2025-09-10,UPI-UDUPI SAGAR TIFFINS-udupisagar@okfin-498231159534-NA,Udupi Sagar Tiffins,-58.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000568,2025-09-10,NACH DR VRIKSHA MF SIP 44448583,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000569,2025-09-11,UPI-PAYMENT-116177398015,ZipAuto,-408.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000570,2025-09-12,PCD/6565/FRESH BASKET/BENGALURU,FreshBasket Mart,-1338.8,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000571,2025-09-12,UPI-WALLET LOAD-2849891889,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000572,2025-09-12,Added money from bank a/c XX1001,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000573,2025-09-12,Payment to Biryani Jn via wallet,Biryani Junction,-2001.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000574,2025-09-14,UPI-NPDCL BILLPAY-npdclbillp@quickpay-813047005428-Payment,Namma Power Distribution,-1057.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000575,2025-09-14,UPI/DR/088648233031/9296027308@paynest/Paid via app,Agni LPG Distributors,-918.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000576,2025-09-14,ECOM PUR TUNELOOP*PREMIUM 97559995,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000577,2025-09-15,UPI-ANNAPURNA KIRANA-annapurnak@finpay-468692581805-monthly ration,Annapurna Kirana Store,-298.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000578,2025-09-16,UPI/DR/714351848371/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000579,2025-09-16,Money added - bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000580,2025-09-16,Payment to Reelhouse via wallet,Reelhouse Cinemas,-847.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000581,2025-09-16,ATM WDL MG RD 106053,ATM MG Road,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000582,2025-09-17,UPI-UDUPI SAGAR TIFFINS-udupisagar@quickpay-490394051901-sent,Udupi Sagar Tiffins,-167.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000583,2025-09-17,UPI/DR/078117251394/ZIP AUTO/quickpay/pay,ZipAuto,-239.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000584,2025-09-18,Zpt*Oredr order #0562701,Zappeat,-498.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000585,2025-09-19,ACH D- TELEWAVE-851850638,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000586,2025-09-19,UPI/DR/701759220715/ANNAPURNA STORES/quickpay/Payment,Annapurna Kirana Store,-362.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000587,2025-09-19,SPICE ROUTE KITCHEN*910830,Spice Route Kitchen,-753.47,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000588,2025-09-20,Zappeat Foods order #2499869,Zappeat,-488.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000589,2025-09-21,SKYVAULT CLOUD BLR IN,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000590,2025-09-21,UPI/DR/125930448645/SPICE ROUTE KITCHEN/paynest,Spice Route Kitchen,-470.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000591,2025-09-21,POS 4057XXXX8519 CAREWEL CHMST,CareWell Chemist,-322.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000592,2025-09-22,UPI/396017822573/Paid to Homenes,HomeNest Decor,-1228.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000593,2025-09-23,FRESHBASKET MART BANGALORE IN,FreshBasket Mart,-2581.82,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000594,2025-09-23,DAILYN EEDS SMART BANGALORE,DailyNeeds Supermart,-1579.73,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000595,2025-09-24,ECOM PUR ZAPPT 81526921,Zappeat,-515.06,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000596,2025-09-24,UPI-PAYMENT-897590158493,Office Canteen Coop,-83.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000597,2025-09-24,ADD MONEY TO WALLET,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000598,2025-09-24,Money added - bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000599,2025-09-24,Paid to Metrolink,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000600,2025-09-25,UPI/DR/607063397711/SPICERTE KTCHN/quickpay/dinner,Spice Route Kitchen,-1977.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000601,2025-09-25,Zipauto Rides order #4221354,ZipAuto,-357.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000602,2025-09-26,UPI-UDUPI SAGAR TIFFINS-udupisagar@quickpay-991193633592-breakfast,Udupi Sagar Tiffins,-104.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000603,2025-09-26,UPI-ZIP AUTO-zipauto@finpay-933380877487-Paid via app,ZipAuto,-240.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000604,2025-09-26,UPI/DR/078417483196/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000605,2025-09-26,Added money from bank a/c XX1001,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000606,2025-09-26,Paid to Reelhouse,Reelhouse Cinemas,-732.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000607,2025-09-28,SMS ALERT CHARGES,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-000608,2025-09-29,UPI/DR/809680415224/ZIPAUTO RIDES/quickpay/sent,ZipAuto,-103.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000609,2025-09-29,HOME NEEST*192737,HomeNest Decor,-2408.75,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000610,2025-09-29,ECOM PUR KARTIFY 78668699,Kartify,-1381.56,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000611,2025-09-30,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES PVT LTD-SALARY SEP25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000612,2025-09-30,INT.PD:01-SEP-25,Bank Interest,1497.38,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-000613,2025-09-30,INT.PD SB A/C XX2002,Bank Interest,841.15,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-000614,2025-10-02,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000615,2025-10-02,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000616,2025-10-03,IMPS/P2A/363768518906/VENKATESH R,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000617,2025-10-03,UPI/838008060409/Paid to Udupi S,Udupi Sagar Tiffins,-111.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000618,2025-10-03,ECOM PUR HIGHWAY FUELS 82893437,Highway Fuels,-1022.46,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000619,2025-10-04,ACH D- SPEEDLINK BB-265049739,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000620,2025-10-04,UPI/DR/865024738103/GOKUL DAIRY/finpay/Paid via app,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000621,2025-10-04,TRNTIX*362880,TrainTix Booking,-1615.04,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000622,2025-10-05,SI KAVCH LF 691983,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000623,2025-10-05,Payment to Rydo*Trip via wallet,Rydo Cabs,-270.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000624,2025-10-06,Payment to Zpt*Order via wallet,Zappeat,-309.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000625,2025-10-06,UPI/637563895505/Paid to Rydo Cabs,Rydo Cabs,-261.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000626,2025-10-06,UPI/DR/143007121354/9224407484@okfin/,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000627,2025-10-07,UPI/760889559856/Paid to Greenwood Resideency,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-000628,2025-10-07,STREAMNEST BENGALURU,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000629,2025-10-07,UPI/010085811460/Paid to Ramesh Sabzi,Sabzi Wala Ramesh,-279.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000630,2025-10-08,UPI-PAYMENT-687012293195,Sabzi Wala Ramesh,-890.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000631,2025-10-08,Rydo order #3332797,Rydo Cabs,-233.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000632,2025-10-08,CREDIT CARD PAYMENT XXXX4321 525470,Own account transfer,-18303.48,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000633,2025-10-08,PAYMENT RECEIVED - THANK YOU,Own account transfer,18303.48,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000634,2025-10-09,CR REVERSAL ZPT*ORDER,Zappeat,515.06,refund,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000635,2025-10-09,ECOM PUR ZAPPEAT FOODS 72254257,Zappeat,-276.55,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000636,2025-10-09,UPI-OFFICE CANTEEN-officecant@paynest-550885630382,Office Canteen Coop,-116.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000637,2025-10-10,UPI/982776300418/Paid to Freshba,FreshBasket Mart,-1706.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000638,2025-10-10,Paid to Zappeat,Zappeat,-413.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000639,2025-10-10,UPI/517540305121/Paid to Cafemochabn,Cafe Mocha Bean,-707.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000640,2025-10-10,UPI-UDUPI SAGAR-udupisagar@okfin-541023555575-sent,Udupi Sagar Tiffins,-90.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000641,2025-10-10,ACH D- VRIKSHA MUTUAL FUND SIP,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000642,2025-10-11,UPI/DR/580498107901/NAMMA POWER/finpay/electricity bill,Namma Power Distribution,-1066.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000643,2025-10-11,ECOM PUR ZAPPPEAT 42960096,Zappeat,-313.25,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000644,2025-10-12,UPI/CR/336275751616/ORBIT DESIGN STUDIO/freelance invoice,Orbit Design Studio (Client),17200.0,income,SAV-001,Other Income,UPI,SYNTHETIC
+TXN-000645,2025-10-12,GRENLEAF BLR IN,GreenLeaf Organics,-1140.6,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000646,2025-10-12,KARTIFY*435418,Kartify,-909.76,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000647,2025-10-12,UPI/DR/881002877724/HOME NEST/paynest/sent,HomeNest Decor,-791.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000648,2025-10-13,UPI-FRESHBASKET-freshbaske@quickpay-891586693322-UPI,FreshBasket Mart,-1514.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000649,2025-10-13,ZAPPEAT FOODS BLR IN,Zappeat,-402.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000650,2025-10-13,UPI-RYDO-rydo@paynest-582569665966-Payment,Rydo Cabs,-195.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000651,2025-10-13,UPI/617080407880/Paid to Metrolink,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000652,2025-10-14,TUNELOOP MUSIC  IN,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000653,2025-10-15,UPI-SPICE ROUTE-spiceroute@quickpay-210245996409,Spice Route Kitchen,-1727.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000654,2025-10-15,KARTIFY*597830,Kartify,-1474.99,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000655,2025-10-17,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES-FESTIVE BONUS,Nimbus Technologies Pvt Ltd (Employer),40000.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000656,2025-10-18,NACH DR TELEWAVE,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000657,2025-10-18,Paid to Rydo*Trip,Rydo Cabs,-219.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000658,2025-10-19,POS 4409XXXX1298 CAREWELL CHEMIST BENGALURU KA,CareWell Chemist,-412.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000659,2025-10-20,POS 4215XXXX9323 HWY FUELS BLR,Highway Fuels,-1449.05,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000660,2025-10-21,SKVYLT STORAGE BLR,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000661,2025-10-21,UPI-NIMBUS CANTEEN-nimbuscant@quickpay-971825421990-pay,Office Canteen Coop,-141.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000662,2025-10-22,UPI/DR/080288124145/JALNIDHI/quickpay/Payment,Jalnidhi Water Services,-344.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000663,2025-10-22,UPI/DR/014630616502/9531686732@quickpay/UPI,Agni LPG Distributors,-918.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000664,2025-10-23,ADD MONEY TO WALLET,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000665,2025-10-23,Money added - bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000666,2025-10-23,Zappat order #2032198,Zappeat,-386.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000667,2025-10-23,UPI/644335312297/Paid to Homenest Decor,HomeNest Decor,-1223.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000668,2025-10-25,UPI/DR/871006033768/RAMESH SABZI/paynest/veg,Sabzi Wala Ramesh,-186.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000669,2025-10-25,UPI/042596504065/Paid to Spicerte Ktchn,Spice Route Kitchen,-558.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000670,2025-10-26,PCD/8484/FRESHBASKET/,FreshBasket Mart,-1300.42,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000671,2025-10-27,UPI-PAYMENT-600118323837,Sabzi Wala Ramesh,-228.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000672,2025-10-27,Payment to Zpt*Order via wallet,Zappeat,-764.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000673,2025-10-27,UPI-WALLET LOAD-0618606443,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000674,2025-10-27,Wallet top-up from linked bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000675,2025-10-27,Paid to Tfnrush,TiffinRush,-310.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000676,2025-10-27,ECOM PUR ZPT*ORDER 95780446,Zappeat,-313.95,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000677,2025-10-27,UPI/452921659717/Paid to Rydo*Trip,Rydo Cabs,-285.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000678,2025-10-27,KARTIFY ONLINE*964634,Kartify,-3218.43,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000679,2025-10-27,UPI/DR/492120082372/CHAPPAL CORNER/okfin/sent,Chappal Corner,-3536.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000680,2025-10-28,ZPT*ORDER BANGALORE IN,Zappeat,-376.66,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000681,2025-10-28,UPI-UDUPISAGAR-udupisagar@paynest-567214261059-sent,Udupi Sagar Tiffins,-111.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000682,2025-10-28,UPI/DR/730973274505/9908826997@finpay/,Kartify,-1250.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000683,2025-10-29,ECOM PUR BRYNI JUNCTN 13030221,Biryani Junction,-1549.45,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000684,2025-10-29,UPI/376362250036/Paid to Mtrlink Card,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000685,2025-10-30,ATM WDL KORAMANGALA 723664,ATM Koramangala,-2000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000686,2025-10-31,SAL CR NIMBUS TECHNOLOGIES OCT 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000687,2025-10-31,ECOM PUR SPICE ROUTE KITCHEN 68196176,Spice Route Kitchen,-1382.35,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000688,2025-11-02,NEFT DR-FBNK0417074-RVENKATSEH-rent,R Venkatesh (Landlord),-22000.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000689,2025-11-02,Paid to Zappeat Foods,Zappeat,-400.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000690,2025-11-03,UPI/272015088303/Paid to Gokuldairy,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000691,2025-11-03,UPI-FRESHBASKET-freshbaske@paynest-493243552946-groceries,FreshBasket Mart,-1742.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000692,2025-11-03,UPI-TIFFIN RUSH-tiffinrush@okfin-663133103357-lunch,TiffinRush,-326.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000693,2025-11-03,STYLBZR BENGALURU KA IN,StyleBazaar,-2592.32,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000694,2025-11-03,TRF TO OWN A/C XXXX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000695,2025-11-03,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000696,2025-11-04,ACH D- SPEEDLINK B-693175268,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000697,2025-11-04,Paid to Zappeat,Zappeat,-312.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000698,2025-11-04,UPI/DR/821755426495/9256239749@okfin/Payment,CityPark Parking,-60.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000699,2025-11-05,SI KAVACH LA 356724,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000700,2025-11-05,UPI-LINGUA-lingua@okfin-292480437094-french class,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000701,2025-11-05,POS 4661XXXX0900 CAREWELL BENGALURU KA,CareWell Chemist,-279.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000702,2025-11-06,UPI-WALLET LOAD-9394063909,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000703,2025-11-06,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000704,2025-11-06,Zappeat order #8821214,Zappeat,-343.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000705,2025-11-06,Paid to Zipauto,ZipAuto,-482.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000706,2025-11-06,ATM WDL KOR 506437,ATM Koramangala,-5000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000707,2025-11-07,STREAMNEST*788937,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000708,2025-11-07,UPI-GREEN LEAF ORG-greenleafo@finpay-275100723588-UPI,GreenLeaf Organics,-1002.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000709,2025-11-07,UPI-SPICE ROUTE-spiceroute@paynest-383663600898-NA,Spice Route Kitchen,-765.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000710,2025-11-07,CC BILL PAY XX4321 NETBANKING,Own account transfer,-15477.37,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000711,2025-11-07,PAYMENT RECEIVED - THANK YOU,Own account transfer,15477.37,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000712,2025-11-08,UPI-NIMBUS CAN-nimbuscan@paynest-075082446906-canteen,Office Canteen Coop,-183.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000713,2025-11-08,UPI/951109447975/Paid to Nimbus Anteen,Office Canteen Coop,-80.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000714,2025-11-08,UPI/DR/554489056064/UDUPI SAGAR TIFFINS/finpay/breakfast,Udupi Sagar Tiffins,-88.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000715,2025-11-09,UPI/DR/133972310410/ANNAPURNA/okfin/kirana,Annapurna Kirana Store,-379.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000716,2025-11-09,UPI-PAYMENT-191973791352,CareWell Chemist,-600.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000717,2025-11-10,UPI-ZIPP AUTO-zippauto@quickpay-716590554173-Payment,ZipAuto,-159.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000718,2025-11-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000719,2025-11-11,UPI-ZIPAUTO RIDES-zipautorid@quickpay-123409864932-Payment,ZipAuto,-450.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000720,2025-11-11,UPI/DR/012124949920/RYDO/paynest/sent,Rydo Cabs,-179.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000721,2025-11-12,UPI/558111782973/Paid to Tiffinrush,TiffinRush,-327.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000722,2025-11-12,UPI/557707651655/Paid to Canteen Coop,Office Canteen Coop,-124.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000723,2025-11-12,Paid to Reelhouse C,Reelhouse Cinemas,-679.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000724,2025-11-13,Paid to Zip Auto,ZipAuto,-142.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000725,2025-11-13,TRF TO OWN A/C XXXX1001,Own account transfer,-15000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000726,2025-11-13,TRF FROM OWN A/C XX2002,Own account transfer,15000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000727,2025-11-14,TUNELOOP*PREMIUM  IN,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000728,2025-11-14,ELECCTROHUB BENGALURU KA IN,ElectroHub,-68499.0,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000729,2025-11-15,UPI/731814760614/Paid to Namma Power Distribution,Namma Power Distribution,-864.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000730,2025-11-15,ECOM PUR ZAPPEAT 05993753,Zappeat,-256.12,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000731,2025-11-18,ACH D- TELEWAVE-789482921,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000732,2025-11-18,BIRYANI JUNCTION*188389,Biryani Junction,-773.92,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000733,2025-11-20,DAILYNEEDS SUPERMART BENGALURU IN,DailyNeeds Supermart,-1199.03,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000734,2025-11-20,UPI/603721590508/Paid to Annapurna Kirana,Annapurna Kirana Store,-526.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000735,2025-11-20,ECOM PUR ZPT*ORDER 00409539,Zappeat,-306.13,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000736,2025-11-20,BIRYANI JUNCTION BANGALORE,Biryani Junction,-821.63,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000737,2025-11-20,UPI-UDUPI SAGAR TIFFINS-udupisagar@paynest-030321340147-sent,Udupi Sagar Tiffins,-109.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000738,2025-11-21,SKYVAULT BLR IN,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000739,2025-11-21,KARTIFY.IN  IN,Kartify,-1548.43,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000740,2025-11-21,ELECTRO HUB*917209,ElectroHub,-1550.93,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000741,2025-11-21,ATM WDL MG ROAD 295624,ATM MG Road,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000742,2025-11-23,UPI/092498175934/Paid to Greenleaf,GreenLeaf Organics,-2044.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000743,2025-11-24,UPI/605404703092/Paid to Ramesh Sabzi,Sabzi Wala Ramesh,-271.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000744,2025-11-25,UPI-RAMESH SABZI-rameshsabz@paynest-624509907386-NA,Sabzi Wala Ramesh,-420.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000745,2025-11-25,ZAPPEAT BLR,Zappeat,-404.08,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000746,2025-11-25,Rydo Cabs order #2184916,Rydo Cabs,-84.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000747,2025-11-26,UPI/DR/537734945602/SPCIE ROUTE/finpay/NA,Spice Route Kitchen,-744.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000748,2025-11-26,UPI-UDUPI SAGA-udupisaga@paynest-299965219535-UPI,Udupi Sagar Tiffins,-181.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000749,2025-11-27,ZAPPPEAT FOODS BENGALURU KA IN,Zappeat,-418.31,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000750,2025-11-27,Payment to Metrolink Re via wallet,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000751,2025-11-27,HIGHWAY FUELS*138371,Highway Fuels,-1651.37,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000752,2025-11-28,SAL CR NIMBUS TECHNOLOGIES NOV 2025,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000753,2025-11-28,ADD MONEY TO WALLET,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000754,2025-11-28,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000755,2025-11-28,Paid to Metrolink Recharge,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000756,2025-11-29,UPI-RAMESH K-rameshk@paynest-433041162931-veg,Sabzi Wala Ramesh,-284.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000757,2025-11-29,UPI/DR/113409158557/RYDO/quickpay/cab,Rydo Cabs,-304.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000758,2025-11-29,POS 4061XXXX6541 HWY FUELS BENGALURU KA,Highway Fuels,-1556.69,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000759,2025-12-01,ZAPPEAT,Zappeat,-235.49,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000760,2025-12-01,UPI/DR/058607429602/UDUPI SAGAR TIFFINS/paynest/pay,Udupi Sagar Tiffins,-146.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000761,2025-12-01,UPI-ZIPAUTO-zipauto@quickpay-460409659746-UPI,ZipAuto,-291.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000762,2025-12-02,UPI/DR/253586974282/ANNAPURNA/paynest/monthly ration,Annapurna Kirana Store,-874.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000763,2025-12-02,PCD/2111/HIGHWAY FUEL STN/BLR,Highway Fuels,-1073.24,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-000764,2025-12-02,PLAYARENA BENGALURU KA IN,PlayArena Gaming,-588.1,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000765,2025-12-03,NEFT DR-FBNK0971393-VENKATEHS R-house rent,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000766,2025-12-03,SI FIBERNET SPEEDLINK 753949,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000767,2025-12-03,Payment to Rydo via wallet,Rydo Cabs,-110.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000768,2025-12-04,UPI/DR/620417311835/GOKUL DAI/quickpay/milk bill,Gokul Dairy,-1860.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000769,2025-12-04,GREENLEAF ORGANICS,GreenLeaf Organics,-1795.37,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000770,2025-12-04,ECOM PUR TRAINTIX BOO 70052391,TrainTix Booking,-2781.04,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000771,2025-12-04,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000772,2025-12-04,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000773,2025-12-05,ACH D- KAVACH LA-778538808,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000774,2025-12-06,Zipauto order #5652244,ZipAuto,-77.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000775,2025-12-06,Zipauto Rides order #5079350,ZipAuto,-257.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000776,2025-12-06,UPI/766698236834/Paid to Lingua,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000777,2025-12-06,REELHOUSE,Reelhouse Cinemas,-568.91,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000778,2025-12-07,STREAMNEST.TV BENGALURU IN,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000779,2025-12-07,UPI/DR/549133435267/HOMENEST/quickpay/pay,HomeNest Decor,-1519.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000780,2025-12-07,CARD DUES PAID XX4321,Own account transfer,-82017.27,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000781,2025-12-07,PAYMENT RECEIVED BBPS,Own account transfer,82017.27,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000782,2025-12-08,GREENLEAF ORGANICS*081973,GreenLeaf Organics,-3579.19,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000783,2025-12-08,Paid to Zpt*Order,Zappeat,-621.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000784,2025-12-09,MOCHA BEAN*800786,Cafe Mocha Bean,-993.54,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000785,2025-12-09,Paid to Biryani Junction,Biryani Junction,-575.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000786,2025-12-09,UPI/DR/620324873663/CANTEEN COO/paynest/pay,Office Canteen Coop,-166.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000787,2025-12-10,REELHOUSE,Reelhouse Cinemas,-771.05,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000788,2025-12-10,NACH DR VRIKSHA MF SIP 12929942,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000789,2025-12-11,ZAPPEEAT FOODS*086513,Zappeat,-262.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000790,2025-12-11,UPI/DR/600917561553/UDDUPISAGAR/paynest/Paid via app,Udupi Sagar Tiffins,-104.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000791,2025-12-12,ZPT*ORDER*273335,Zappeat,-264.14,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000792,2025-12-13,SI NAMMA POWER 664862,Namma Power Distribution,-1005.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000793,2025-12-13,UPI-RAMESH K-rameshk@paynest-543388936031-sent,Sabzi Wala Ramesh,-374.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000794,2025-12-13,Payment to Metrolink Recharge via wallet,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000795,2025-12-14,TUNELOOP,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000796,2025-12-15,ZPT*ORDER BLR IN,Zappeat,-218.17,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000797,2025-12-16,UPI/DR/540709292257/9112748874@quickpay/,Annapurna Kirana Store,-216.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000798,2025-12-16,UPI/DR/165330345998/RYDO CABS/paynest/cab,Rydo Cabs,-270.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000799,2025-12-17,UPI-JALNIDHI WATER-jalnidhiwa@finpay-368198469863-sent,Jalnidhi Water Services,-337.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000800,2025-12-17,UPI-WALLET LOAD-8957234061,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000801,2025-12-17,Money added - bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000802,2025-12-17,Paid to Zappeat Foods,Zappeat,-724.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000803,2025-12-18,ACH D- TELEWV MBL-273536721,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000804,2025-12-18,Tiffin Rush order #3856263,TiffinRush,-331.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000805,2025-12-19,ZPT*ORDER*528148,Zappeat,-397.39,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000806,2025-12-19,STYLEBAZAAR BENGALURU KA,StyleBazaar,-642.09,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000807,2025-12-21,ECOM PUR SKYVVAULT C 94049589,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000808,2025-12-21,GREEN LEAF ORG  IN,GreenLeaf Organics,-1292.64,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000809,2025-12-21,UPI/DR/483240143094/RAMESH SABZI/okfin/veg,Sabzi Wala Ramesh,-453.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000810,2025-12-21,Paid to Tiffin Rush,TiffinRush,-253.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000811,2025-12-21,UPI-PAYMENT-118864052269,Office Canteen Coop,-54.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000812,2025-12-22,UPI-NIMBUS CANTEEN-nimbuscant@finpay-755444163604-Payment,Office Canteen Coop,-162.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000813,2025-12-23,UPI-AGNI LPG-agnilpg@quickpay-078525985385-cylinder,Agni LPG Distributors,-945.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000814,2025-12-23,ECOM PUR ZAPPEAT 53750496,Zappeat,-424.15,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000815,2025-12-23,UPI/DR/706970564479/WALLETPAY TOPUP/self,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000816,2025-12-23,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000817,2025-12-23,Paid to Rydo*Trip,Rydo Cabs,-783.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000818,2025-12-24,Mtrlink Card order #2862428,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000819,2025-12-24,STYLBZR BLR,StyleBazaar,-1980.9,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000820,2025-12-24,UPI/827880101298/Paid to Carewell,CareWell Chemist,-396.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000821,2025-12-25,UPI-RYDO-rydo@paynest-380363192523-cab,Rydo Cabs,-390.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000822,2025-12-26,Zappeat order #6563334,Zappeat,-530.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000823,2025-12-26,UPI/624192080707/Paid to Tfnrsh,TiffinRush,-333.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000824,2025-12-26,ATM WDL NDRNGR 458922,ATM Indiranagar,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000825,2025-12-27,GREEN LEAFO RG BENGALURU IN,GreenLeaf Organics,-2491.06,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000826,2025-12-27,UPI/DR/944291307339/CAREWELL CHEMIST/paynest/sent,CareWell Chemist,-312.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000827,2025-12-28,SMS ALET CHG,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-000828,2025-12-29,UPI/879065078374/Paid to Mocha Bean,Cafe Mocha Bean,-962.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000829,2025-12-31,NIMBUS TECH PVT LTD SALARY FOR DEC25,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000830,2025-12-31,INT.PD:01-DEC-25,Bank Interest,1461.3,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-000831,2025-12-31,INT.PD SB A/C XX2002,Bank Interest,612.14,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-000832,2025-12-31,SPICE ROUTE KITCHEN BLR IN,Spice Route Kitchen,-1351.47,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000833,2025-12-31,UPI/651296733088/Paid to Office Canteen,Office Canteen Coop,-196.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000834,2026-01-01,UPI-LINGUA ACAD-linguaacad@quickpay-861697103016,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000835,2026-01-02,NEFT DR-FBNK0353620-RVENKATESH-UPI,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000836,2026-01-02,Payment to Zpt*Order via wallet,Zappeat,-308.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000837,2026-01-03,ACH D- SPEEDLINK BB-669549427,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000838,2026-01-04,UPI/497994658243/Paid to Gokuldairy,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000839,2026-01-04,UPI/DR/784462461614/TIFFIN RUSH/finpay/Payment,TiffinRush,-341.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000840,2026-01-04,UPI-OFFICE CANTEEN-officecant@quickpay-447578014874-NA,Office Canteen Coop,-191.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000841,2026-01-04,UPI/DR/231104557623/OFFICE CANTEEN/quickpay/pay,Office Canteen Coop,-60.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000842,2026-01-04,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000843,2026-01-04,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000844,2026-01-05,NACH DR KAVACH LA,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000845,2026-01-05,HIGHWAY FUELS BANGALORE IN,Highway Fuels,-1295.66,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000846,2026-01-05,CC BILL PAY XX4321 NETBANKING,Own account transfer,-22633.64,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000847,2026-01-05,PAYMENT RECEIVED - THANK YOU,Own account transfer,22633.64,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000848,2026-01-06,UPI/DR/923330197746/CITY PARK PARKING/finpay/pay,CityPark Parking,-40.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000849,2026-01-07,ECOM PUR STREAMNE 28178857,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000850,2026-01-08,ECOM PUR DAILYNEEDSS UPERMART 86860089,DailyNeeds Supermart,-995.93,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000851,2026-01-08,UPI-GREEN LEAF ORG-greenleafo@okfin-915455510174-organic veg,GreenLeaf Organics,-1573.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000852,2026-01-08,UPI/DR/339597910559/RAMESH SABZI/finpay,Sabzi Wala Ramesh,-232.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000853,2026-01-08,Payment to Rydo via wallet,Rydo Cabs,-266.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000854,2026-01-08,UPI-RYDO*TRIP-rydo*trip@paynest-756407010548-sent,Rydo Cabs,-319.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000855,2026-01-09,UPI/DR/595712771825/SANJEEVANI CLINIC/quickpay/NA,Sanjeevani Clinic,-800.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000856,2026-01-10,ZPT*ORDER BENGALURU KA,Zappeat,-534.87,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000857,2026-01-10,UPI-TFNRUSH-tfnrush@finpay-918095713033-sent,TiffinRush,-614.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000858,2026-01-10,ECOM PUR SPICE ROUTE 28096204,Spice Route Kitchen,-1965.23,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000859,2026-01-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000860,2026-01-11,UPI/DR/038127065667/UDUPI SA/quickpay/pay,Udupi Sagar Tiffins,-130.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000861,2026-01-11,UPI/DR/565046497603/HOMENEST DECOR/okfin/sent,HomeNest Decor,-1252.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000862,2026-01-12,UPI/087313982484/Paid to Greenwood Roa,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-000863,2026-01-12,UPI-NPDLC BILLPAY-npdlcbillp@quickpay-983300194287-sent,Namma Power Distribution,-939.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000864,2026-01-13,UPI/DR/486023070513/ANNAPURAN KIRANA/paynest/pay,Annapurna Kirana Store,-591.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000865,2026-01-13,Payment to Zipauto Ri via wallet,ZipAuto,-116.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000866,2026-01-14,UPI/CR/903834086998/ORBIT DESIGN STUDIO/freelance invoice,Orbit Design Studio (Client),11400.0,income,SAV-001,Other Income,UPI,SYNTHETIC
+TXN-000867,2026-01-14,TUNELOOP USIC BENGALURU KA IN,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000868,2026-01-14,REELHOUSE CINEMAS BLR IN,Reelhouse Cinemas,-669.86,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000869,2026-01-15,UPI/DR/527496108803/AGNI DISTRIBUTORS/quickpay/UPI,Agni LPG Distributors,-945.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000870,2026-01-15,PCD/7782/DAILY NEEDS SMART/,DailyNeeds Supermart,-2375.84,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000871,2026-01-15,UPI-ANNAPURNA STORES-annapurnas@paynest-510085520799-Paid via app,Annapurna Kirana Store,-162.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000872,2026-01-15,UPI/DR/236305242952/ANNAPUNA/paynest/Paid via app,Annapurna Kirana Store,-194.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000873,2026-01-15,ECOM PUR CAFEMOCHABN 44200573,Cafe Mocha Bean,-835.48,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000874,2026-01-15,UPI/DR/346280073130/RYDO CABS/paynest/UPI,Rydo Cabs,-282.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000875,2026-01-16,UPI/247220074399/Paid to Katify,Kartify,-832.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000876,2026-01-18,NACH DR TELEWAVE,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000877,2026-01-18,UPI-UDUPI SAGAR TIFFINS-udupisagar@paynest-921682721452-breakfast,Udupi Sagar Tiffins,-74.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000878,2026-01-18,ADD MONEY TO WALLET,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000879,2026-01-18,Money added - bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000880,2026-01-18,Paid to Rydo*Trip,Rydo Cabs,-391.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000881,2026-01-18,Zip Auto order #8730605,ZipAuto,-124.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000882,2026-01-18,UPI/DR/377740386125/MTRLIKN CARD/finpay/UPI,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000883,2026-01-19,UPI/DR/067759645239/UDUPI SAGAR TIFFINS/finpay/Paid via app,Udupi Sagar Tiffins,-171.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000884,2026-01-19,Rydo order #6700910,Rydo Cabs,-149.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000885,2026-01-19,PCD/4215/CAREWELL CHEMIST/,CareWell Chemist,-556.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000886,2026-01-20,UPI-PAYMENT-597024040209,Annapurna Kirana Store,-359.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000887,2026-01-20,UPI/DR/785393376800/OFFICE C/finpay/Payment,Office Canteen Coop,-109.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000888,2026-01-20,PCD/4849/CHAPPALCORNER/,Chappal Corner,-1034.0,expense,SAV-001,Shopping,Debit Card,SYNTHETIC
+TXN-000889,2026-01-21,SKYVAULT CLOUD BLR,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000890,2026-01-21,Zipauto Rides order #4883390,ZipAuto,-483.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000891,2026-01-21,Paid to Reelhouse Cinemas,Reelhouse Cinemas,-474.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000892,2026-01-24,Paid to Zpt*Rdr,Zappeat,-300.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000893,2026-01-24,UPI-WALLET LOAD-3330278784,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000894,2026-01-24,Wallet top-up from linked bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000895,2026-01-24,Zpt*Order order #8456412,Zappeat,-487.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000896,2026-01-24,Payment to Zpt*Order via wallet,Zappeat,-266.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000897,2026-01-24,Paid to Rydo,Rydo Cabs,-97.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000898,2026-01-25,UPI-UDUPI SAGAR-udupisagar@okfin-412465304331-Payment,Udupi Sagar Tiffins,-97.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000899,2026-01-26,ZPT*ORDER BANGALORE,Zappeat,-572.24,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000900,2026-01-27,MOCHA BEAN BLR,Cafe Mocha Bean,-1277.04,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000901,2026-01-27,UPI/DR/652991832436/PUSTAK BOOKS/paynest/books,Pustak Book Depot,-1534.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000902,2026-01-28,POS 4741XXXX3370 FRESH BASKET BLR,FreshBasket Mart,-1730.9,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000903,2026-01-28,UPI-OFFICE CANTEEN-officecant@paynest-436873286484-canteen,Office Canteen Coop,-115.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000904,2026-01-29,UPI-METROLINK-metrolink@finpay-224624766475-NA,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000905,2026-01-30,NIMBUS TECH PVT LTD SALARY FOR JAN26,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000906,2026-01-30,UPI-TIFFINRUSH-tiffinrush@paynest-633377160675-lunch,TiffinRush,-439.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000907,2026-01-30,SPICERTE KTCHN*759496,Spice Route Kitchen,-574.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000908,2026-01-31,UPI/123780472986/Paid to Annapurn,Annapurna Kirana Store,-284.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000909,2026-01-31,Zappeat refund credited,Zappeat,300.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000910,2026-01-31,UPI/DR/110376569598/TIFFINRU/paynest/Payment,TiffinRush,-508.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000911,2026-01-31,NWD KRMNGL 054431,ATM Koramangala,-3000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000912,2026-02-01,NEFT DR-FBNK0004235-RVENKAESH,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000913,2026-02-01,UPI/959426995277/Paid to Udupi Sagar,Udupi Sagar Tiffins,-55.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000914,2026-02-01,Reelhouse order #0459896,Reelhouse Cinemas,-845.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-000915,2026-02-03,UPI-GOKULDAI-gokuldai@finpay-786403318707-milk,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000916,2026-02-04,SI SPEEDLINK BB 832657,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000917,2026-02-04,UPI/136605740403/Paid to Sanjeevani Clinic,Sanjeevani Clinic,-600.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000918,2026-02-04,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000919,2026-02-04,IMPS CR FROM OWN A/C XXXX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000920,2026-02-05,SI KAVACH LIFE ASSURANCE 828179,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000921,2026-02-05,UPI/DR/045159201020/OFFICE CANTEEN/quickpay/pay,Office Canteen Coop,-79.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000922,2026-02-05,UPI/DR/804783805261/LINGUA ACADEMY/paynest,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000923,2026-02-06,PCD/3330/FRESHBASKET MART/,FreshBasket Mart,-1288.03,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000924,2026-02-06,UPI-RAMESH K-rameshk@okfin-716984389309-veg,Sabzi Wala Ramesh,-454.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000925,2026-02-06,UPI/820998707336/Paid to Annapurna,Annapurna Kirana Store,-292.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000926,2026-02-06,ECOM PUR CERTIPRO EAM 88947099,CertiPro Exam Board,-9500.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-000927,2026-02-07,ECOM PUR STRMNEST 21253834,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000928,2026-02-07,Paid to Tfnrush,TiffinRush,-448.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000929,2026-02-07,UPI/DR/402439781175/METROLINK RECHARGE/quickpay/Payment,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000930,2026-02-07,CARD DUES PAID XX4321,Own account transfer,-10717.25,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000931,2026-02-07,PAYMENT RECEIVED - THANK YOU,Own account transfer,10717.25,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-000932,2026-02-08,UPI-RAMSEH SABZI-ramsehsabz@finpay-670800476725-sent,Sabzi Wala Ramesh,-268.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000933,2026-02-08,NWD INDRNGR BLR 843259,ATM Indiranagar,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-000934,2026-02-09,PAPERLEF NEWS BLR,PaperLeaf News,-149.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000935,2026-02-09,UPI/DR/562820690631/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000936,2026-02-09,Wallet top-up from linked bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000937,2026-02-09,Payment to Zppt*Order via wallet,Zappeat,-250.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000938,2026-02-09,UPI/DR/388144784342/RYDO*TRIP/okfin/cab,Rydo Cabs,-280.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000939,2026-02-09,UPI/DR/283581656655/CAREWEL CHMS/finpay/medicines,CareWell Chemist,-967.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000940,2026-02-10,ECOM PUR BIRYANI JUNCTION 26786061,Biryani Junction,-784.54,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000941,2026-02-10,ACH D- VRIKSHA MUTUAL FUND SIP,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-000942,2026-02-12,UPI-NAMMA POWER-nammapower@finpay-003126330213-power bill,Namma Power Distribution,-994.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000943,2026-02-12,ECOM PUR ZPT*ORDER 20765128,Zappeat,-301.03,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000944,2026-02-12,Zipauto order #8394762,ZipAuto,-317.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000945,2026-02-12,HWY FUELS*379870,Highway Fuels,-1576.61,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-000946,2026-02-12,SKILLSPRING ONLINE BENGALURU,SkillSpring Online,-3499.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-000947,2026-02-13,ECOM PUR GREENLEAF 20356629,GreenLeaf Organics,-1324.61,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000948,2026-02-13,UPI/800562939335/Paid to Citypark,CityPark Parking,-60.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-000949,2026-02-14,TUNELOOP*PREMIUM BLR,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000950,2026-02-14,ECOM PUR ZAPPEAT FOODS 71316314,Zappeat,-628.02,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000951,2026-02-14,UPI/929751433395/Paid to Canteen Coop,Office Canteen Coop,-204.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000952,2026-02-15,PCD/0717/DAILYNEED/,DailyNeeds Supermart,-1187.87,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000953,2026-02-15,STYLEBAZAAR*275942,StyleBazaar,-2385.26,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000954,2026-02-16,UPI/DR/175767711194/JALNDH/quickpay/water bill,Jalnidhi Water Services,-362.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-000955,2026-02-16,UPI/676456008236/Paid to Ramesh K,Sabzi Wala Ramesh,-993.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000956,2026-02-16,POS 4405XXXX4898 CHAPPAL CORNER BLR,Chappal Corner,-754.77,expense,SAV-001,Shopping,Debit Card,SYNTHETIC
+TXN-000957,2026-02-17,ECOM PUR ZPT*ORDER 74697915,Zappeat,-338.72,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000958,2026-02-17,UPI/DR/868564684222/9407789685@quickpay/UPI,Spice Route Kitchen,-1288.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000959,2026-02-18,SI TELEWAVE MOBILE 640566,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000960,2026-02-18,POS 4678XXXX3713 DAILY NEEDS SMART BANGALORE,DailyNeeds Supermart,-1294.66,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000961,2026-02-20,Zpt*Order order #0051835,Zappeat,-307.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000962,2026-02-21,SKYVLT STORAGE*550053,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000963,2026-02-21,ZAPPEAT FODS  IN,Zappeat,-241.17,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000964,2026-02-23,REELHSE CINE BANGALORE IN,Reelhouse Cinemas,-600.11,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-000965,2026-02-24,Paid to Ryo*Trip,Rydo Cabs,-182.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000966,2026-02-24,REFUND STYLEBAZAAR 19014923,StyleBazaar,1192.63,refund,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-000967,2026-02-25,Biryain Junction order #3313237,Biryani Junction,-796.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000968,2026-02-25,Zipauto order #7245592,ZipAuto,-239.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000969,2026-02-25,UPI-CHAPPALCORNER-chappalcor@paynest-114821841759-Paid via app,Chappal Corner,-1762.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000970,2026-02-26,UPI/DR/474452963248/FRESH BAS/okfin/Payment,FreshBasket Mart,-1837.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000971,2026-02-26,CAFE MOCHA BEAN BENGALURU IN,Cafe Mocha Bean,-1820.26,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000972,2026-02-26,UPI/DR/445280397165/9179792652@quickpay/,Office Canteen Coop,-116.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000973,2026-02-27,SAL CR NIMBUS TECHNOLOGIES FEB 2026,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-000974,2026-02-27,ZAPPEAT*686944,Zappeat,-407.19,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000975,2026-02-27,UPI/216461649376/Paid to Udupi Sagar,Udupi Sagar Tiffins,-102.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000976,2026-02-27,UPI/DR/217588946932/WALLETPAY TOPUP/self,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-000977,2026-02-27,Money added - bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-000978,2026-02-27,Payment to Rydo via wallet,Rydo Cabs,-498.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000979,2026-02-27,UPI-KARTIFY ONLINE-kartifyonl@okfin-191522670824,Kartify,-804.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-000980,2026-02-27,UPI/143203626791/Paid to Carewell Chmst,CareWell Chemist,-245.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-000981,2026-02-28,Paid to Mtrlink Card,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000982,2026-03-01,IMPS/P2A/298196444292/R VENKATESH/house rent,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-000983,2026-03-01,BIRYANI JN,Biryani Junction,-759.79,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-000984,2026-03-02,UPI-UDUPI SAGAR ITFFINS-udupisagar@okfin-223237766876-Payment,Udupi Sagar Tiffins,-112.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-000985,2026-03-03,ACH D- FIBERNET SPEEDLINK-591745440,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-000986,2026-03-03,UPI-ANNAPRNA KIRA-annaprnaki@quickpay-707244838803-UPI,Annapurna Kirana Store,-176.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000987,2026-03-03,Metrolink Recharge order #2642121,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-000988,2026-03-03,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-000989,2026-03-03,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-000990,2026-03-04,UPI/DR/500701159275/9495338783@finpay/UPI,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-000991,2026-03-04,DAILYNEEDS SUPERMART BENGALURU KA IN,DailyNeeds Supermart,-1017.9,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-000992,2026-03-05,REWARD CASHBACK CR,Card Cashback,373.0,income,CC-001,Other Income,Bank Credit,SYNTHETIC
+TXN-000993,2026-03-05,NACH DR KAVACH LIFE,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-000994,2026-03-05,POS 4407XXXX7165 DAILY NEEDS SMART,DailyNeeds Supermart,-1543.41,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-000995,2026-03-05,UPI-LINGUA-lingua@paynest-803008226376-UPI,Lingua Academy,-2000.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-000996,2026-03-06,Paid to Zappeat,Zappeat,-627.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-000997,2026-03-06,POS 4737XXXX2125 CAREWEL CHMST,CareWell Chemist,-526.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-000998,2026-03-07,ECOM PUR STRMNEST 34531284,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-000999,2026-03-07,ADD MONEY TO WALLET,Own account transfer,-1000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001000,2026-03-07,Money added - bank,Own account transfer,1000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001001,2026-03-07,Payment to Zpt*Order via wallet,Zappeat,-580.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001002,2026-03-08,UPI/DR/255031978354/HOM NST/finpay,HomeNest Decor,-1742.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001003,2026-03-08,UPI-DR SANJEEVANI CLNC-drsanjeeva@okfin-195003315213-consultation,Sanjeevani Clinic,-800.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-001004,2026-03-08,CARD DUES PAID XX4321,Own account transfer,-24358.89,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001005,2026-03-08,PAYMENT RECEIVED - THANK YOU,Own account transfer,24358.89,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001006,2026-03-09,PAPERLEAF,PaperLeaf News,-149.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001007,2026-03-09,UPI/313725360638/Paid to Homenset Decor,HomeNest Decor,-4473.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001008,2026-03-10,Payment to Tiffin Rush via wallet,TiffinRush,-257.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001009,2026-03-10,ACH D- VRIKSHA MUTUAL FUND SIP,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-001010,2026-03-12,UPI-AGNI GAS AGEENCY-agnigasage@paynest-480707058069-Payment,Agni LPG Distributors,-918.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001011,2026-03-12,CODEFORGE PRO*203346,CodeForge Pro,-4999.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001012,2026-03-12,UPI-WALLET LOAD-1699402533,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001013,2026-03-12,Added money from bank a/c XX1001,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001014,2026-03-12,Paid to Tfnrush,TiffinRush,-241.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001015,2026-03-12,UPI/DR/691348754348/NIMBUS CANTEEN/paynest/pay,Office Canteen Coop,-72.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001016,2026-03-13,ACH D- NPDCL BILLPAY-240751515,Namma Power Distribution,-1579.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001017,2026-03-13,UPI-RAMESH K-rameshk@okfin-641388561962-veg,Sabzi Wala Ramesh,-443.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001018,2026-03-13,PCD/3288/HWY FUELS/BANGALORE,Highway Fuels,-1832.19,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-001019,2026-03-13,UPI/085303157928/Paid to City Park Parking,CityPark Parking,-100.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001020,2026-03-14,ECOM PUR TUNELOOP 60740198,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001021,2026-03-14,Zipauto Rdies order #1718633,ZipAuto,-249.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001022,2026-03-15,UPI-ZIPAUTO-zipauto@quickpay-946572977800-NA,ZipAuto,-120.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001023,2026-03-15,Payment to Metrolink via wallet,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001024,2026-03-16,DAILY NEEDS SMART*380660,DailyNeeds Supermart,-1159.36,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001025,2026-03-17,UPI-CAFE MOCHA BEAN-cafemochab@finpay-220733092905-sent,Cafe Mocha Bean,-668.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001026,2026-03-17,UPI-UDUPI SAGAR-udupisagar@quickpay-046885382621-pay,Udupi Sagar Tiffins,-105.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001027,2026-03-17,UPI/583703076005/Paid to Zipauto Rides,ZipAuto,-628.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001028,2026-03-18,REV-ZAPPEAT FOODS-981109,Zappeat,580.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001029,2026-03-18,UPI/DR/871167617692/CAREWEL CHMST/quickpay/medicines,CareWell Chemist,-663.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-001030,2026-03-19,ACH D- TELEWAVE POSTPAID-106660745,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001031,2026-03-20,UPI-TIFFIN RUSH-tiffinrush@finpay-290148851161-sent,TiffinRush,-704.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001032,2026-03-20,REELHSE CINE BLR IN,Reelhouse Cinemas,-319.22,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-001033,2026-03-20,ATM WDL 249251,ATM MG Road,-2000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001034,2026-03-21,ECOM PUR SKYVAULT CLOUD 47253186,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001035,2026-03-21,Payment to Tiffinrus via wallet,TiffinRush,-280.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001036,2026-03-21,UPI/DR/190091311025/MOCHA BEAN/finpay/sent,Cafe Mocha Bean,-573.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001037,2026-03-22,UPI/940800032603/Paid to Green Leaf Org,GreenLeaf Organics,-1893.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001038,2026-03-22,Tfnrush order #4839121,TiffinRush,-260.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001039,2026-03-22,Bryni Junctn order #5577779,Biryani Junction,-630.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001040,2026-03-22,UPI/513191185037/Paid to Office Can,Office Canteen Coop,-143.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001041,2026-03-24,UPI/473338472568/Paid to Annapurna,Annapurna Kirana Store,-258.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001042,2026-03-25,POS 4298XXXX2543 FRESHBASKET MART BENGALURU KA,FreshBasket Mart,-1406.27,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-001043,2026-03-26,UPI/993554190865/Paid to Nimbus Canteen,Office Canteen Coop,-97.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001044,2026-03-27,UPI-TIFFIN RUSH-tiffinrush@quickpay-050952965575-lunch,TiffinRush,-407.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001045,2026-03-27,ECOM PUR ZAPPEAT 75951197,Zappeat,-255.78,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001046,2026-03-28,UPI/DR/166559674982/RYDO/okfin/cab,Rydo Cabs,-111.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001047,2026-03-28,SMS ALERT CHG,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-001048,2026-03-29,UPI/930722169163/Paid to Zipauto,ZipAuto,-209.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001049,2026-03-29,PCD/0868/HWY FLS/BENGALURU,Highway Fuels,-1176.1,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-001050,2026-03-29,KARTIFY,Kartify,-2145.61,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001051,2026-03-29,NWD INDRN 949443,ATM Indiranagar,-5000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001052,2026-03-30,UPI/154848750166/Paid to Zipauto,ZipAuto,-96.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001053,2026-03-30,STYLEBAZAA*916109,StyleBazaar,-1674.14,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001054,2026-03-31,NEFT CR-NIMB0000123-NIMBUS TECHNOLOGIES PVT LTD-SALARY MAR26,Nimbus Technologies Pvt Ltd (Employer),92400.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-001055,2026-03-31,INTEREST CREDIT SB A/C,Bank Interest,1445.98,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-001056,2026-03-31,INT.PD SB A/C XX2002,Bank Interest,794.96,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-001057,2026-03-31,UPI-UDUPISAGAR-udupisagar@okfin-158800310151-Paid via app,Udupi Sagar Tiffins,-99.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001058,2026-04-01,UPI-PAYMENT-958070500054,Sabzi Wala Ramesh,-165.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001059,2026-04-02,IMPS/P2A/407440208367/RVENKATESH/NA,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-001060,2026-04-02,ECOM PUR DLNEEDS 72658815,DailyNeeds Supermart,-1892.83,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001061,2026-04-03,TRF TO OWN A/C XXXX2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-001062,2026-04-03,IMPS CR FROM OWN A/C XXXX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-001063,2026-04-04,SI FIBERNET 576731,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001064,2026-04-04,POS 4695XXXX1445 PUSTAK BOOKS BLR,Pustak Book Depot,-283.0,expense,SAV-001,Education,Debit Card,SYNTHETIC
+TXN-001065,2026-04-05,NACH DR KAVACH LIFE ASSURANCE,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-001066,2026-04-05,UPI/DR/553187109562/GOKUL MMILK/okfin/Paid via app,Gokul Dairy,-1860.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001067,2026-04-05,Paid to Zappeat,Zappeat,-484.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001068,2026-04-05,UPI/DR/479571891890/SPICERT KT/finpay/UPI,Spice Route Kitchen,-805.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001069,2026-04-05,UPI-PAYMENT-156648128257,Spice Route Kitchen,-1453.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001070,2026-04-05,HOME NEST BENGALURU IN,HomeNest Decor,-450.51,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001071,2026-04-05,CARD DUES PAID XX4321,Own account transfer,-14102.8,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001072,2026-04-05,CC PAYMENT CREDIT,Own account transfer,14102.8,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001073,2026-04-06,UPI/000654993970/Paid to Office ,Office Canteen Coop,-115.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001074,2026-04-07,STREAMNEST BENGALURU KA IN,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001075,2026-04-08,UPI/DR/018138656203/RYDO*TRIP/paynest/UPI,Rydo Cabs,-268.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001076,2026-04-08,UPI-RYDO CABS-rydocabs@paynest-861794933507-Paid via app,Rydo Cabs,-267.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001077,2026-04-09,UPI/870693618798/Paid to Greenwood Residency,Greenwood Residency Owners Assn,-3000.0,expense,SAV-001,Rent & Housing,UPI,SYNTHETIC
+TXN-001078,2026-04-09,ECOM PUR PAPRLEAF DIGITAL 17242065,PaperLeaf News,-149.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001079,2026-04-09,CR REVERSAL ZPT*ORDER,Zappeat,484.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001080,2026-04-09,Paid to Rydo Cabs,Rydo Cabs,-200.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001081,2026-04-10,UPI/DR/371390671181/NIMBUS CANTEEN/quickpay/sent,Office Canteen Coop,-49.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001082,2026-04-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-001083,2026-04-12,FRESHBASKET MART BENGALURU KA,FreshBasket Mart,-2104.75,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001084,2026-04-12,UPI/DR/867625663215/ANNAPURNA STORES/okfin/monthly ration,Annapurna Kirana Store,-486.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001085,2026-04-12,UPI/DR/034004509757/RAMESH SABZI/okfin/veg,Sabzi Wala Ramesh,-359.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001086,2026-04-13,ADD MONEY TO WALLET,Own account transfer,-2000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001087,2026-04-13,Money added - bank,Own account transfer,2000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001088,2026-04-13,Zappeat order #1639182,Zappeat,-444.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001089,2026-04-13,HIGHWAY FUELS BLR,Highway Fuels,-1391.5,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-001090,2026-04-14,NACH DR NPDCL BILL,Namma Power Distribution,-1832.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001091,2026-04-14,ECOM PUR TUNELOOP 30773934,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001092,2026-04-15,UPI/682029936067/Paid to Jalnidh,Jalnidhi Water Services,-344.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001093,2026-04-15,UPI-AGNI DISTRIBUTORS-agnidistri@finpay-811025277128-cylinder,Agni LPG Distributors,-945.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001094,2026-04-15,POS 4465XXXX8479 CAREWELL BLR,CareWell Chemist,-623.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-001095,2026-04-16,REV-ZAPPEAT FOODS-977547,Zappeat,444.0,refund,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001096,2026-04-16,BIRYANI JUNCTION*823955,Biryani Junction,-636.07,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001097,2026-04-17,UPI/DR/532908226666/METROLINK/okfin/Paid via app,MetroLink Card Recharge,-500.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001098,2026-04-18,ACH D- TELEWAV-771309086,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001099,2026-04-19,Paid to Tfnrush,TiffinRush,-433.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001100,2026-04-20,SURAKSHASHIEL*414698,SurakshaShield Health Insurance,-19800.0,expense,CC-001,Insurance,Credit Card,SYNTHETIC
+TXN-001101,2026-04-21,SKYVAULT*505383,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001102,2026-04-21,UPI/313866757143/Paid to Annapurna ,Annapurna Kirana Store,-422.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001103,2026-04-21,ZAPPEAT FOODS*723139,Zappeat,-572.51,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001104,2026-04-21,POS 4005XXXX6716 HIGHWAY FUEL STN,Highway Fuels,-1083.12,expense,SAV-001,Transportation,Debit Card,SYNTHETIC
+TXN-001105,2026-04-22,Paid to Mtrlink Card,MetroLink Card Recharge,-1000.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001106,2026-04-23,UPI/DR/549669989114/CITY PARK/finpay/pay,CityPark Parking,-40.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001107,2026-04-24,UPI/DR/196541294268/KARTIFY ONLINE/quickpay/Payment,Kartify,-653.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001108,2026-04-25,PCD/1493/FRESHBASKT MRT/BENGALURU,FreshBasket Mart,-766.92,expense,SAV-001,Groceries,Debit Card,SYNTHETIC
+TXN-001109,2026-04-25,UPI/671457994885/Paid to Canteen Coop,Office Canteen Coop,-136.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001110,2026-04-26,Paid to Zappeat,Zappeat,-325.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001111,2026-04-26,Rydo Cabs order #0232917,Rydo Cabs,-353.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001112,2026-04-27,UPI/DR/675858042199/GREEN LEAF ORG/okfin/organic veg,GreenLeaf Organics,-754.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001113,2026-04-27,GREENLEAF ORGANICS BENGALURU KA IN,GreenLeaf Organics,-1703.89,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001114,2026-04-27,KARTIFY ONLINE,Kartify,-387.51,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001115,2026-04-27,ATM WDL KORAMANGALA 993147,ATM Koramangala,-5000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001116,2026-04-28,UPI-ZIPAUTO-zipauto@paynest-978605580228,ZipAuto,-348.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001117,2026-04-29,UPI/DR/691026000065/WALLETPAY TOPUP/self,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001118,2026-04-29,Wallet top-up from linked bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001119,2026-04-29,Zappeat order #8951313,Zappeat,-365.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001120,2026-04-29,STYLBEAZAAR BLR,StyleBazaar,-4292.69,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001121,2026-04-30,NIMBUS TECH PVT LTD SALARY FOR APR26,Nimbus Technologies Pvt Ltd (Employer),101640.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-001122,2026-04-30,UPI/DR/847173629886/RAMESH SABZI/quickpay/UPI,Sabzi Wala Ramesh,-466.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001123,2026-04-30,UPI/DR/584317792155/NIMBUS CANTEEN/finpay/NA,Office Canteen Coop,-182.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001124,2026-04-30,PLAYARENA GAMING*456058,PlayArena Gaming,-1146.08,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-001125,2026-05-01,ZPT*ORDER*111356,Zappeat,-377.2,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001126,2026-05-02,IMPS/P2A/817609567636/R VENKATESH/UPI,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-001127,2026-05-02,UPI/DR/508344522228/UDUPISAGAR/okfin/pay,Udupi Sagar Tiffins,-114.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001128,2026-05-02,TRAINTIX  IN,TrainTix Booking,-1902.11,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-001129,2026-05-02,KARTIFY ONLINE  IN,Kartify,-1029.62,expense,CC-001,Shopping,Credit Card,SYNTHETIC
+TXN-001130,2026-05-02,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-001131,2026-05-02,TRF FROM OWN A/C XX1001,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-001132,2026-05-03,UPI/DR/682959800171/CANTEEN COOP/paynest/Payment,Office Canteen Coop,-243.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001133,2026-05-04,SI FIBERNET 245279,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001134,2026-05-04,UPI-RAMESH SABZI-rameshsabz@paynest-057375221023-Payment,Sabzi Wala Ramesh,-162.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001135,2026-05-04,UPI/571588040754/Paid to Zip Auto,ZipAuto,-307.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001136,2026-05-05,SI KAVACH LIFE ASSURANCE 111075,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-001137,2026-05-05,UPI-GOKUL DAIRY-gokuldairy@quickpay-757591720461-milk,Gokul Dairy,-1740.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001138,2026-05-05,Paid to Zappeat Foods,Zappeat,-476.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001139,2026-05-05,Rydo Cabs order #0412513,Rydo Cabs,-405.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001140,2026-05-06,UPI-ANNAPURNA STORES-annapurnas@finpay-631206336173-pay,Annapurna Kirana Store,-277.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001141,2026-05-06,UPI/DR/842446331390/ANNAPRN KRN/quickpay/pay,Annapurna Kirana Store,-162.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001142,2026-05-06,UPI-PAYMENT-795909628419,Rydo Cabs,-361.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001143,2026-05-07,STRMEST BENGALURU KA,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001144,2026-05-07,CARD DUES PAID XX4321,Own account transfer,-36523.34,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001145,2026-05-07,PAYMENT RECEIVED - THANK YOU,Own account transfer,36523.34,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001146,2026-05-08,ECOM PUR ZPT*ORDER 87116966,Zappeat,-336.37,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001147,2026-05-08,UPI-ZIPPAUTO-zippauto@paynest-517323490976-sent,ZipAuto,-219.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001148,2026-05-09,PAPRLEAF DIGITAL BANGALORE,PaperLeaf News,-149.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001149,2026-05-09,UPI-RAMESH SABZI-rameshsabz@finpay-597129704161-Paid via app,Sabzi Wala Ramesh,-313.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001150,2026-05-09,UPI/DR/920294998216/OFFICE CANTEEN/paynest/sent,Office Canteen Coop,-182.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001151,2026-05-09,Payment to Mtrlink Car via wallet,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001152,2026-05-10,NACH DR VRIKSHA MF SIP 61671551,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-001153,2026-05-11,UPI-GREENLEAF-greenleaf@quickpay-675835316016-organic veg,GreenLeaf Organics,-2647.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001154,2026-05-12,ACH D- NAMMA POWER DISTRIBUTION-114340315,Namma Power Distribution,-1563.0,expense,SAV-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001155,2026-05-12,UPI/354042336997/Paid to Uduip Sagar Tiffins,Udupi Sagar Tiffins,-73.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001156,2026-05-12,POS 4443XXXX9955 CAREWELL,CareWell Chemist,-547.0,expense,SAV-001,Health,Debit Card,SYNTHETIC
+TXN-001157,2026-05-13,ZAPPEAT FOODS BENGALURU,Zappeat,-350.23,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001158,2026-05-13,UPI-TIFFINRUSH-tiffinrush@quickpay-074624051926,TiffinRush,-307.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001159,2026-05-14,ECOM PUR TUNNELOOP 56535289,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001160,2026-05-14,UPI-GREENLEAF-greenleaf@okfin-088221528061,GreenLeaf Organics,-1354.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001161,2026-05-14,Paid to Tiffinrush,TiffinRush,-447.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001162,2026-05-15,CASHBACK CREDITED,Card Cashback,293.0,income,CC-001,Other Income,Bank Credit,SYNTHETIC
+TXN-001163,2026-05-15,ZPT*ORDER BANGALORE,Zappeat,-263.58,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001164,2026-05-15,ATM WDL MG ROAD 410484,ATM MG Road,-5000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001165,2026-05-16,UPI-OFFICE CATEEN-officecate@okfin-185315171553-canteen,Office Canteen Coop,-38.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001166,2026-05-17,Zpt*Order order #0968107,Zappeat,-586.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001167,2026-05-18,ACH D- TELEWAVE-755498872,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001168,2026-05-18,CFMCHBN,Cafe Mocha Bean,-1234.53,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001169,2026-05-19,ZAPPEAT,Zappeat,-605.67,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001170,2026-05-19,UPI/DR/882994110441/ZIPAUTO/finpay/Payment,ZipAuto,-182.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001171,2026-05-20,UPI-FRESHBASKET MART-freshbaske@quickpay-859077691767,FreshBasket Mart,-1013.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001172,2026-05-20,FRESHBASKET BENGALURU,FreshBasket Mart,-2059.64,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001173,2026-05-21,SKYVLT STORAGE BANGALORE IN,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001174,2026-05-21,HIGHWAY FUEL STN,Highway Fuels,-1126.21,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-001175,2026-05-21,ECOM PUR PLAY ARENA 53811068,PlayArena Gaming,-580.9,expense,CC-001,Entertainment,Credit Card,SYNTHETIC
+TXN-001176,2026-05-22,ATM WDL MG ROAD 212719,ATM MG Road,-5000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001177,2026-05-23,Zipauto Rides order #2748452,ZipAuto,-248.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001178,2026-05-23,UPI/321518010565/Paid to Metrolink Recharge,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001179,2026-05-24,ZAPPEAT FOODS BENGALURU IN,Zappeat,-311.94,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001180,2026-05-25,UPI/CR/892281652884/ORBIT DESIGN STUDIO/freelance invoice,Orbit Design Studio (Client),13100.0,income,SAV-001,Other Income,UPI,SYNTHETIC
+TXN-001181,2026-05-25,UPI/DR/821502798104/RAMESH K/quickpay/NA,Sabzi Wala Ramesh,-231.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001182,2026-05-25,SPICE OUTE*533527,Spice Route Kitchen,-959.89,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001183,2026-05-25,UPI-KARTIFY-kartify@finpay-504813151487-pay,Kartify,-2313.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001184,2026-05-27,Zappeat order #0909088,Zappeat,-180.0,expense,WAL-001,Food & Dining,Wallet,SYNTHETIC
+TXN-001185,2026-05-27,UPI-UDUPI SAGAR-udupisagar@finpay-235991042330-NA,Udupi Sagar Tiffins,-70.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001186,2026-05-29,NIMBUS TECH PVT LTD SALARY FOR MAY26,Nimbus Technologies Pvt Ltd (Employer),101640.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-001187,2026-05-29,UPI-GREENLEAF-greenleaf@quickpay-346717426004-organic veg,GreenLeaf Organics,-2045.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001188,2026-05-29,UPI/DR/524253532417/OFFICE CANTEEN/paynest,Office Canteen Coop,-97.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001189,2026-05-29,UPI/921743988216/Paid to Nimbus Canteen,Office Canteen Coop,-76.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001190,2026-05-29,UPI-ZIPAUTO-zipauto@okfin-975377046833,ZipAuto,-102.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001191,2026-05-29,HIGHWAY FUELS BANGALORE IN,Highway Fuels,-1196.69,expense,CC-001,Transportation,Credit Card,SYNTHETIC
+TXN-001192,2026-05-29,UPI-WALLET LOAD-5774922829,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001193,2026-05-29,Money added - bank,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001194,2026-05-29,Reelhouse order #1940117,Reelhouse Cinemas,-824.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-001195,2026-05-30,UPI/559907767073/Paid to Ramesh K,Sabzi Wala Ramesh,-372.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001196,2026-05-30,ECOM PUR ZAPEAT 51779416,Zappeat,-284.77,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001197,2026-05-30,UPI-TIFFINRUSH-tiffinrush@quickpay-590570347253-NA,TiffinRush,-217.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001198,2026-05-31,UPI/540773421135/Paid to Chappal Corner,Chappal Corner,-748.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001199,2026-06-01,UPI/735009632154/Paid to Ctiy Park Parking,CityPark Parking,-40.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001200,2026-06-02,UPI/DR/196362804491/CANTEEN COOP/finpay/canteen,Office Canteen Coop,-80.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001201,2026-06-02,UPI-HOMENEST DECOR-homenestde@quickpay-892870476948-pay,HomeNest Decor,-947.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001202,2026-06-03,IMPS/P2A/695063123609/R VENKATESH/house rent,R Venkatesh (Landlord),-23500.0,expense,SAV-001,Rent & Housing,IMPS,SYNTHETIC
+TXN-001203,2026-06-03,NACH DR FIBRNT,Fibernet Speedlink,-799.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001204,2026-06-03,UPI-UDUPI SAGAR-udupisagar@okfin-231772577395-breakfast,Udupi Sagar Tiffins,-59.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001205,2026-06-03,Payment to Zip Auto via wallet,ZipAuto,-339.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001206,2026-06-03,SELF TRANSFER TO SAVINGS 2002,Own account transfer,-5000.0,transfer,SAV-001,Transfer,IMPS,SYNTHETIC
+TXN-001207,2026-06-03,SELF TRANSFER RECEIVED,Own account transfer,5000.0,transfer,SAV-002,Transfer,IMPS,SYNTHETIC
+TXN-001208,2026-06-04,UPI/DR/581515836416/GOKULDAIRY/paynest/Payment,Gokul Dairy,-1860.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001209,2026-06-04,ZAPPEAT  IN,Zappeat,-353.3,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001210,2026-06-04,UPI/DR/585540168597/UDUPI SAGAR/okfin/Paid via app,Udupi Sagar Tiffins,-93.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001211,2026-06-04,Rydo*Trip order #1651319,Rydo Cabs,-220.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001212,2026-06-05,ACH D- KAVACH LIFE-313154447,Kavach Life Assurance,-1250.0,expense,SAV-001,Insurance,Auto-debit,SYNTHETIC
+TXN-001213,2026-06-05,Zipauto order #8677726,ZipAuto,-236.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001214,2026-06-06,CREDIT CARD PAYMENT XXXX4321 276363,Own account transfer,-14471.35,transfer,SAV-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001215,2026-06-06,PAYMENT RECEIVED BBPS,Own account transfer,14471.35,transfer,CC-001,Credit Card Payment,NEFT,SYNTHETIC
+TXN-001216,2026-06-07,ECOM PUR STRMNEST 84506962,StreamNest,-499.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001217,2026-06-08,REWARD CASHBACK CR,Card Cashback,180.0,income,CC-001,Other Income,Bank Credit,SYNTHETIC
+TXN-001218,2026-06-08,UPI/DR/822380833494/PUSTAK BOOKS/finpay,Pustak Book Depot,-551.0,expense,SAV-001,Education,UPI,SYNTHETIC
+TXN-001219,2026-06-09,ECOM PUR PAPRLEAF D 14605150,PaperLeaf News,-149.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001220,2026-06-09,REV-ZAPPEAT-160510,Zappeat,353.3,refund,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001221,2026-06-10,ECOM PUR ZPT*ORDER 26215958,Zappeat,-284.34,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001222,2026-06-10,SIP VRIKSHA AMC,Vriksha Mutual Fund (SIP),-10000.0,transfer,SAV-001,Investments,Auto-debit,SYNTHETIC
+TXN-001223,2026-06-11,UPI-CAREWL CHMST-carewlchms@okfin-639265203012-medicines,CareWell Chemist,-1257.0,expense,SAV-001,Health,UPI,SYNTHETIC
+TXN-001224,2026-06-12,UPI-AGN LPG-agnlpg@quickpay-261403175389-Paid via app,Agni LPG Distributors,-930.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001225,2026-06-12,Payment to Reelhse Cine via wallet,Reelhouse Cinemas,-458.0,expense,WAL-001,Entertainment,Wallet,SYNTHETIC
+TXN-001226,2026-06-14,UPI/DR/291385429783/NAMMA POWER/paynest/electricity bill,Namma Power Distribution,-1274.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001227,2026-06-14,TUNNELOOP MUSIC BENGALURU KA IN,TuneLoop Music,-119.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001228,2026-06-14,UPI-TIFFIN RSH-tiffinrsh@finpay-589518186754-lunch,TiffinRush,-213.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001229,2026-06-14,UPI/789362684104/Paid to Tiffin Rush,TiffinRush,-386.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001230,2026-06-14,UPI-CAFE MOCHA BEAN-cafemochab@okfin-266755368189-coffee,Cafe Mocha Bean,-1340.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001231,2026-06-14,UPI/DR/127104497648/CANTEEN COOP/okfin/sent,Office Canteen Coop,-63.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001232,2026-06-15,UPI/DR/436135061925/JALNIDHI/paynest/Payment,Jalnidhi Water Services,-322.0,expense,SAV-001,Utilities,UPI,SYNTHETIC
+TXN-001233,2026-06-15,GREENLEAF ORGANICS*482290,GreenLeaf Organics,-1281.47,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001234,2026-06-15,UPI-PAYMENT-495069806232,Udupi Sagar Tiffins,-94.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001235,2026-06-16,SKILLSPRING ONLINE,SkillSpring Online,-3499.0,expense,CC-001,Education,Credit Card,SYNTHETIC
+TXN-001236,2026-06-17,UPI/044595487395/Paid to Annapurna Stores,Annapurna Kirana Store,-290.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001237,2026-06-17,UPI/985820640194/Paid to Ramesh Sab,Sabzi Wala Ramesh,-381.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001238,2026-06-18,ACH D- TELEWAVE POSTPAID-931240047,TeleWave Mobile,-449.0,expense,CC-001,Utilities,Auto-debit,SYNTHETIC
+TXN-001239,2026-06-18,Paid to Metrolink,MetroLink Card Recharge,-500.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001240,2026-06-18,ATM WDL INDIRANAGAR 797282,ATM Indiranagar,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001241,2026-06-19,ATM CASH KORAMANGALA 634137,ATM Koramangala,-1000.0,expense,SAV-001,Cash Withdrawal,ATM,SYNTHETIC
+TXN-001242,2026-06-20,ECOM PUR DAILY NEEDS SMMART 95957352,DailyNeeds Supermart,-1665.5,expense,CC-001,Groceries,Credit Card,SYNTHETIC
+TXN-001243,2026-06-20,UPI-FRESHBASKET-freshbaske@paynest-247058586863-UPI,FreshBasket Mart,-1241.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001244,2026-06-20,ZAPPEAT FOODS*092200,Zappeat,-279.41,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001245,2026-06-20,UPI-ZIPAUTO RIDES-zipautorid@okfin-401594350005-sent,ZipAuto,-344.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001246,2026-06-21,SKYVAULT CLD*650662,SkyVault Cloud,-130.0,expense,CC-001,Subscriptions,Credit Card,SYNTHETIC
+TXN-001247,2026-06-21,UPI-OFFICE CANTEEN-officecant@paynest-767021748340-pay,Office Canteen Coop,-89.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001248,2026-06-21,Payment to Zipauto Rides via wallet,ZipAuto,-494.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001249,2026-06-22,UPI/DR/166523091031/KARTIFY/okfin,Kartify,-1367.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001250,2026-06-24,UPI/067571551077/Paid to Mtrlinkk Card,MetroLink Card Recharge,-1000.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001251,2026-06-25,REV-TIFFIN RUSH-136047,TiffinRush,213.0,refund,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001252,2026-06-25,UPI/DR/572411257834/KARTIFY.IN/okfin/sent,Kartify,-2252.0,expense,SAV-001,Shopping,UPI,SYNTHETIC
+TXN-001253,2026-06-26,UPI/DR/585359519245/GREEN LEAF ORG/quickpay/Paid via app,GreenLeaf Organics,-1564.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001254,2026-06-27,ADD MONEY TO WALLET,Own account transfer,-3000.0,transfer,SAV-001,Transfer,UPI,SYNTHETIC
+TXN-001255,2026-06-27,Added money from bank a/c XX1001,Own account transfer,3000.0,transfer,WAL-001,Transfer,UPI,SYNTHETIC
+TXN-001256,2026-06-27,Paid to Rydo*Trip,Rydo Cabs,-242.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001257,2026-06-27,UPI-ZIPAUTO-zipauto@quickpay-276150091478-Paid via app,ZipAuto,-474.0,expense,SAV-001,Transportation,UPI,SYNTHETIC
+TXN-001258,2026-06-28,UPI/DR/037578883757/RAMESH SABZI/okfin/pay,Sabzi Wala Ramesh,-421.0,expense,SAV-001,Groceries,UPI,SYNTHETIC
+TXN-001259,2026-06-28,Zipauto Rides order #4965508,ZipAuto,-464.0,expense,WAL-001,Transportation,Wallet,SYNTHETIC
+TXN-001260,2026-06-28,SMSALERT CHARGES,SMS Alert Charges,-17.7,expense,SAV-001,Fees & Charges,Bank Charge,SYNTHETIC
+TXN-001261,2026-06-29,UPI/DR/529662279171/TIFFIN RUSH/paynest/pay,TiffinRush,-467.0,expense,SAV-001,Food & Dining,UPI,SYNTHETIC
+TXN-001262,2026-06-30,SAL CR NIMBUS TECHNOLOGIES JUN 2026,Nimbus Technologies Pvt Ltd (Employer),101640.0,income,SAV-001,Salary,NEFT,SYNTHETIC
+TXN-001263,2026-06-30,INTEREST CREDIT SB A/C,Bank Interest,1415.47,income,SAV-001,Interest,Bank Credit,SYNTHETIC
+TXN-001264,2026-06-30,INT.PD SB A/C XX2002,Bank Interest,635.28,income,SAV-002,Interest,Bank Credit,SYNTHETIC
+TXN-001265,2026-06-30,SPICERTE KTCHN BENGALURU KA IN,Spice Route Kitchen,-576.21,expense,CC-001,Food & Dining,Credit Card,SYNTHETIC
+TXN-001266,2026-06-30,HIGHWAY FUE*794356,Highway Fuels,-1162.46,expense,CC-001,Transportation,Credit Card,SYNTHETIC

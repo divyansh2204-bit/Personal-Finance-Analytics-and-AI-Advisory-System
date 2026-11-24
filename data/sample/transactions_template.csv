@@ -1,0 +1,4 @@
+transaction_id,date,description,merchant,amount,transaction_type,account_id,category,payment_method
+,2026-01-05,UPI/DR/123456789012/EXAMPLE GROCER/okfin/groceries,Example Grocer,-1250.00,,SAV-001,,UPI
+,2026-01-31,NEFT CR-EXAMPLE EMPLOYER-SALARY JAN26,Example Employer,85000.00,income,SAV-001,Salary,NEFT
+,2026-02-06,CC BILL PAY XX0000,,-15000.00,transfer,SAV-001,Credit Card Payment,NEFT

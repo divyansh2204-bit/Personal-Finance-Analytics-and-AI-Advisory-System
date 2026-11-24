@@ -1,0 +1,213 @@
+{
+  "_comment": "Generic keyword vocabulary for the rule-based baseline. Deliberately written from common banking/category words, NOT from the synthetic generator's merchant list, to avoid a circular evaluation. Matching is case-insensitive substring on the normalised description and merchant. First matching category in this order wins.",
+  "rules": [
+    [
+      "Rent & Housing",
+      [
+        "rent",
+        "landlord",
+        "lease",
+        "society maint",
+        "maintenance charges",
+        "housing"
+      ]
+    ],
+    [
+      "Utilities",
+      [
+        "electricity",
+        "power",
+        "discom",
+        "water bill",
+        "water board",
+        "broadband",
+        "fibre",
+        "fiber",
+        "internet",
+        "mobile bill",
+        "postpaid",
+        "prepaid recharge",
+        "gas cylinder",
+        "lpg",
+        "piped gas",
+        "dth"
+      ]
+    ],
+    [
+      "Insurance",
+      [
+        "insurance",
+        "premium",
+        "policy",
+        "assurance"
+      ]
+    ],
+    [
+      "Education",
+      [
+        "tuition",
+        "course",
+        "academy",
+        "school",
+        "college",
+        "university",
+        "exam fee",
+        "books",
+        "book depot",
+        "learning",
+        "coaching",
+        "institute",
+        "skill"
+      ]
+    ],
+    [
+      "Health",
+      [
+        "pharmacy",
+        "chemist",
+        "medical",
+        "clinic",
+        "hospital",
+        "diagnostic",
+        "lab test",
+        "doctor",
+        "health",
+        "dental",
+        "pharma"
+      ]
+    ],
+    [
+      "Groceries",
+      [
+        "grocery",
+        "grocer",
+        "kirana",
+        "supermarket",
+        "mart",
+        "vegetable",
+        "dairy",
+        "provision"
+      ]
+    ],
+    [
+      "Food & Dining",
+      [
+        "restaurant",
+        "cafe",
+        "coffee",
+        "food",
+        "dining",
+        "kitchen",
+        "dhaba",
+        "bakery",
+        "pizza",
+        "biryani",
+        "tiffin",
+        "meal"
+      ]
+    ],
+    [
+      "Transportation",
+      [
+        "fuel",
+        "petrol",
+        "diesel",
+        "metro",
+        "cab",
+        "taxi",
+        "ride",
+        "parking",
+        "toll",
+        "fastag",
+        "railway",
+        "bus",
+        "travel",
+        "auto rickshaw"
+      ]
+    ],
+    [
+      "Subscriptions",
+      [
+        "subscription",
+        "monthly plan",
+        "membership",
+        "renewal",
+        "stream",
+        "music",
+        "cloud storage",
+        "gym",
+        "fitness",
+        "ott"
+      ]
+    ],
+    [
+      "Entertainment",
+      [
+        "cinema",
+        "movie",
+        "multiplex",
+        "theatre",
+        "concert",
+        "gaming",
+        "game",
+        "event ticket"
+      ]
+    ],
+    [
+      "Shopping",
+      [
+        "shopping",
+        "store",
+        "fashion",
+        "apparel",
+        "electronics",
+        "online order",
+        "retail",
+        "bazaar",
+        "footwear",
+        "decor"
+      ]
+    ],
+    [
+      "Cash Withdrawal",
+      [
+        "atm",
+        "cash withdrawal",
+        "cash wdl",
+        "nwd"
+      ]
+    ],
+    [
+      "Fees & Charges",
+      [
+        "charges",
+        "fee",
+        "gst on",
+        "late payment",
+        "annual fee",
+        "penalty",
+        "sms alert"
+      ]
+    ]
+  ],
+  "income_rules": [
+    [
+      "Salary",
+      [
+        "salary",
+        "sal cr",
+        "payroll",
+        "sal for"
+      ]
+    ],
+    [
+      "Interest",
+      [
+        "interest",
+        "int.pd",
+        "int pd",
+        "int credit"
+      ]
+    ]
+  ]
+}
