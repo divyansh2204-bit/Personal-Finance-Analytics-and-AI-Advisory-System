@@ -89,15 +89,15 @@ Held-out merchants (seed 0): ATM MG Road, Agni LPG Distributors, Annapurna Kiran
 
 Confusion matrix saved to `evaluation/results/confusion_matrix_rules.csv` (rows = true, columns = predicted).
 
-### Per-class metrics, merchant-held-out seed 0, `rules`
+### Per-class metrics, merchant-held-out seed 0, `ml_first_rules_fallback`
 
 |                 |   precision |   recall |    f1 |   support |
 |:----------------|------------:|---------:|------:|----------:|
 | Cash Withdrawal |       1     |    1     | 1     |         9 |
-| Education       |       1     |    1     | 1     |         4 |
+| Education       |       0.8   |    1     | 0.889 |         4 |
 | Entertainment   |       1     |    0.227 | 0.37  |        22 |
 | Fees & Charges  |       1     |    1     | 1     |         1 |
-| Food & Dining   |       1     |    0.528 | 0.691 |        36 |
+| Food & Dining   |       0.815 |    0.611 | 0.698 |        36 |
 | Groceries       |       1     |    0.177 | 0.301 |        62 |
 | Health          |       0     |    0     | 0     |         2 |
 | Insurance       |       0     |    0     | 0     |         2 |
@@ -107,4 +107,4 @@ Confusion matrix saved to `evaluation/results/confusion_matrix_rules.csv` (rows 
 | Transportation  |       1     |    0.733 | 0.846 |        30 |
 | Utilities       |       1     |    0.238 | 0.385 |        21 |
 
-Confusion matrix saved to `evaluation/results/confusion_matrix_rules.csv` (rows = true, columns = predicted).
+Confusion matrix saved to `evaluation/results/confusion_matrix_ml_first_rules_fallback.csv` (rows = true, columns = predicted).

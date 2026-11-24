@@ -142,7 +142,7 @@ def main() -> dict:
     te, preds = detail
     labels = sorted(set(te["category"]) | {UNCATEGORISED})
     lines = []
-    for m in ("rules", best):
+    for m in dict.fromkeys(("rules", best, "ml_first_rules_fallback")):
         p, r, f, s = precision_recall_fscore_support(te["category"], preds[m], labels=sorted(set(te["category"])), zero_division=0)
         per_class = pd.DataFrame({"precision": p, "recall": r, "f1": f, "support": s}, index=sorted(set(te["category"])))
         cm = pd.DataFrame(confusion_matrix(te["category"], preds[m], labels=labels), index=labels, columns=labels)
