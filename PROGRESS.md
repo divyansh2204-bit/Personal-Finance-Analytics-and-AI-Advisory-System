@@ -8,7 +8,7 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 |---|-------|--------|
 | 0 | Setup: git, PROGRESS.md, .gitignore, requirements, `.venv` (Python 3.12) | done |
 | 1 | Seeded synthetic INR data generator (18 months, 3+ accounts, noisy descriptions) + CSV template | done |
-| 2 | Ingestion: validation, parsing, normalisation, duplicates, transfers/refunds/CC bill payments, SQLite store | pending |
+| 2 | Ingestion: validation, parsing, normalisation, duplicates, transfers/refunds/CC bill payments, SQLite store | done |
 | 3 | Categorisation: rule baseline + TF-IDF/LogReg, held-out evaluation (unseen merchants) | pending |
 | 4 | Analytics + budgets (formulas, zero-income handling, recurring detection) | pending |
 | 5 | AI assistant: intent routing → verified results → Ollama explanation; deterministic fallback; grounding checker | pending |
@@ -20,3 +20,4 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 ## Log
 - Phase 0: venv on Python 3.12.16; deps pinned by range in requirements.txt.
 - Phase 1: `scripts/generate_data.py` (seed 20250101) -> `data/sample/synthetic_transactions.csv` (1,266 rows, Jan 2025–Jun 2026, 4 accounts), `messy_upload_example.csv`, `transactions_template.csv`, `generation_metadata.json`. Verified identical MD5 across two runs. July 2025 is a deliberate zero-income month (salary credited 1 Aug).
+- Phase 2: `src/pfa/ingestion.py` (column aliases, day-first date detection, ₹/DR/CR/parentheses amounts, debit/credit columns, dedupe by ID or content key, keyword + pair-matched transfer detection, refund keywords + merchant matching, sign correction), `src/pfa/db.py` (SQLite via SQLAlchemy, 0600 file perms, budgets, import log, SQL cross-check query), `scripts/init_db.py`. With labels stripped, inferred types match ground truth on 1,266/1,266 rows. That is optimistic because the same author wrote the generator templates and the keywords.
