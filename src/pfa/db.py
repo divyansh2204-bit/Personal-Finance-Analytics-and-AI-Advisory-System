@@ -167,3 +167,20 @@ def monthly_summary_sql(engine: Engine | None = None) -> pd.DataFrame:
         df = pd.read_sql(q, conn)
     df["expenses"] = df["gross_expenses"] - df["refunds"]
     return df
+
+
+def update_categories(changes: dict[str, str], engine: Engine | None = None) -> int:
+    """User corrections: {transaction_id: new_category}. Marks category_source='user'."""
+    from sqlalchemy import update
+
+    eng = engine or get_engine()
+    n = 0
+    with eng.begin() as conn:
+        for tid, cat in changes.items():
+            cat = str(cat).strip()[:60]
+            if not cat:
+                continue
+            res = conn.execute(update(transactions).where(transactions.c.transaction_id == str(tid))
+                               .values(category=cat, category_source="user"))
+            n += res.rowcount
+    return n
