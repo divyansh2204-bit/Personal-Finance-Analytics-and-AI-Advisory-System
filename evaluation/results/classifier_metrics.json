@@ -1,0 +1,1077 @@
+{
+  "n_rows": 1063,
+  "n_categories": 13,
+  "n_merchants": 53,
+  "splits": {
+    "merchant_held_out": {
+      "rules": {
+        "accuracy": {
+          "mean": 0.3299834263021314,
+          "std": 0.03754348115392742
+        },
+        "macro_precision": {
+          "mean": 0.8346351084812623,
+          "std": 0.0609762412429421
+        },
+        "macro_recall": {
+          "mean": 0.4203128958277259,
+          "std": 0.013357600355152287
+        },
+        "macro_f1": {
+          "mean": 0.5219236293588789,
+          "std": 0.015933249038865067
+        },
+        "uncategorised_rate": {
+          "mean": 0.6436529242230841,
+          "std": 0.04467167282723963
+        }
+      },
+      "tfidf_logreg": {
+        "accuracy": {
+          "mean": 0.23779668398177445,
+          "std": 0.0437089800165361
+        },
+        "macro_precision": {
+          "mean": 0.17705341817581507,
+          "std": 0.030774831664840813
+        },
+        "macro_recall": {
+          "mean": 0.18263382599093142,
+          "std": 0.015407458942065619
+        },
+        "macro_f1": {
+          "mean": 0.16543609610556084,
+          "std": 0.022098976501418007
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "tfidf_complement_nb": {
+        "accuracy": {
+          "mean": 0.2347965646054365,
+          "std": 0.03793010999139399
+        },
+        "macro_precision": {
+          "mean": 0.14926014401045,
+          "std": 0.04013892933213631
+        },
+        "macro_recall": {
+          "mean": 0.20509687788140996,
+          "std": 0.03345323305264259
+        },
+        "macro_f1": {
+          "mean": 0.15004638490318434,
+          "std": 0.03197441483792652
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "hybrid_rules_first": {
+        "accuracy": {
+          "mean": 0.3377324765403852,
+          "std": 0.03674592013401982
+        },
+        "macro_precision": {
+          "mean": 0.7854264386355839,
+          "std": 0.06617881517237327
+        },
+        "macro_recall": {
+          "mean": 0.42619893571376577,
+          "std": 0.015271326992403697
+        },
+        "macro_f1": {
+          "mean": 0.5126317500274471,
+          "std": 0.016396202341786847
+        },
+        "uncategorised_rate": {
+          "mean": 0.5872789557401737,
+          "std": 0.04506586847446115
+        }
+      },
+      "ml_first_rules_fallback": {
+        "accuracy": {
+          "mean": 0.3213938478786377,
+          "std": 0.0414578352887425
+        },
+        "macro_precision": {
+          "mean": 0.7504790072281303,
+          "std": 0.08237458604421168
+        },
+        "macro_recall": {
+          "mean": 0.4070036006711639,
+          "std": 0.023131926346672764
+        },
+        "macro_f1": {
+          "mean": 0.4875207861070813,
+          "std": 0.03134085819309248
+        },
+        "uncategorised_rate": {
+          "mean": 0.5872789557401737,
+          "std": 0.04506586847446115
+        }
+      }
+    },
+    "random_stratified": {
+      "rules": {
+        "accuracy": {
+          "mean": 0.32163009404388715,
+          "std": 0.00963153071833054
+        },
+        "macro_precision": {
+          "mean": 0.9183882783882783,
+          "std": 0.02533930275398847
+        },
+        "macro_recall": {
+          "mean": 0.3872780525121888,
+          "std": 0.032340468818961285
+        },
+        "macro_f1": {
+          "mean": 0.5063787487987551,
+          "std": 0.02959092675871476
+        },
+        "uncategorised_rate": {
+          "mean": 0.6652037617554859,
+          "std": 0.011458098358932344
+        }
+      },
+      "tfidf_logreg": {
+        "accuracy": {
+          "mean": 0.9605015673981192,
+          "std": 0.005814180874918935
+        },
+        "macro_precision": {
+          "mean": 0.9583435125818826,
+          "std": 0.013344426485430473
+        },
+        "macro_recall": {
+          "mean": 0.9373271115944224,
+          "std": 0.03340100295280788
+        },
+        "macro_f1": {
+          "mean": 0.9426152632839246,
+          "std": 0.024556608111480433
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "tfidf_complement_nb": {
+        "accuracy": {
+          "mean": 0.9705329153605016,
+          "std": 0.0064549405272645655
+        },
+        "macro_precision": {
+          "mean": 0.9881811597904339,
+          "std": 0.003889843757159009
+        },
+        "macro_recall": {
+          "mean": 0.9574381975304626,
+          "std": 0.023561320669743528
+        },
+        "macro_f1": {
+          "mean": 0.969433342560175,
+          "std": 0.016063042483780897
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "hybrid_rules_first": {
+        "accuracy": {
+          "mean": 0.9097178683385581,
+          "std": 0.00850448900705362
+        },
+        "macro_precision": {
+          "mean": 0.9624591235637748,
+          "std": 0.010000627885467022
+        },
+        "macro_recall": {
+          "mean": 0.9135018048274253,
+          "std": 0.013211610834920826
+        },
+        "macro_f1": {
+          "mean": 0.9349407990830896,
+          "std": 0.009139356103732316
+        },
+        "uncategorised_rate": {
+          "mean": 0.07398119122257053,
+          "std": 0.005814180874918937
+        }
+      },
+      "ml_first_rules_fallback": {
+        "accuracy": {
+          "mean": 0.9222570532915361,
+          "std": 0.0080289959090067
+        },
+        "macro_precision": {
+          "mean": 0.9885945791796855,
+          "std": 0.008093740471356612
+        },
+        "macro_recall": {
+          "mean": 0.9229434059274176,
+          "std": 0.01410485358634992
+        },
+        "macro_f1": {
+          "mean": 0.9526331786863802,
+          "std": 0.01002453541893219
+        },
+        "uncategorised_rate": {
+          "mean": 0.07398119122257053,
+          "std": 0.005814180874918937
+        }
+      }
+    },
+    "temporal_2025_to_2026H1": {
+      "rules": {
+        "accuracy": {
+          "mean": 0.30434782608695654,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 0.9368131868131868,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 0.4184219955242969,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.531583897109795,
+          "std": 0.0
+        },
+        "uncategorised_rate": {
+          "mean": 0.6820652173913043,
+          "std": 0.0
+        }
+      },
+      "tfidf_logreg": {
+        "accuracy": {
+          "mean": 0.9592391304347826,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 0.9566838356431115,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 0.9592500787802322,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.9528532279763895,
+          "std": 0.0
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "tfidf_complement_nb": {
+        "accuracy": {
+          "mean": 0.9619565217391305,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 0.9793719034101629,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 0.9609844546212104,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.967795880602377,
+          "std": 0.0
+        },
+        "uncategorised_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "hybrid_rules_first": {
+        "accuracy": {
+          "mean": 0.904891304347826,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 0.9724279343844562,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 0.9194586165740533,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.943006032450985,
+          "std": 0.0
+        },
+        "uncategorised_rate": {
+          "mean": 0.07880434782608696,
+          "std": 0.0
+        }
+      },
+      "ml_first_rules_fallback": {
+        "accuracy": {
+          "mean": 0.9184782608695652,
+          "std": 0.0
+        },
+        "macro_precision": {
+          "mean": 0.9967948717948718,
+          "std": 0.0
+        },
+        "macro_recall": {
+          "mean": 0.9277078809708587,
+          "std": 0.0
+        },
+        "macro_f1": {
+          "mean": 0.9594487271122861,
+          "std": 0.0
+        },
+        "uncategorised_rate": {
+          "mean": 0.07880434782608696,
+          "std": 0.0
+        }
+      }
+    }
+  },
+  "hybrid_threshold_sweep": {
+    "merchant_held_out": {
+      "hybrid@0.0": {
+        "accuracy": 0.46789817726109445,
+        "macro_precision": 0.6115815536609126,
+        "macro_recall": 0.4827023677166766,
+        "macro_f1": 0.48496726534343254,
+        "uncategorised_rate": 0.0
+      },
+      "hybrid@0.4": {
+        "accuracy": 0.3668980142904652,
+        "macro_precision": 0.7133206491573517,
+        "macro_recall": 0.4383361399096127,
+        "macro_f1": 0.501694261406214,
+        "uncategorised_rate": 0.45339344080079014
+      },
+      "hybrid@0.5": {
+        "accuracy": 0.35323893353308716,
+        "macro_precision": 0.7525536365277972,
+        "macro_recall": 0.4325098745294766,
+        "macro_f1": 0.5084891084625993,
+        "uncategorised_rate": 0.5346602211341557
+      },
+      "hybrid@0.6": {
+        "accuracy": 0.3377324765403852,
+        "macro_precision": 0.7854264386355839,
+        "macro_recall": 0.42619893571376577,
+        "macro_f1": 0.5126317500274471,
+        "uncategorised_rate": 0.5872789557401737
+      },
+      "hybrid@0.8": {
+        "accuracy": 0.33061633769453647,
+        "macro_precision": 0.802096711206023,
+        "macro_recall": 0.4208826963975264,
+        "macro_f1": 0.5141410441834441,
+        "uncategorised_rate": 0.6241963711033752
+      },
+      "hybrid@0.9": {
+        "accuracy": 0.3299834263021314,
+        "macro_precision": 0.8335362073823612,
+        "macro_recall": 0.4203128958277259,
+        "macro_f1": 0.5216797269198545,
+        "uncategorised_rate": 0.6430200128306791
+      },
+      "ml@0.0": {
+        "accuracy": 0.23779668398177445,
+        "macro_precision": 0.17705341817581507,
+        "macro_recall": 0.18263382599093142,
+        "macro_f1": 0.16543609610556084,
+        "uncategorised_rate": 0.0
+      },
+      "ml@0.4": {
+        "accuracy": 0.317586446607626,
+        "macro_precision": 0.6504535096704814,
+        "macro_recall": 0.3827758887515613,
+        "macro_f1": 0.438382464008336,
+        "uncategorised_rate": 0.45339344080079014
+      },
+      "ml@0.5": {
+        "accuracy": 0.3242830451049114,
+        "macro_precision": 0.7054095748867537,
+        "macro_recall": 0.40068278950449504,
+        "macro_f1": 0.46893706243769484,
+        "uncategorised_rate": 0.5346602211341557
+      },
+      "ml@0.6": {
+        "accuracy": 0.3213938478786377,
+        "macro_precision": 0.7504790072281303,
+        "macro_recall": 0.4070036006711639,
+        "macro_f1": 0.4875207861070813,
+        "uncategorised_rate": 0.5872789557401737
+      },
+      "ml@0.8": {
+        "accuracy": 0.33061633769453647,
+        "macro_precision": 0.802096711206023,
+        "macro_recall": 0.4208826963975264,
+        "macro_f1": 0.5141410441834441,
+        "uncategorised_rate": 0.6241963711033752
+      },
+      "ml@0.9": {
+        "accuracy": 0.3299834263021314,
+        "macro_precision": 0.8335362073823612,
+        "macro_recall": 0.4203128958277259,
+        "macro_f1": 0.5216797269198545,
+        "uncategorised_rate": 0.6430200128306791
+      }
+    },
+    "temporal_2025_to_2026H1": {
+      "hybrid@0.0": {
+        "accuracy": 0.9483695652173914,
+        "macro_precision": 0.9396921519639903,
+        "macro_recall": 0.9595478229304353,
+        "macro_f1": 0.9443937395020987,
+        "uncategorised_rate": 0.0
+      },
+      "hybrid@0.4": {
+        "accuracy": 0.9347826086956522,
+        "macro_precision": 0.9684623069238454,
+        "macro_recall": 0.9424517467316844,
+        "macro_f1": 0.953084740089651,
+        "uncategorised_rate": 0.04076086956521739
+      },
+      "hybrid@0.5": {
+        "accuracy": 0.9239130434782609,
+        "macro_precision": 0.9690980717395814,
+        "macro_recall": 0.9314121579052104,
+        "macro_f1": 0.9474143329181641,
+        "uncategorised_rate": 0.05434782608695652
+      },
+      "hybrid@0.6": {
+        "accuracy": 0.904891304347826,
+        "macro_precision": 0.9724279343844562,
+        "macro_recall": 0.9194586165740533,
+        "macro_f1": 0.943006032450985,
+        "uncategorised_rate": 0.07880434782608696
+      },
+      "hybrid@0.8": {
+        "accuracy": 0.8505434782608695,
+        "macro_precision": 0.9736263736263737,
+        "macro_recall": 0.8736489170852297,
+        "macro_f1": 0.9177423151117937,
+        "uncategorised_rate": 0.1358695652173913
+      },
+      "hybrid@0.9": {
+        "accuracy": 0.75,
+        "macro_precision": 0.9697802197802198,
+        "macro_recall": 0.8141555355402856,
+        "macro_f1": 0.8781845786396768,
+        "uncategorised_rate": 0.23641304347826086
+      },
+      "ml@0.0": {
+        "accuracy": 0.9592391304347826,
+        "macro_precision": 0.9566838356431115,
+        "macro_recall": 0.9592500787802322,
+        "macro_f1": 0.9528532279763895,
+        "uncategorised_rate": 0.0
+      },
+      "ml@0.4": {
+        "accuracy": 0.9483695652173914,
+        "macro_precision": 0.990937354692244,
+        "macro_recall": 0.9507010111284898,
+        "macro_f1": 0.9691050854835699,
+        "uncategorised_rate": 0.04076086956521739
+      },
+      "ml@0.5": {
+        "accuracy": 0.9375,
+        "macro_precision": 0.9919105455947561,
+        "macro_recall": 0.9396614223020158,
+        "macro_f1": 0.963556579023148,
+        "uncategorised_rate": 0.05434782608695652
+      },
+      "ml@0.6": {
+        "accuracy": 0.9184782608695652,
+        "macro_precision": 0.9967948717948718,
+        "macro_recall": 0.9277078809708587,
+        "macro_f1": 0.9594487271122861,
+        "uncategorised_rate": 0.07880434782608696
+      },
+      "ml@0.8": {
+        "accuracy": 0.8641304347826086,
+        "macro_precision": 1.0,
+        "macro_recall": 0.8818981814820354,
+        "macro_f1": 0.9343954440855534,
+        "uncategorised_rate": 0.1358695652173913
+      },
+      "ml@0.9": {
+        "accuracy": 0.7635869565217391,
+        "macro_precision": 1.0,
+        "macro_recall": 0.8224047999370909,
+        "macro_f1": 0.8951448362073837,
+        "uncategorised_rate": 0.23641304347826086
+      }
+    }
+  },
+  "per_seed": {
+    "merchant_held_out": [
+      {
+        "seed": 0,
+        "n_train": 792,
+        "n_test": 271,
+        "held_out_merchants": [
+          "ATM MG Road",
+          "Agni LPG Distributors",
+          "Annapurna Kirana Store",
+          "Biryani Junction",
+          "Cafe Mocha Bean",
+          "Card Annual Fee",
+          "ClearPath Diagnostics",
+          "DailyNeeds Supermart",
+          "Highway Fuels",
+          "HomeNest Decor",
+          "Jalnidhi Water Services",
+          "Pustak Book Depot",
+          "R Venkatesh (Landlord)",
+          "Reelhouse Cinemas",
+          "SkyVault Cloud",
+          "StyleBazaar",
+          "SurakshaShield Health Insurance",
+          "TrainTix Booking",
+          "TuneLoop Music"
+        ],
+        "rules": {
+          "accuracy": 0.35424354243542433,
+          "macro_precision": 0.8051282051282052,
+          "macro_recall": 0.43834283995574325,
+          "macro_f1": 0.5207238112348755,
+          "uncategorised_rate": 0.5977859778597786
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.21033210332103322,
+          "macro_precision": 0.1563984491270848,
+          "macro_recall": 0.16892605602283017,
+          "macro_f1": 0.14881919262380053,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.22509225092250923,
+          "macro_precision": 0.19325803262285834,
+          "macro_recall": 0.2530116836568449,
+          "macro_f1": 0.18431758888407213,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.36531365313653136,
+          "macro_precision": 0.7754985754985756,
+          "macro_recall": 0.44475309636599963,
+          "macro_f1": 0.5127540032650676,
+          "uncategorised_rate": 0.5645756457564576
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.36531365313653136,
+          "macro_precision": 0.7754985754985756,
+          "macro_recall": 0.44475309636599963,
+          "macro_f1": 0.5127540032650676,
+          "uncategorised_rate": 0.5645756457564576
+        }
+      },
+      {
+        "seed": 1,
+        "n_train": 747,
+        "n_test": 316,
+        "held_out_merchants": [
+          "ATM Koramangala",
+          "Biryani Junction",
+          "Cafe Mocha Bean",
+          "CityPark Parking",
+          "DailyNeeds Supermart",
+          "ElectroHub",
+          "GreenLeaf Organics",
+          "Greenwood Residency Owners Assn",
+          "Jalnidhi Water Services",
+          "Kartify",
+          "Kavach Life Assurance",
+          "Namma Power Distribution",
+          "Pustak Book Depot",
+          "Reelhouse Cinemas",
+          "SMS Alert Charges",
+          "Sanjeevani Clinic",
+          "SkyVault Cloud",
+          "TuneLoop Music",
+          "ZipAuto"
+        ],
+        "rules": {
+          "accuracy": 0.2848101265822785,
+          "macro_precision": 0.7384615384615384,
+          "macro_recall": 0.4141860210132415,
+          "macro_f1": 0.5008449019087318,
+          "uncategorised_rate": 0.7025316455696202
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.18354430379746836,
+          "macro_precision": 0.1343821188953035,
+          "macro_recall": 0.17984438860884386,
+          "macro_f1": 0.14484480980082154,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.20253164556962025,
+          "macro_precision": 0.14415729198337893,
+          "macro_recall": 0.1848349121629706,
+          "macro_f1": 0.15634371631360294,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.3037974683544304,
+          "macro_precision": 0.661726307880154,
+          "macro_recall": 0.4284310352582557,
+          "macro_f1": 0.48695605170409195,
+          "uncategorised_rate": 0.5727848101265823
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.2626582278481013,
+          "macro_precision": 0.6017538017538017,
+          "macro_recall": 0.37723679570785185,
+          "macro_f1": 0.4270856174364947,
+          "uncategorised_rate": 0.5727848101265823
+        }
+      },
+      {
+        "seed": 2,
+        "n_train": 685,
+        "n_test": 378,
+        "held_out_merchants": [
+          "ATM MG Road",
+          "Agni LPG Distributors",
+          "Annapurna Kirana Store",
+          "Card Annual Fee",
+          "Chappal Corner",
+          "Fibernet Speedlink",
+          "FreshBasket Mart",
+          "Highway Fuels",
+          "IronCore Fitness",
+          "Lingua Academy",
+          "Office Canteen Coop",
+          "PaperLeaf News",
+          "PlayArena Gaming",
+          "R Venkatesh (Landlord)",
+          "Rydo Cabs",
+          "Sanjeevani Clinic",
+          "StyleBazaar",
+          "SurakshaShield Health Insurance",
+          "Udupi Sagar Tiffins"
+        ],
+        "rules": {
+          "accuracy": 0.31746031746031744,
+          "macro_precision": 0.8461538461538461,
+          "macro_recall": 0.4139315138731894,
+          "macro_f1": 0.5129349728908205,
+          "uncategorised_rate": 0.6587301587301587
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.2777777777777778,
+          "macro_precision": 0.22464177978883862,
+          "macro_recall": 0.18966652294329917,
+          "macro_f1": 0.19962226458739898,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.30687830687830686,
+          "macro_precision": 0.19732283341134765,
+          "macro_recall": 0.23548558428728097,
+          "macro_f1": 0.18129951399172958,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.3201058201058201,
+          "macro_precision": 0.8247863247863247,
+          "macro_recall": 0.41700843695011247,
+          "macro_f1": 0.5150948196230356,
+          "uncategorised_rate": 0.6322751322751323
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.30952380952380953,
+          "macro_precision": 0.8144230769230769,
+          "macro_recall": 0.4135252817172223,
+          "macro_f1": 0.511047777846403,
+          "uncategorised_rate": 0.6322751322751323
+        }
+      },
+      {
+        "seed": 3,
+        "n_train": 732,
+        "n_test": 331,
+        "held_out_merchants": [
+          "ATM MG Road",
+          "Annapurna Kirana Store",
+          "Cafe Mocha Bean",
+          "Card Annual Fee",
+          "CareWell Chemist",
+          "CertiPro Exam Board",
+          "CityPark Parking",
+          "ElectroHub",
+          "FreshBasket Mart",
+          "Jalnidhi Water Services",
+          "Kavach Life Assurance",
+          "MetroLink Card Recharge",
+          "Namma Power Distribution",
+          "PlayArena Gaming",
+          "R Venkatesh (Landlord)",
+          "SkyVault Cloud",
+          "StreamNest",
+          "StyleBazaar",
+          "Udupi Sagar Tiffins"
+        ],
+        "rules": {
+          "accuracy": 0.38972809667673713,
+          "macro_precision": 0.8615384615384615,
+          "macro_recall": 0.43293943991699957,
+          "macro_f1": 0.5488261012939053,
+          "uncategorised_rate": 0.5861027190332326
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.2175226586102719,
+          "macro_precision": 0.17786933047387923,
+          "macro_recall": 0.1661880532848275,
+          "macro_f1": 0.15008826876125453,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.2054380664652568,
+          "macro_precision": 0.10456272209479908,
+          "macro_recall": 0.16421579044299944,
+          "macro_f1": 0.10106439369028772,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.3957703927492447,
+          "macro_precision": 0.8166630970229172,
+          "macro_recall": 0.43863744561500523,
+          "macro_f1": 0.538534364316775,
+          "uncategorised_rate": 0.5226586102719033
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.3716012084592145,
+          "macro_precision": 0.7288421723204332,
+          "macro_recall": 0.41015867800580275,
+          "macro_f1": 0.4928837041656284,
+          "uncategorised_rate": 0.5226586102719033
+        }
+      },
+      {
+        "seed": 4,
+        "n_train": 546,
+        "n_test": 517,
+        "held_out_merchants": [
+          "ATM MG Road",
+          "Agni LPG Distributors",
+          "Annapurna Kirana Store",
+          "CareWell Chemist",
+          "FreshBasket Mart",
+          "HomeNest Decor",
+          "Jalnidhi Water Services",
+          "Kartify",
+          "Kavach Life Assurance",
+          "MetroLink Card Recharge",
+          "R Venkatesh (Landlord)",
+          "Reelhouse Cinemas",
+          "SMS Alert Charges",
+          "SkillSpring Online",
+          "SkyVault Cloud",
+          "TuneLoop Music",
+          "Udupi Sagar Tiffins",
+          "Zappeat",
+          "ZipAuto"
+        ],
+        "rules": {
+          "accuracy": 0.3036750483558994,
+          "macro_precision": 0.9218934911242603,
+          "macro_recall": 0.4021646643794559,
+          "macro_f1": 0.5262883594660617,
+          "uncategorised_rate": 0.6731141199226306
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.29980657640232106,
+          "macro_precision": 0.19197541259396927,
+          "macro_recall": 0.20854410909485654,
+          "macro_f1": 0.18380594475452863,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.23404255319148937,
+          "macro_precision": 0.10699983993986602,
+          "macro_recall": 0.18793641885695386,
+          "macro_f1": 0.12720671163622932,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.3036750483558994,
+          "macro_precision": 0.8484578879899486,
+          "macro_recall": 0.4021646643794559,
+          "macro_f1": 0.5098195112282654,
+          "uncategorised_rate": 0.6441005802707931
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.2978723404255319,
+          "macro_precision": 0.8318774096447643,
+          "macro_recall": 0.38934415155894303,
+          "macro_f1": 0.49383282782181304,
+          "uncategorised_rate": 0.6441005802707931
+        }
+      }
+    ],
+    "random_stratified": [
+      {
+        "seed": 0,
+        "n_train": 744,
+        "n_test": 319,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.3322884012539185,
+          "macro_precision": 0.9230769230769231,
+          "macro_recall": 0.3445694019304062,
+          "macro_f1": 0.47067954932202266,
+          "uncategorised_rate": 0.6520376175548589
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9655172413793104,
+          "macro_precision": 0.9694564979180362,
+          "macro_recall": 0.9597912605075508,
+          "macro_f1": 0.9623167520803082,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9780564263322884,
+          "macro_precision": 0.992687283688735,
+          "macro_recall": 0.9805604912767817,
+          "macro_f1": 0.9863005811600941,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.9184952978056427,
+          "macro_precision": 0.9736263736263737,
+          "macro_recall": 0.9284245821452656,
+          "macro_f1": 0.9479031642195491,
+          "uncategorised_rate": 0.06583072100313479
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9341692789968652,
+          "macro_precision": 1.0,
+          "macro_recall": 0.9382786803806945,
+          "macro_f1": 0.966511733880155,
+          "uncategorised_rate": 0.06583072100313479
+        }
+      },
+      {
+        "seed": 1,
+        "n_train": 744,
+        "n_test": 319,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.329153605015674,
+          "macro_precision": 0.9047619047619047,
+          "macro_recall": 0.3628261742762668,
+          "macro_f1": 0.4839519704415341,
+          "uncategorised_rate": 0.6520376175548589
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9529780564263323,
+          "macro_precision": 0.9366616068057579,
+          "macro_recall": 0.9172385298826812,
+          "macro_f1": 0.9172611138150396,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9655172413793104,
+          "macro_precision": 0.98849509940012,
+          "macro_recall": 0.9385745622713452,
+          "macro_f1": 0.9567860497193118,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.896551724137931,
+          "macro_precision": 0.9489436919669477,
+          "macro_recall": 0.9135307143966498,
+          "macro_f1": 0.9275337212826454,
+          "uncategorised_rate": 0.07836990595611286
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9153605015673981,
+          "macro_precision": 0.9829787234042553,
+          "macro_recall": 0.9274333956280301,
+          "macro_f1": 0.9533948772657527,
+          "uncategorised_rate": 0.07836990595611286
+        }
+      },
+      {
+        "seed": 2,
+        "n_train": 744,
+        "n_test": 319,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.3072100313479624,
+          "macro_precision": 0.9179487179487178,
+          "macro_recall": 0.3839444742975664,
+          "macro_f1": 0.499782028243922,
+          "uncategorised_rate": 0.6802507836990596
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9592476489028213,
+          "macro_precision": 0.9615179735518719,
+          "macro_recall": 0.8840585378757818,
+          "macro_f1": 0.9121550918609742,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9686520376175548,
+          "macro_precision": 0.9857314924355005,
+          "macro_recall": 0.9274458523157277,
+          "macro_f1": 0.9490900040715637,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.9028213166144201,
+          "macro_precision": 0.9536907536907536,
+          "macro_recall": 0.8998992075219134,
+          "macro_f1": 0.924448450463488,
+          "uncategorised_rate": 0.08150470219435736
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9122257053291536,
+          "macro_precision": 0.9776223776223776,
+          "macro_recall": 0.9068505481376037,
+          "macro_f1": 0.9374348920567409,
+          "uncategorised_rate": 0.08150470219435736
+        }
+      },
+      {
+        "seed": 3,
+        "n_train": 744,
+        "n_test": 319,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.31347962382445144,
+          "macro_precision": 0.8846153846153846,
+          "macro_recall": 0.4100394317070692,
+          "macro_f1": 0.5235300530229132,
+          "uncategorised_rate": 0.6739811912225705
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9686520376175548,
+          "macro_precision": 0.9734282111331292,
+          "macro_recall": 0.9791650133212403,
+          "macro_f1": 0.9748889767106687,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9780564263322884,
+          "macro_precision": 0.9918146987112505,
+          "macro_recall": 0.9883957825520094,
+          "macro_f1": 0.9897794924653355,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.9153605015673981,
+          "macro_precision": 0.9628205128205128,
+          "macro_recall": 0.9280604886967277,
+          "macro_f1": 0.943429079381937,
+          "uncategorised_rate": 0.06896551724137931
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9278996865203761,
+          "macro_precision": 0.9871794871794872,
+          "macro_recall": 0.9364632081222872,
+          "macro_f1": 0.9591619333500851,
+          "uncategorised_rate": 0.06896551724137931
+        }
+      },
+      {
+        "seed": 4,
+        "n_train": 744,
+        "n_test": 319,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.32601880877742945,
+          "macro_precision": 0.9615384615384616,
+          "macro_recall": 0.4350107803496353,
+          "macro_f1": 0.5539501429633839,
+          "uncategorised_rate": 0.6677115987460815
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9561128526645768,
+          "macro_precision": 0.9506532735006178,
+          "macro_recall": 0.9463822163848582,
+          "macro_f1": 0.9464543819526323,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9623824451410659,
+          "macro_precision": 0.9821772247165629,
+          "macro_recall": 0.9522142992364486,
+          "macro_f1": 0.9652105853845698,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.9153605015673981,
+          "macro_precision": 0.9732142857142858,
+          "macro_recall": 0.8975940313765699,
+          "macro_f1": 0.931389580067828,
+          "uncategorised_rate": 0.07523510971786834
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9216300940438872,
+          "macro_precision": 0.9951923076923077,
+          "macro_recall": 0.9056911973684727,
+          "macro_f1": 0.9466624568791665,
+          "uncategorised_rate": 0.07523510971786834
+        }
+      }
+    ],
+    "temporal_2025_to_2026H1": [
+      {
+        "seed": 0,
+        "n_train": 695,
+        "n_test": 368,
+        "held_out_merchants": [],
+        "rules": {
+          "accuracy": 0.30434782608695654,
+          "macro_precision": 0.9368131868131868,
+          "macro_recall": 0.4184219955242969,
+          "macro_f1": 0.531583897109795,
+          "uncategorised_rate": 0.6820652173913043
+        },
+        "tfidf_logreg": {
+          "accuracy": 0.9592391304347826,
+          "macro_precision": 0.9566838356431115,
+          "macro_recall": 0.9592500787802322,
+          "macro_f1": 0.9528532279763895,
+          "uncategorised_rate": 0.0
+        },
+        "tfidf_complement_nb": {
+          "accuracy": 0.9619565217391305,
+          "macro_precision": 0.9793719034101629,
+          "macro_recall": 0.9609844546212104,
+          "macro_f1": 0.967795880602377,
+          "uncategorised_rate": 0.0
+        },
+        "hybrid_rules_first": {
+          "accuracy": 0.904891304347826,
+          "macro_precision": 0.9724279343844562,
+          "macro_recall": 0.9194586165740533,
+          "macro_f1": 0.943006032450985,
+          "uncategorised_rate": 0.07880434782608696
+        },
+        "ml_first_rules_fallback": {
+          "accuracy": 0.9184782608695652,
+          "macro_precision": 0.9967948717948718,
+          "macro_recall": 0.9277078809708587,
+          "macro_f1": 0.9594487271122861,
+          "uncategorised_rate": 0.07880434782608696
+        }
+      }
+    ]
+  },
+  "best_method_merchant_held_out": "rules"
+}

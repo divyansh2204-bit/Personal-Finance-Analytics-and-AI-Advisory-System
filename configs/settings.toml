@@ -26,5 +26,12 @@ min_pct_change = 25.0
 warn_ratio = 0.90
 
 [classifier]
-# ML prediction used only when rules return Uncategorised and probability >= this
-min_confidence = 0.40
+# Chosen from evaluation/results/classifier_report.md:
+#   "ml"     = ML prediction when its probability >= min_confidence, otherwise rule baseline
+#   "hybrid" = rules first, ML only where rules return Uncategorised
+#   "rules"  = rule baseline only
+# ml@0.6 had the best precision/F1 trade-off on the chronological split (the app's main use:
+# categorising a user's future transactions from a model trained on their labelled history)
+# at a small cost on unseen merchants. Falls back to "rules" if no trained model exists.
+strategy = "ml"
+min_confidence = 0.60

@@ -97,6 +97,29 @@ def build_pipeline(kind: str = "logreg"):
     return Pipeline([("features", feats), ("clf", clf)])
 
 
+def train_from_dataframe(df: pd.DataFrame, source: str, min_rows: int = 50, min_per_class: int = 3):
+    """Train the TF-IDF + logistic-regression model on labelled spending rows.
+
+    Only rows of type expense/refund with a real category (not Uncategorised) are used.
+    Categories with fewer than `min_per_class` examples are dropped. Returns (pipeline, meta)
+    or raises ValueError if there is not enough labelled data.
+    """
+    from datetime import datetime, timezone
+
+    d = df[df["transaction_type"].isin(["expense", "refund"]) & (df["category"].fillna("") != "")
+           & (df["category"] != UNCATEGORISED)]
+    counts = d["category"].value_counts()
+    keep = counts[counts >= min_per_class].index
+    d = d[d["category"].isin(keep)]
+    if len(d) < min_rows or d["category"].nunique() < 2:
+        raise ValueError(f"Not enough labelled spending rows to train (have {len(d)}, need >= {min_rows}, 2+ categories).")
+    pipe = build_pipeline("logreg").fit(d["description"].astype(str).tolist(), d["category"].tolist())
+    meta = {"trained_at": datetime.now(timezone.utc).isoformat(), "source": source, "n_rows": int(len(d)),
+            "categories": sorted(map(str, keep)), "model": "TF-IDF(char 2-5 + word 1-2) + LogisticRegression",
+            "dropped_rare_categories": sorted(map(str, counts[counts < min_per_class].index))}
+    return pipe, meta
+
+
 def save_model(pipe, meta: dict) -> None:
     import joblib
 
