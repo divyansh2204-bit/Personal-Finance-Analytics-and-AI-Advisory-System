@@ -11,7 +11,7 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 | 2 | Ingestion: validation, parsing, normalisation, duplicates, transfers/refunds/CC bill payments, SQLite store | done |
 | 3 | Categorisation: rule baseline + TF-IDF/LogReg, held-out evaluation (unseen merchants) | done |
 | 4 | Analytics + budgets (formulas, zero-income handling, recurring detection) | done |
-| 5 | AI assistant: intent routing → verified results → Ollama explanation; deterministic fallback; grounding checker | pending |
+| 5 | AI assistant: intent routing → verified results → Ollama explanation; deterministic fallback; grounding checker | done |
 | 6 | Streamlit dashboard (7 pages, synthetic-data + not-financial-advice notices) | pending |
 | 7 | Tests + 20+ question benchmark (independent pandas oracle, NEEDS HUMAN VERIFICATION) + grounding eval | pending |
 | 8 | Docs (8 required files) + README | pending |
@@ -23,3 +23,4 @@ Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs
 - Phase 2: `src/pfa/ingestion.py` (column aliases, day-first date detection, ₹/DR/CR/parentheses amounts, debit/credit columns, dedupe by ID or content key, keyword + pair-matched transfer detection, refund keywords + merchant matching, sign correction), `src/pfa/db.py` (SQLite via SQLAlchemy, 0600 file perms, budgets, import log, SQL cross-check query), `scripts/init_db.py`. With labels stripped, inferred types match ground truth on 1,266/1,266 rows. That is optimistic because the same author wrote the generator templates and the keywords.
 - Phase 3: `evaluation/evaluate_classifier.py` → `evaluation/results/classifier_report.md`. Finding: TF-IDF+LogReg memorises merchants (macro F1 0.165 on unseen merchants vs 0.522 for rules; 0.953 on the chronological split vs 0.532 for rules). Chosen strategy `ml@0.6` (ML first when p>=0.6, rules fallback). `scripts/train_classifier.py [--from-db]` trains the model (gitignored, regenerated).
 - Phase 4: `src/pfa/analytics.py`: monthly summary, period totals, category pivots, MoM changes with configurable 'notable' flags, averages, largest expenses, linear trends, recurring detection (weekly/monthly/bi-monthly/quarterly; fixed vs variable amounts), budget variance and history. SQL cross-check (`db.monthly_summary_sql`) agrees with pandas. Recurring detection finds all 15 by-construction recurring merchants, with no extras.
+- Phase 5: `src/pfa/assistant.py` (rule intent parser for 14 intents + optional LLM router restricted to the intent list, pandas-computed facts, deterministic text, Ollama explanation, grounding gate with deterministic fallback), `src/pfa/grounding.py`, `src/pfa/llm.py` (refuses non-localhost hosts), `src/pfa/formatting.py` (₹ Indian grouping).
