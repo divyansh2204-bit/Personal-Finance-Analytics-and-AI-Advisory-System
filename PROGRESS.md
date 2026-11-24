@@ -1,0 +1,20 @@
+# PROGRESS — Personal Finance Analytics and AI Advisory System
+
+Spec: `docs/spec.md` (section 15 overrides sections 1–14). Do not modify `docs/spec.md`.
+
+## Phase plan
+
+| # | Phase | Status |
+|---|-------|--------|
+| 0 | Setup: git, PROGRESS.md, .gitignore, requirements, `.venv` (Python 3.12) | in progress |
+| 1 | Seeded synthetic INR data generator (18 months, 3+ accounts, noisy descriptions) + CSV template | pending |
+| 2 | Ingestion: validation, parsing, normalisation, duplicates, transfers/refunds/CC bill payments, SQLite store | pending |
+| 3 | Categorisation: rule baseline + TF-IDF/LogReg, held-out evaluation (unseen merchants) | pending |
+| 4 | Analytics + budgets (formulas, zero-income handling, recurring detection) | pending |
+| 5 | AI assistant: intent routing → verified results → Ollama explanation; deterministic fallback; grounding checker | pending |
+| 6 | Streamlit dashboard (7 pages, synthetic-data + not-financial-advice notices) | pending |
+| 7 | Tests + 20+ question benchmark (independent pandas oracle, NEEDS HUMAN VERIFICATION) + grounding eval | pending |
+| 8 | Docs (8 required files) + README | pending |
+| 9 | Safety check on tracked files, create NEW private GitHub repo, push | pending |
+
+## Log
