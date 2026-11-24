@@ -458,7 +458,11 @@ def generate(seed: int = DEFAULT_SEED) -> tuple[pd.DataFrame, dict]:
         "R Venkatesh (Landlord)", "Namma Power Distribution", "Fibernet Speedlink", "TeleWave Mobile",
         "StreamNest", "TuneLoop Music", "SkyVault Cloud", "IronCore Fitness", "PaperLeaf News",
         "Kavach Life Assurance", "Gokul Dairy", "Lingua Academy",
+        "Jalnidhi Water Services", "Greenwood Residency Owners Assn", "SMS Alert Charges",
     ])
+    meta["recurring_note"] = ("Monthly except Jalnidhi Water Services (every 2 months) and Greenwood Residency "
+                              "Owners Assn and SMS Alert Charges (quarterly). IronCore Fitness stopped after Sep 2025; Lingua Academy ran "
+                              "Aug 2025-Mar 2026. CodeForge Pro is annual (2 occurrences) and therefore not included.")
     meta["merchants"] = {m.name: m.category for m in MERCHANTS.values()}
     return df, meta
 

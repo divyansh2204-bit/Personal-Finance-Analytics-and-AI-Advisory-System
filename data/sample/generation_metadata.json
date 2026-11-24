@@ -17,17 +17,21 @@
   "recurring_merchants_by_construction": [
     "Fibernet Speedlink",
     "Gokul Dairy",
+    "Greenwood Residency Owners Assn",
     "IronCore Fitness",
+    "Jalnidhi Water Services",
     "Kavach Life Assurance",
     "Lingua Academy",
     "Namma Power Distribution",
     "PaperLeaf News",
     "R Venkatesh (Landlord)",
+    "SMS Alert Charges",
     "SkyVault Cloud",
     "StreamNest",
     "TeleWave Mobile",
     "TuneLoop Music"
   ],
+  "recurring_note": "Monthly except Jalnidhi Water Services (every 2 months) and Greenwood Residency Owners Assn and SMS Alert Charges (quarterly). IronCore Fitness stopped after Sep 2025; Lingua Academy ran Aug 2025-Mar 2026. CodeForge Pro is annual (2 occurrences) and therefore not included.",
   "merchants": {
     "FreshBasket Mart": "Groceries",
     "Annapurna Kirana Store": "Groceries",
