@@ -6,7 +6,7 @@ Build a complete, interactive, GitHub-ready personal finance analytics applicati
 
 **Project name:** Personal Finance Analytics and AI Advisory System
 
-**Repository folder:** `personal-finance-ai-analytics`
+**Repository folder:** `Personal-Finance-Analytics-and-AI-Advisory-System`
 
 Work inside the current VS Code workspace.
 
@@ -327,7 +327,7 @@ This section overrides any conflicting instruction in sections 1–14.
 ### Workflow rules
 - Initialise git at the start. Commit after each completed phase with a clear
   message. At the end, create a NEW PRIVATE GitHub repo named
-  `personal-finance-analytics-ai` with `gh` and push to it.
+  `Personal-Finance-Analytics-and-AI-Advisory-System` with `gh` and push to it.
 - NEVER push to, modify, or delete any existing GitHub repository. NEVER use
   `git push --force` or `--force-with-lease`. If the repo name is already taken
   or any push fails, stop, record it in PROGRESS.md, and leave the push to me.

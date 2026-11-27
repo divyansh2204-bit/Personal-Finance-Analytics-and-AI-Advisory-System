@@ -16,7 +16,7 @@ A local-first Streamlit app that imports bank-style CSV statements, separates re
 
 ## Quick start (macOS, Python 3.12)
 ```bash
-cd personal-finance-analytics-ai
+cd Personal-Finance-Analytics-and-AI-Advisory-System
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/generate_data.py      # SYNTHETIC CSVs (already committed; same seed -> same data)
