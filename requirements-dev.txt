@@ -1,0 +1,3 @@
+# Test and evaluation tools (not needed by the deployed app). Install after requirements.txt.
+pytest==8.4.2
+tabulate==0.10.0   # used by pandas.to_markdown in evaluation/evaluate_classifier.py

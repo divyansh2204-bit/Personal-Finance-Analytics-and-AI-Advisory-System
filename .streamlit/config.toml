@@ -3,7 +3,6 @@
 gatherUsageStats = false        # no Streamlit telemetry: the only network call is to local Ollama
 
 [server]
-address = "localhost"           # do not expose the dashboard on the local network
 headless = true
 maxUploadSize = 10              # MB, matches configs/settings.toml [ingestion] max_upload_mb
 enableXsrfProtection = true
