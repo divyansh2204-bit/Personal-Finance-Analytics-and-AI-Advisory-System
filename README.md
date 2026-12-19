@@ -6,6 +6,12 @@ A budgeting and analytics tool for educational use. It does not provide investme
 
 A local-first Streamlit app that imports bank-style CSV statements, separates real income and spending from transfers between your own accounts, categorises transactions, tracks budgets and recurring payments, and answers plain-English questions. Financial metrics are computed with pandas. An optional local LLM through Ollama explains the results; its draft passes through numeric grounding checks before display. These checks allow rounding and do not guarantee semantic correctness.
 
+## Live demo
+
+**[Open the live app](https://personal-finance-analytics-and-ai-advisory-system.streamlit.app/)** (Streamlit Community Cloud, free tier; the app may take up to a minute to wake if it has been idle).
+
+The online version uses the synthetic sample data and gives each visitor a private in-memory session, so changes and uploads are visible only to that visitor and disappear when the tab is closed. The AI Insights page shows the deterministic answers; optional LLM phrasing runs only in the local version with Ollama. Deployment details are in `DEPLOYMENT.md` on the `streamlit-cloud-demo` branch.
+
 ## Features
 
 - **Ingestion**: CSV upload with column aliasing (`Txn Date`, `Narration`, `Withdrawal Amt`…), day-first date detection, `₹1,23,456` / `DR` / `CR` / `(250)` amounts, debit/credit columns, duplicate detection, missing-value handling, row-level error report, preview before import.
