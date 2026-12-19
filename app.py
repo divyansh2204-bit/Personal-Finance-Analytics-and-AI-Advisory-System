@@ -4,9 +4,16 @@ Educational tool, not financial advice. Data stays local (SQLite); the only netw
 is to a local Ollama server, and only when the user enables LLM explanations.
 
 Run:  .venv/bin/streamlit run app.py
+
+Cloud demo mode (PFA_CLOUD_DEMO, default "1" on the streamlit-cloud-demo branch): every browser
+session gets its own in-memory SQLite database seeded with the SYNTHETIC sample, the categoriser
+is trained in memory at startup, LLM phrasing is off, and nothing is written to disk.
+PFA_CLOUD_DEMO=0 restores the original local behaviour. See DEPLOYMENT.md.
 """
 from __future__ import annotations
 
+import json
+import os
 import sys
 from pathlib import Path
 
@@ -15,14 +22,16 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
+from sqlalchemy import create_engine  # noqa: E402
+from sqlalchemy.pool import StaticPool  # noqa: E402
 
 from pfa import analytics as A  # noqa: E402
 from pfa import assistant as S  # noqa: E402
 from pfa import charts as C  # noqa: E402
 from pfa import db  # noqa: E402
-from pfa.categorise import MODEL_META_PATH, MODEL_PATH, save_model, train_from_dataframe  # noqa: E402
-from pfa.config import (ALL_CATEGORIES, EXPENSE_CATEGORIES, SAMPLE_CSV, TEMPLATE_CSV, db_path,  # noqa: E402
-                        default_budgets, llm_settings, settings)
+from pfa.categorise import MODEL_META_PATH, MODEL_PATH, Categoriser, save_model, train_from_dataframe  # noqa: E402
+from pfa.config import (ALL_CATEGORIES, DATA_DIR, EXPENSE_CATEGORIES, SAMPLE_CSV, TEMPLATE_CSV,  # noqa: E402
+                        db_path, default_budgets, llm_settings, settings)
 from pfa.formatting import format_inr as inr  # noqa: E402
 from pfa.formatting import format_pct as pct  # noqa: E402
 from pfa.ingestion import IngestionError, export_safe, process, read_csv_safely  # noqa: E402
@@ -30,29 +39,125 @@ from pfa.llm import get_client  # noqa: E402
 
 DISCLAIMER = ("**Educational tool, not financial advice.** Figures are computed from the loaded transactions "
               "for budgeting and learning purposes only. Nothing here is investment, tax, legal or credit advice.")
+REPO_URL = "https://github.com/divyansh2204-bit/Personal-Finance-Analytics-and-AI-Advisory-System"
+MESSY_CSV = DATA_DIR / "sample" / "messy_upload_example.csv"
+CLOUD_BANNER = ("Public demo with synthetic data. Your changes affect only your own session and reset when you "
+                f"close the tab. [Source code on GitHub]({REPO_URL})")
+CLOUD_LLM_NOTE = ("This online demo shows the deterministic answers, which compute every figure directly from the "
+                  "transactions. In the local version, an optional local LLM (Ollama, qwen2.5:7b) rephrases these "
+                  "answers, and its draft is shown only if every number passes the grounding check.")
+UPLOAD_WARNING = ("Public demo: please do not upload real bank statements. Uploaded data stays only in your browser "
+                  "session and is discarded when you close the tab.")
+
+
+# ---------------------------------------------------------------- cloud demo switch
+def cloud_demo() -> bool:
+    """The single place PFA_CLOUD_DEMO is read. Default ON on this branch; "0" gives the local behaviour."""
+    return os.getenv("PFA_CLOUD_DEMO", "1").strip().lower() not in {"0", "false", "no", "off"}
+
+
+def wording(local: str, cloud: str) -> str:
+    return cloud if cloud_demo() else local
+
+
+def new_session_engine():
+    """A private in-memory SQLite database. Not db.get_engine(":memory:"): that one is shared per process."""
+    eng = create_engine("sqlite://", poolclass=StaticPool, connect_args={"check_same_thread": False}, future=True)
+    db.metadata.create_all(eng)
+    return eng
+
+
+def session_engine():
+    """Cloud mode: this browser session's engine, created and seeded on first use. Local mode: None, so the
+    db.* functions fall back to the shared file database exactly as before."""
+    if not cloud_demo():
+        return None
+    eng = st.session_state.get("_pfa_engine")
+    if eng is None:
+        eng = st.session_state["_pfa_engine"] = new_session_engine()
+        st.session_state["autoloaded"] = True  # the seed below is this session's auto-load
+        if SAMPLE_CSV.exists():
+            load_sample()
+    return eng
+
+
+# ---------------------------------------------------------------- categoriser (cloud mode)
+@st.cache_resource(show_spinner="Training the categoriser on the synthetic sample…")
+def base_model():
+    """One read-only model per server process, trained like scripts/train_classifier.py. Never saved to disk."""
+    df = pd.read_csv(SAMPLE_CSV, dtype=str, keep_default_na=False)
+    return train_from_dataframe(df, f"{SAMPLE_CSV.name} (SYNTHETIC)")
+
+
+def active_model():
+    """(pipeline, meta, label) in cloud mode: this session's retrained model if any, else the startup model."""
+    if "_pfa_model" in st.session_state:
+        pipe, meta = st.session_state["_pfa_model"]
+        return pipe, meta, "This session's retrained model"
+    pipe, meta = base_model()
+    return pipe, meta, "Base model trained at app startup from the synthetic sample"
+
+
+def active_categoriser() -> Categoriser | None:
+    """Cloud mode: a Categoriser configured like Categoriser.default() but with the in-memory model.
+    Local mode: None, so process() uses Categoriser.default() (models/ file or rules) as before."""
+    if not cloud_demo():
+        return None
+    cfg = settings().get("classifier", {})
+    strategy = cfg.get("strategy", "hybrid")
+    model = active_model()[0] if strategy != "rules" else None
+    if model is None:
+        strategy = "rules"
+    return Categoriser(model=model, strategy=strategy, min_confidence=float(cfg.get("min_confidence", 0.4)))
 
 
 # ---------------------------------------------------------------- data access
 @st.cache_data(show_spinner=False)
-def load_data() -> pd.DataFrame:
+def _load_data_shared() -> pd.DataFrame:
     return db.load_transactions()
 
 
 @st.cache_data(show_spinner=False)
-def load_budgets() -> dict:
+def _load_budgets_shared() -> dict:
     return db.get_budgets()
 
 
+def _session_cached(name, fn):
+    cache = st.session_state.setdefault("_pfa_cache", {})
+    if name not in cache:
+        cache[name] = fn()
+    return cache[name].copy()  # callers get a copy, as with st.cache_data
+
+
+def load_data() -> pd.DataFrame:
+    if not cloud_demo():
+        return _load_data_shared()
+    eng = session_engine()
+    return _session_cached("data", lambda: db.load_transactions(engine=eng))
+
+
+def load_budgets() -> dict:
+    if not cloud_demo():
+        return _load_budgets_shared()
+    eng = session_engine()
+    return _session_cached("budgets", lambda: db.get_budgets(engine=eng))
+
+
 def refresh():
-    load_data.clear()
-    load_budgets.clear()
+    if cloud_demo():
+        st.session_state.pop("_pfa_cache", None)  # this session only
+    else:
+        _load_data_shared.clear()
+        _load_budgets_shared.clear()
 
 
 def load_sample():
-    df, rep = process(read_csv_safely(SAMPLE_CSV, SAMPLE_CSV.name), SAMPLE_CSV.name)
-    db.save_transactions(df, "replace", filename=SAMPLE_CSV.name, report=rep)
-    if not db.get_budgets():
-        db.set_budgets(default_budgets())
+    eng = session_engine()
+    df, rep = process(read_csv_safely(SAMPLE_CSV, SAMPLE_CSV.name), SAMPLE_CSV.name,
+                      categoriser=active_categoriser())
+    db.save_transactions(df, "replace", filename=SAMPLE_CSV.name, report=rep, engine=eng)
+    if not db.get_budgets(engine=eng):
+        db.set_budgets(default_budgets(), engine=eng)
     refresh()
     return rep
 
@@ -67,6 +172,8 @@ def is_synthetic(df: pd.DataFrame) -> bool:
 
 
 def notices(df: pd.DataFrame):
+    if cloud_demo():
+        st.info(CLOUD_BANNER, icon="🌐")
     st.caption(DISCLAIMER)
     if is_synthetic(df):
         share = (df["data_source"] == "SYNTHETIC").mean() * 100
@@ -167,7 +274,10 @@ def page_transactions():
                f"outflows {inr(-sub.loc[sub.amount < 0, 'amount'].sum())} (all types, including transfers).")
     cols = ["transaction_id", "date", "description", "merchant", "amount", "transaction_type", "account_id",
             "category", "payment_method", "category_source", "type_source", "data_source"]
-    edit = st.toggle("Edit categories (corrections are saved locally and can be used to retrain the categoriser)")
+    edit = st.toggle(wording(
+        "Edit categories (corrections are saved locally and can be used to retrain the categoriser)",
+        "Edit categories (corrections are kept only for your browser session and can be used to retrain the "
+        "categoriser)"))
     view = sub[cols].sort_values("date", ascending=False)
     if edit:
         view = view.head(500)
@@ -179,7 +289,8 @@ def page_transactions():
                            "date": st.column_config.DateColumn(format="YYYY-MM-DD")}, key="tx_editor")
         changed = edited[edited["category"] != view["category"]]
         if st.button(f"Save {len(changed)} category change(s)", disabled=changed.empty):
-            n = db.update_categories(dict(zip(changed["transaction_id"], changed["category"])))
+            n = db.update_categories(dict(zip(changed["transaction_id"], changed["category"])),
+                                     engine=session_engine())
             refresh()
             st.success(f"Updated {n} rows.")
             st.rerun()
@@ -255,8 +366,9 @@ def page_budget():
     if not require_data(df):
         return
     budgets = load_budgets()
-    st.caption("Budgets are your own monthly limits per category, stored only in the local SQLite database. "
-               "Over/within is a plain comparison with the number you set; it is not a judgement about what is "
+    st.caption(wording("Budgets are your own monthly limits per category, stored only in the local SQLite database. ",
+                       "Budgets are your own monthly limits per category, kept only for your browser session. ")
+               + "Over/within is a plain comparison with the number you set; it is not a judgement about what is "
                "financially appropriate.")
     with st.expander("Edit monthly budgets", expanded=not budgets):
         cats = sorted(set(EXPENSE_CATEGORIES) | set(budgets))
@@ -266,12 +378,12 @@ def page_budget():
                                                             step=100, format="₹%.0f")}, key="budget_editor")
         b1, b2 = st.columns(2)
         if b1.button("Save budgets", type="primary"):
-            db.set_budgets(dict(zip(ed["category"], ed["monthly_budget"].fillna(0))))
+            db.set_budgets(dict(zip(ed["category"], ed["monthly_budget"].fillna(0))), engine=session_engine())
             refresh()
-            st.success("Budgets saved locally.")
+            st.success(wording("Budgets saved locally.", "Budgets saved for your browser session."))
             st.rerun()
         if b2.button("Reset to example budgets"):
-            db.set_budgets(default_budgets())
+            db.set_budgets(default_budgets(), engine=session_engine())
             refresh()
             st.rerun()
     if not budgets:
@@ -344,16 +456,19 @@ def page_ai():
     if not require_data(df):
         return
     cfg = llm_settings()
-    client = llm_client() if cfg.enabled else None
+    client = llm_client() if (cfg.enabled and not cloud_demo()) else None  # cloud: never contact Ollama
     c1, c2 = st.columns([3, 2])
     with c2:
-        if client:
+        if cloud_demo():
+            st.info(CLOUD_LLM_NOTE, icon="⚪")
+        elif client:
             st.success(f"Local model available: `{cfg.model}` at {cfg.host}", icon="🟢")
         elif not cfg.enabled:
             st.info("LLM disabled (PFA_USE_LLM=0). Deterministic answers only.", icon="⚪")
         else:
             st.info("Local Ollama model not reachable. Answers are deterministic summaries (fully functional).", icon="⚪")
-        use_llm = st.toggle("Use local LLM to phrase answers", value=client is not None, disabled=client is None,
+        use_llm = st.toggle("Use local LLM to phrase answers", value=client is not None,
+                            disabled=client is None or cloud_demo(),
                             help="Only aggregated facts for your question are sent, and only to the local Ollama "
                                  "server. Every number in the LLM answer is checked against those facts.")
         st.caption("How it works: your question → intent → figures computed with pandas → (optional) local LLM explains "
@@ -413,7 +528,11 @@ def page_data():
         k[2].metric("From", df["date"].min().strftime("%Y-%m-%d"))
         k[3].metric("To", df["date"].max().strftime("%Y-%m-%d"))
         st.dataframe(df.groupby(["account_id", "transaction_type"]).size().unstack(fill_value=0), width="stretch")
-    st.caption(f"Local database file: `{db_path()}` (owner read/write only; excluded from git).")
+    if cloud_demo():
+        st.caption("Database: in-memory SQLite, kept only for your browser session (no file is written; it resets "
+                   "when you close the tab).")
+    else:
+        st.caption(f"Local database file: `{db_path()}` (owner read/write only; excluded from git).")
 
     st.subheader("Synthetic sample dataset")
     st.write("A seeded, fully fictional 18-month INR dataset (4 accounts: salary savings, emergency savings, credit "
@@ -428,14 +547,24 @@ def page_data():
              "**debit/credit** (withdrawal/deposit) columns. Optional: transaction_id, merchant, transaction_type, "
              "account_id, category, payment_method. Common bank header names (Txn Date, Narration, Withdrawal Amt…) "
              "are recognised. See docs/DATA_PIPELINE.md.")
-    st.download_button("Download CSV template", TEMPLATE_CSV.read_bytes(), "transactions_template.csv", "text/csv")
+    if cloud_demo():
+        t1, t2 = st.columns(2)
+        t1.download_button("Download CSV template", TEMPLATE_CSV.read_bytes(), "transactions_template.csv", "text/csv")
+        t2.download_button("Download messy sample CSV to try the importer", MESSY_CSV.read_bytes(),
+                           MESSY_CSV.name, "text/csv")
+    else:
+        st.download_button("Download CSV template", TEMPLATE_CSV.read_bytes(), "transactions_template.csv", "text/csv")
     max_mb = settings()["ingestion"]["max_upload_mb"]
-    up = st.file_uploader(f"Upload CSV (max {max_mb} MB). The file is processed in memory and stored only in the local database.",
+    if cloud_demo():
+        st.warning(UPLOAD_WARNING)
+    up = st.file_uploader(wording(
+        f"Upload CSV (max {max_mb} MB). The file is processed in memory and stored only in the local database.",
+        f"Upload CSV (max {max_mb} MB). The file is processed in memory and kept only for your browser session."),
                           type=["csv"])
     if up is not None:
         try:
             raw = read_csv_safely(up.getvalue(), up.name)
-            new, rep = process(raw, up.name)
+            new, rep = process(raw, up.name, categoriser=active_categoriser())
         except IngestionError as exc:
             st.error(f"Import failed: {exc}")
             return
@@ -455,32 +584,42 @@ def page_data():
         st.dataframe(new.head(50), hide_index=True, width="stretch")
         mode = st.radio("Import mode", ["append (skip transactions already stored)", "replace all existing transactions"])
         if st.button("Confirm import", type="primary", disabled=rep.rows_loaded == 0):
-            n = db.save_transactions(new, "append" if mode.startswith("append") else "replace", filename=up.name, report=rep)
+            n = db.save_transactions(new, "append" if mode.startswith("append") else "replace", filename=up.name,
+                                     report=rep, engine=session_engine())
             refresh()
             st.success(f"Imported {n} new transactions.")
 
     st.subheader("Categoriser")
-    if MODEL_PATH.exists():
+    if cloud_demo():
+        _, meta, label = active_model()
+        st.write(f"{label} (held in memory, never written to disk). {json.dumps(meta, indent=2)}")
+    elif MODEL_PATH.exists():
         st.write(f"Trained model present. {MODEL_META_PATH.read_text() if MODEL_META_PATH.exists() else ''}")
     else:
         st.write("No trained model; the rule-based baseline is used for uncategorised uploads.")
     st.caption("Evaluation (synthetic data) showed the ML model helps mainly for merchants it has seen before, so "
                "retraining on your own corrected categories is what makes it useful. See evaluation/results/classifier_report.md.")
-    if st.button("Retrain categoriser on labelled transactions in the local database", disabled=df.empty):
+    if st.button(wording("Retrain categoriser on labelled transactions in the local database",
+                         "Retrain categoriser on labelled transactions in your session"), disabled=df.empty):
         try:
-            pipe, meta = train_from_dataframe(df, "local database")
-            save_model(pipe, meta)
+            if cloud_demo():  # this session only; never save_model(), never touch models/
+                pipe, meta = train_from_dataframe(df, "this browser session")
+                st.session_state["_pfa_model"] = (pipe, meta)
+            else:
+                pipe, meta = train_from_dataframe(df, "local database")
+                save_model(pipe, meta)
             st.success(f"Model trained on {meta['n_rows']} rows ({len(meta['categories'])} categories).")
         except ValueError as exc:
             st.error(str(exc))
 
     st.subheader("Import history")
-    st.dataframe(db.import_history(), hide_index=True, width="stretch")
+    st.dataframe(db.import_history(engine=session_engine()), hide_index=True, width="stretch")
 
     st.subheader("Delete data")
-    sure = st.checkbox("I understand this permanently deletes all transactions from the local database")
+    sure = st.checkbox(wording("I understand this permanently deletes all transactions from the local database",
+                               "I understand this deletes all transactions from my session's database"))
     if st.button("Delete all transactions", disabled=not sure):
-        db.clear_transactions()
+        db.clear_transactions(engine=session_engine())
         refresh()
         st.success("All transactions deleted.")
         st.rerun()
@@ -489,6 +628,8 @@ def page_data():
 # ---------------------------------------------------------------- bootstrap
 def main():
     st.set_page_config(page_title="Personal Finance Analytics (educational)", page_icon="📊", layout="wide")
+    if cloud_demo():
+        base_model()  # train the shared read-only categoriser once per server process, at startup
     if load_data().empty and not st.session_state.get("autoloaded"):
         st.session_state["autoloaded"] = True
         if SAMPLE_CSV.exists():
@@ -496,7 +637,8 @@ def main():
 
     with st.sidebar:
         st.markdown("### 📊 Personal Finance Analytics")
-        st.caption("Educational tool · not financial advice · local-first")
+        st.caption(wording("Educational tool · not financial advice · local-first",
+                           "Educational tool · not financial advice · public demo"))
         if is_synthetic(load_data()):
             st.markdown(":orange-badge[SYNTHETIC DATA]")
 
